@@ -1,0 +1,81 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">自动简繁切换</h1><a id="user-content-自动简繁切换" class="anchor" aria-label="Permalink: 自动简繁切换" href="#自动简繁切换"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">面向繁體中文玩家的一条龙开局前置插件：<strong>在完整包含「降低游戏画质」全部功能的基础上</strong>，提供开局繁简语言自动切换、繁简双语安全传送回录像店，以及一条龙本体启动阶段的繁体中文识别补丁，让繁体界面玩家也能无障碍使用一条龙日常并在结束时还原设置。</p>
+<div class="markdown-alert markdown-alert-important" dir="auto"><p class="markdown-alert-title" dir="auto"><svg data-component="Octicon" class="octicon octicon-report mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>Important</p><p dir="auto"><strong>安装与使用前必读（三条关键提示）</strong></p>
+<ol dir="auto">
+<li><strong>对一条龙本体有运行时改动</strong>：本插件加载时会在<strong>内存</strong>中为一条龙本体 <code>EnterGame</code> 动态挂载繁体中文识别补丁（包括标题页 <code>按一下進入遊戲</code>、登录加载/弹窗文案以及繁体大世界/勘域探索界面兜底识别），<strong>不会改写主程序磁盘文件</strong>，禁用或卸载本插件即可恢复本体原始行为。</li>
+<li><strong>请将本插件放在一条龙运行列表第一位</strong>：本插件默认排序优先级为 <code>10</code>（最靠前），请确认它在一条龙中排在第一位，以便先切回简体中文与低画质后再运行后续所有应用。</li>
+<li><strong>请不要和「降低游戏画质 (<code>graphics_low</code>)」同时安装</strong>：本插件<strong>已完整包含「降低游戏画质」的全部功能</strong>（帧率、渲染精度、抗锯齿、字体降档与原始快照记录），同时安装会导致开局重复进入设置页与功能冲突。</li>
+</ol>
+</div>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">主要功能</h2><a id="user-content-主要功能" class="anchor" aria-label="Permalink: 主要功能" href="#主要功能"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ol dir="auto">
+<li><strong>一条龙本体繁体登录 &amp; 大世界兜底补丁（运行时动态挂载）</strong>
+<ul dir="auto">
+<li>识别繁体标题页 <code>按一下進入遊戲</code>、<code>點擊進入遊戲</code> 与繁体加载/登录提示（<code>載入設定資料中</code>、<code>登入遊戲伺服器中</code>、<code>登入成功</code>、<code>遊戲資料已更新</code> 等），支持与「防登录卡死」插件共存及热重载幂等。</li>
+<li>识别繁体大世界及勘域探索态（左下角 <code>相機 + 快捷輪盤</code> / 右侧 <code>裂隙信標</code> 并带亮度防弹窗误判守卫），避免角色停在繁体勘域时卡死在登录等待节点；同时单帧复用 OCR 结果降低额外耗时。</li>
+</ul>
+</li>
+<li><strong>游戏内繁简自动切换（默认开局切简体中文）</strong>
+<ul dir="auto">
+<li>首次进入设置页签会先安全传送回「录像店 / 錄影帶店 - 房间 / 房間」，避免在勘域内修改语言触发弹窗退回登录页；在勘域 HUD 下找不到地图图标时支持 <code>M</code> 键（后台模式走手柄地图动作）打开地图。</li>
+<li>先切到「语言 / 語言」页签记录原始语言并切换到目标语言（默认 <code>简体中文</code>，可选 <code>繁體中文</code> 或 <code>不切换</code>），再进入「画面 / 畫面」与「其他」页签降画质与改字体。</li>
+</ul>
+</li>
+<li><strong>完整保留「降低游戏画质」功能与原始设置快照</strong>
+<ul dir="auto">
+<li>自动记录第一次修改前的 <code>original_language</code>、<code>original_fps</code>、<code>original_render_scale</code>、<code>original_antialias</code>、<code>original_font</code> 与 <code>snapshot_date</code> 至 <code>plugin_data/auto_language_switch/snapshot.yml</code>（全局一份，不写入主程序 <code>config/</code> 目录）。</li>
+<li>搭配 <strong><a href="https://github.com/kinggod899/graphics_restore">恢复游戏画质</a> (<code>&gt;= 1.5.0</code>)</strong> 放在一条龙末尾（优先级 <code>2900</code>），可在所有日常跑完后自动还原为原本的游戏语言、画质与字体。</li>
+</ul>
+</li>
+</ol>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">运行前提</h2><a id="user-content-运行前提" class="anchor" aria-label="Permalink: 运行前提" href="#运行前提"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>必须以管理员权限启动一条龙</strong>。游戏进程以管理员权限运行，普通权限无法点击游戏窗口。</li>
+<li>推荐配套安装并启用 <strong><a href="https://github.com/kinggod899/graphics_restore">恢复游戏画质 (<code>graphics_restore &gt;= 1.5.0</code>)</a></strong>，以便一条龙结束后恢复繁体中文及原画质。</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">设置说明</h2><a id="user-content-设置说明" class="anchor" aria-label="Permalink: 设置说明" href="#设置说明"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">在一条龙运行列表中点击本应用右侧的设置按钮即可配置：</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>设置项</th>
+<th>默认值</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>目标游戏语言</td>
+<td>简体中文</td>
+<td>可选 <code>不切换</code> / <code>简体中文</code> / <code>繁體中文</code></td>
+</tr>
+<tr>
+<td>目标帧率</td>
+<td>30 帧</td>
+<td>支持 <code>30</code> / <code>60</code> / <code>无限制</code></td>
+</tr>
+<tr>
+<td>目标渲染精度</td>
+<td>0.8</td>
+<td>支持 <code>0.8</code> / <code>1.0</code> / <code>1.2</code></td>
+</tr>
+<tr>
+<td>目标抗锯齿</td>
+<td>关闭</td>
+<td>支持 <code>关闭</code> / <code>TAA</code> / <code>SMAA</code></td>
+</tr>
+<tr>
+<td>目标字体</td>
+<td>全局细体</td>
+<td>支持 <code>推荐方案</code> / <code>全局粗体</code> / <code>全局细体</code></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">设置页底部可查看当前记录的原始设置快照，或点击「清空记录」让下次运行时重新采样。</p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">执行链路</h2><a id="user-content-执行链路" class="anchor" aria-label="Permalink: 执行链路" href="#执行链路"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">双语传送「录像店 / 錄影帶店 - 房间 / 房間」 → 回到大世界 → 打开暂停菜单 → 点击「设置 / 設定」 → 切到「语言 / 語言」页签记录并切换语言 → 切到「画面 / 畫面」页签记录并修改帧率 / 渲染精度 / 抗锯齿 → 切到「其他」页签记录并修改字体 → 连点两次返回回到大世界。</p>
+</article></div>
