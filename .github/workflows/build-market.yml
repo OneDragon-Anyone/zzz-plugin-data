@@ -5,7 +5,7 @@ on:
     branches:
       - master
   schedule:
-    - cron: "0 20 * * *"  # UTC 20:00 = 北京时间次日 04:00
+    - cron: "33 19 * * *"  # UTC 19:33 = 北京时间次日 03:33
   workflow_dispatch:
 
 permissions:
