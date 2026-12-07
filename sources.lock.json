@@ -4772,5 +4772,184 @@
     },
     "rejected": {},
     "readmeCommit": "7b6763483dfb25445fac88ae6aa517005e99385e"
+  },
+  "auction_tycoon": {
+    "repoId": 1484474717,
+    "repo": "yyRobin1134/auction-tycoon",
+    "maxVersionCode": 18,
+    "releases": {
+      "v0.6.1": {
+        "version": "0.6.1",
+        "versionCode": 1,
+        "commit": "7876d93c105b17ad174eeecb94cac67b86acd63a",
+        "assetId": "RA_kwDOWHtJXc4x03dF",
+        "assetName": "auction_tycoon.zip",
+        "size": 5393091,
+        "sha256": "81e745e5b58d57a771415c296ddb9ad7b86c45effd4f00c1a42b04e21ea02e61",
+        "verifiedAt": "2026-12-07T01:40:17.442Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "auction_tycoon",
+          "name": "拍卖大亨",
+          "version": "0.6.1",
+          "versionCode": 1,
+          "summary": "富豪场图标定价、盘面与线索联合估价、自动选线索和限价跟拍。",
+          "author": {
+            "name": "yyRobin1134",
+            "url": "https://github.com/yyRobin1134"
+          },
+          "homepage": "https://github.com/yyRobin1134/auction-tycoon",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      },
+      "v1.1.0": {
+        "version": "1.1.0",
+        "versionCode": 10,
+        "commit": "902ed1f1afa79dac9eead029332e19578a6215c4",
+        "assetId": "RA_kwDOWHtJXc4yBRe2",
+        "assetName": "auction_tycoon.zip",
+        "size": 5456017,
+        "sha256": "1d5c1f3a0a282a91374e1f97afcf76c42b92e17ed4b7866304e0c36339942f4c",
+        "verifiedAt": "2026-12-07T01:40:17.442Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "auction_tycoon",
+          "name": "拍卖大亨",
+          "version": "1.1.0",
+          "versionCode": 10,
+          "summary": "富豪场图标定价、盘面与均价线索贝叶斯收缩、低覆盖提前终拍适应、VOI 右尾选线索与结算对账。",
+          "author": {
+            "name": "yyRobin1134",
+            "url": "https://github.com/yyRobin1134"
+          },
+          "homepage": "https://github.com/yyRobin1134/auction-tycoon",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      },
+      "v1.2.4": {
+        "version": "1.2.4",
+        "versionCode": 14,
+        "commit": "36c4816a441caf5a54e969fd767de49c3f985877",
+        "assetId": "RA_kwDOWHtJXc4yCn2g",
+        "assetName": "auction_tycoon.zip",
+        "size": 6025555,
+        "sha256": "d6df478f0f9eba5826cf3312ef268e39c309dd62321eadcd6f9d08b863e542ab",
+        "verifiedAt": "2026-12-07T01:40:17.442Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "auction_tycoon",
+          "name": "拍卖大亨",
+          "version": "1.2.4",
+          "versionCode": 14,
+          "summary": "富豪场图标定价、盘面与均价线索贝叶斯收缩、低覆盖提前终拍适应、VOI 右尾选线索与结算对账。",
+          "author": {
+            "name": "yyRobin1134",
+            "url": "https://github.com/yyRobin1134"
+          },
+          "homepage": "https://github.com/yyRobin1134/auction-tycoon",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      },
+      "v1.2.5": {
+        "version": "1.2.5",
+        "versionCode": 15,
+        "commit": "29e2d05e72b2b1cea13d8e02d01c35d4d087ef1c",
+        "assetId": "RA_kwDOWHtJXc4yDMWC",
+        "assetName": "auction_tycoon.zip",
+        "size": 6027233,
+        "sha256": "634564973ccc812d4999f9e89b5db4f1abced9883c5736eea24883b88df01b53",
+        "verifiedAt": "2026-12-07T01:40:17.442Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "auction_tycoon",
+          "name": "拍卖大亨",
+          "version": "1.2.5",
+          "versionCode": 15,
+          "summary": "富豪场图标定价、盘面与均价线索贝叶斯收缩、低覆盖提前终拍适应、VOI 右尾选线索与结算对账。",
+          "author": {
+            "name": "yyRobin1134",
+            "url": "https://github.com/yyRobin1134"
+          },
+          "homepage": "https://github.com/yyRobin1134/auction-tycoon",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      },
+      "v1.2.8": {
+        "version": "1.2.8",
+        "versionCode": 18,
+        "commit": "4232053c3ccf9092346a3e0803b07585a71c52bc",
+        "assetId": "RA_kwDOWHtJXc4yNXEz",
+        "assetName": "auction_tycoon.zip",
+        "size": 6032742,
+        "sha256": "c96fc5ef9656f9209708e3eac3a1b80c68465ff5cc877634749e1c7ccb618796",
+        "verifiedAt": "2026-12-07T01:40:17.442Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "auction_tycoon",
+          "name": "拍卖大亨",
+          "version": "1.2.8",
+          "versionCode": 18,
+          "summary": "富豪场图标定价、盘面与均价线索贝叶斯收缩、低覆盖提前终拍适应、VOI 右尾选线索与结算对账。",
+          "author": {
+            "name": "yyRobin1134",
+            "url": "https://github.com/yyRobin1134"
+          },
+          "homepage": "https://github.com/yyRobin1134/auction-tycoon",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      }
+    },
+    "rejected": {},
+    "readmeCommit": "4232053c3ccf9092346a3e0803b07585a71c52bc"
   }
 }
