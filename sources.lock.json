@@ -2078,7 +2078,7 @@
   "graphics_restore": {
     "repoId": 1442127559,
     "repo": "kinggod899/graphics_restore",
-    "maxVersionCode": 5,
+    "maxVersionCode": 6,
     "releases": {
       "v1.0.0": {
         "version": "1.0.0",
@@ -2268,11 +2268,46 @@
           },
           "apps": []
         }
+      },
+      "v1.5.0": {
+        "version": "1.5.0",
+        "versionCode": 6,
+        "commit": "1119c6c23d7ad6b26fe0c886faa5d3e6c3da3264",
+        "assetId": "RA_kwDOVfUex84ycK0J",
+        "assetName": "graphics_restore.zip",
+        "size": 55129,
+        "sha256": "66e3da037f0ccda051e6a834799f28c88679de041f14bee0a15417a7cca3bcae",
+        "verifiedAt": "2026-12-07T15:50:01.430Z",
+        "hasAppSetting": true,
+        "cover": "graphics_restore-6.png",
+        "manifest": {
+          "id": "graphics_restore",
+          "name": "恢复游戏画质",
+          "summary": "把帧率、渲染精度、抗锯齿、字体选项和游戏语言恢复成「自动简繁切换」或「降低游戏画质」记录的原始设置（支持繁简界面与安全传送回录像店），没有记录时用兜底档位。",
+          "version": "1.5.0",
+          "versionCode": 6,
+          "author": {
+            "name": "kinggod899,PoorKid1112",
+            "url": "https://github.com/kinggod899"
+          },
+          "homepage": "https://github.com/kinggod899/graphics_restore",
+          "cover": "cover.png",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
     "cnbDownloads": 101,
-    "readmeCommit": "d40e6bf198a8ddbf1fb5778d6c682f4ed478a0bf"
+    "readmeCommit": "1119c6c23d7ad6b26fe0c886faa5d3e6c3da3264"
   },
   "graphics_low": {
     "repoId": 1442127504,

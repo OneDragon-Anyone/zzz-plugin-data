@@ -1,27 +1,26 @@
 <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">恢复游戏画质</h1><a id="user-content-恢复游戏画质" class="anchor" aria-label="Permalink: 恢复游戏画质" href="#恢复游戏画质"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<p dir="auto">把「设置 → 画面」里的帧率、渲染精度、抗锯齿，以及「设置 → 其他」里的字体选项改回「降低游戏画质」动手之前的档位。</p>
+<p dir="auto">把「设置 → 画面」里的帧率、渲染精度、抗锯齿、「设置 → 其他」里的字体选项，以及「设置 → 语言」里的游戏语言恢复为前置插件（「自动简繁切换」或「降低游戏画质」）调整前的原始设置。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">主要特性</h2><a id="user-content-主要特性" class="anchor" aria-label="Permalink: 主要特性" href="#主要特性"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>双语兼容</strong>：同时支持简体中文与繁體中文游戏设置页识别及选项归一化。</li>
+<li><strong>双语安全传送</strong>：修改画质与语言前，先用繁简兼容的地图传送把角色带回「录像店 / 錄影帶店 - 房间 / 房間」（勘域内直接切语言会触发弹窗退回登录页），并在探索态下支持 <code>M</code> 键打开地图兜底。</li>
+<li><strong>多源快照联动</strong>：按文件修改时间自动读取「自动简繁切换」（<code>plugin_data/auto_language_switch/snapshot.yml</code>）或「降低游戏画质」（<code>plugin_data/graphics_low/graphics_low_snapshot.yml</code>，兼容旧版 <code>config/graphics_low_snapshot.yml</code>）留下的全局快照。</li>
+</ul>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">运行前提</h2><a id="user-content-运行前提" class="anchor" aria-label="Permalink: 运行前提" href="#运行前提"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
 <li><strong>必须以管理员权限启动一条龙</strong>。游戏进程是管理员权限，普通权限的程序点不动游戏里的任何按钮。</li>
-<li>游戏语言是简体中文。界面识别按中文文字匹配。</li>
+<li>游戏界面语言支持简体中文与繁體中文。</li>
 </ul>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">一条龙里的位置</h2><a id="user-content-一条龙里的位置" class="anchor" aria-label="Permalink: 一条龙里的位置" href="#一条龙里的位置"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<p dir="auto">排序值是 2900，写在 <code>factory.py</code> 里（<code>const.py</code> 和 <code>plugin.json</code> 都不放这个字段）。排在最后（通知应用 3000 之前），把画质还原给玩的人用。</p>
-<p dir="auto">本插件覆盖了 <code>create_run_record()</code> 返回 <code>None</code>，一条龙每次运行都会执行它。</p>
-<p dir="auto">装好后它默认是<strong>未启用</strong>状态，需要到一条龙的运行列表里手动勾上。</p>
-<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">目标档位从哪来</h2><a id="user-content-目标档位从哪来" class="anchor" aria-label="Permalink: 目标档位从哪来" href="#目标档位从哪来"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<p dir="auto">默认：</p>
+<p dir="auto">排序值是 <code>2900</code>，写在 <code>factory.py</code> 里，默认排在一条龙最后（通知应用 <code>3000</code> 之前），在其余任务完成后将画质与语言恢复给玩家手动游玩。</p>
+<p dir="auto">本插件覆盖了 <code>create_run_record()</code> 返回 <code>None</code>，一条龙每次运行都会执行它。装好后默认是<strong>未启用</strong>状态，需要到一条龙的运行列表里手动勾选启用。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">目标设置从哪来</h2><a id="user-content-目标设置从哪来" class="anchor" aria-label="Permalink: 目标设置从哪来" href="#目标设置从哪来"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">默认情况下：</p>
 <ol dir="auto">
-<li>优先读 <code>plugin_data/graphics_low/graphics_low_snapshot.yml</code>（「降低游戏画质」记下的全局快照，不分实例）里的 <code>original_fps</code> / <code>original_render_scale</code> / <code>original_antialias</code> / <code>original_font</code>。旧版本把快照写在 <code>config/graphics_low_snapshot.yml</code>，新位置找不到时会回落到那里。</li>
-<li>缺哪项就用本插件的兜底档位补（字体有一条例外，见下）。</li>
+<li>自动读取最新一份有效前置快照里的 <code>original_fps</code> / <code>original_render_scale</code> / <code>original_antialias</code> / <code>original_font</code> / <code>original_language</code>。</li>
+<li>缺哪项就用本插件的兜底设置补（字体和语言有一条保护规则，见下）。</li>
 </ol>
-<p dir="auto">打开设置页里的「只用兜底档位」后，上面这条路直接不走，每次都按兜底档位恢复。适合这几种情况：</p>
-<ul dir="auto">
-<li>你自己手动定死了想要的画质，不想被「降低游戏画质」当时的状态影响。</li>
-<li>「降低游戏画质」记下的原始档位已经不准了（比如你在游戏里改过画质，但没清空记录）。</li>
-<li>只想装恢复画质这一个插件，把画质固定调成某个档。</li>
-</ul>
-<p dir="auto">在一条龙的运行列表里点本应用右侧的设置按钮，会从右侧滑入一页独立设置界面，四个兜底档位各一个下拉框，页面底部同时显示「降低游戏画质」记下的当前原始档位。</p>
+<p dir="auto">打开设置页里的「只用兜底档位」后，不读前置插件记录，每次都按兜底档位与兜底语言恢复：</p>
 <markdown-accessiblity-table><table>
 <thead>
 <tr>
@@ -33,6 +32,10 @@
 <tr>
 <td>只用兜底档位</td>
 <td>关</td>
+</tr>
+<tr>
+<td>兜底游戏语言</td>
+<td>不切换（仅按原始记录）</td>
 </tr>
 <tr>
 <td>兜底帧率</td>
@@ -52,13 +55,9 @@
 </tr>
 </tbody>
 </table></markdown-accessiblity-table>
-<p dir="auto">设置页下方会写清这次实际会用哪套值：开着就显示兜底档位，关着就显示读到的原始档位。开关一动，那行说明立刻跟着变。</p>
-<p dir="auto">没装「降低游戏画质」、或者它从没跑成功过，就全部用兜底档位。</p>
-<p dir="auto">字体有一个例外：快照里<strong>有</strong>记录、但没有 <code>original_font</code> 时，本次不碰字体。那是旧版本降画质插件记下的快照，当时它还不会改字体，说明字体没被动过，落到兜底值反而会把用户自己选的字体覆盖掉。等降画质插件再跑一次补记上 <code>original_font</code>，之后就会正常恢复。</p>
-<p dir="auto">这不是通过 import 降画质插件的代码拿到的：两个插件分开安装，只装恢复画质时 import 会直接崩。这里按约定路径直接打开那个文件读，文件不存在读到的就是空串，自然落到兜底档位。</p>
+<p dir="auto"><strong>老快照保护规则</strong>：若快照里已有画质记录，但 <code>original_font</code> 或 <code>original_language</code> 为空（说明前置插件当时没改或旧版不会改该项），并且未开启「只用兜底档位」，本次会跳过对应页签不予覆盖；只有完全没有有效快照或手动开启「只用兜底档位」时，才按兜底值生效。</p>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">执行链路</h2><a id="user-content-执行链路" class="anchor" aria-label="Permalink: 执行链路" href="#执行链路"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<p dir="auto">传送「录像店 / 房间」 → 回到大世界 → 点左上角「菜单」开暂停菜单 → 点底部「设置」 → 确认停在「画面」页签 → 确定目标档位 → 恢复帧率 → 恢复渲染精度 → 恢复抗锯齿 → 切到「其他」页签 → 恢复字体 → 连点两次返回回到大世界。</p>
-<p dir="auto">字体那一段在没有目标字体时会整段跳过，连页签都不切。</p>
-<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">坐标说明</h2><a id="user-content-坐标说明" class="anchor" aria-label="Permalink: 坐标说明" href="#坐标说明"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<p dir="auto"><code>screen.py</code> 里的坐标和「降低游戏画质」插件里的那份是同一批实测值。两个插件各自是独立的插件根，导入时互不依赖，所以这份坐标在两个插件里各存了一份，改坐标要两边一起改。「其他」页的页签点击点 (206, 610) 和字体行（行中心 479）也一样，两个插件各维护一份。</p>
+<p dir="auto">繁简双语传送「录像店 / 錄影帶店 - 房间 / 房間」 → 回到大世界 → 点左上角「菜单」开暂停菜单 → 点底部「设置 / 設定」 → 确认停在「画面 / 畫面」页签 → 解析目标设置 → 恢复帧率 → 恢复渲染精度 → 恢复抗锯齿 → 切到「其他」页签恢复字体（若无目标字体则跳过） → 切到「语言 / 語言」页签恢复游戏语言（若无目标语言则跳过） → 连点两次返回回到大世界。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">跨插件独立说明</h2><a id="user-content-跨插件独立说明" class="anchor" aria-label="Permalink: 跨插件独立说明" href="#跨插件独立说明"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">本插件不直接 <code>import</code>「自动简繁切换」或「降低游戏画质」的代码，只通过约定的 <code>plugin_data/</code> 文件路径读取快照，单独安装本插件也能正常运行。</p>
 </article></div>
