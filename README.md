@@ -22,7 +22,7 @@
 - 三份流水线（定时构建、提交审核、规则校验）只是壳，实现放在[市场仓](https://github.com/OneDragon-Anyone/plugin-market)。仓库和版本取自 `uses`，换版本改 `@` 后的 tag 或分支，只能写死、不能写变量。
 - 校验脚本在[工具仓](https://github.com/OneDragon-Anyone/plugin-tools)，构建时会拉下来跑。仓库取自 TOOLS_REPOSITORY，版本取自 TOOLS_REF（可指定 tag 或分支），不填时默认取该仓版本号最大的 tag。
 - 站点地址：`SITE_URL` 是站点域名，`SITE_BASE_PATH` 是站点在该域名下的部署路径。
-- 构建有三种触发：push 到 master、每天定时兜底（北京时间 04:00）、上游 Release 变化（市场仓的 release-watcher 每分钟比对一次）。
+- 构建有四种触发：每天定时兜底、master 分支更新、已登记插件的 Release 变化（市场仓的 release-watcher 每分钟比对一次），以及维护者在 [Actions](https://github.com/OneDragon-Anyone/plugin-data/actions/workflows/build-market.yml) 手动运行。
 
 ## 插件收录与分发
 
