@@ -8,7 +8,7 @@
 <ul dir="auto">
 <li>作者：<strong>Herrscher</strong>（<a href="https://github.com/Herrscher-x">@Herrscher-x</a>）</li>
 <li>仓库：<a href="https://github.com/Herrscher-x/miyo-launcher-updater-plugin">Herrscher-x/miyo-launcher-updater-plugin</a></li>
-<li>类型：独立应用（standalone，不自动加入一条龙每日列表）</li>
+<li>类型：一条龙内置应用（会出现在一条龙列表，可加入应用组随日常自动执行）</li>
 <li>依赖：<strong>不需要额外安装任何东西</strong>，只用主程序自带的库</li>
 </ul>
 <hr>
@@ -60,6 +60,9 @@
 </table></markdown-accessiblity-table>
 <p dir="auto"><strong>无更新不打扰</strong>：只有确实检测到可更新 / 可预下载的内容才会推送。
 这一轮什么都没得更新时，只写日志，一条微信都不发。</p>
+<p dir="auto"><strong>「没得更新」不算失败</strong>：如果这一轮没有任何可更新 / 可预下载的内容，应用以<strong>成功</strong>结束，
+状态文案是「未发现需要更新或下载的内容」，不会在一条龙的运行记录里被标成失败。
+只有真正出错或超时（比如启动器更新超时、更新下载超时、找不到启动器）才算失败。</p>
 <hr>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">工作原理</h2><a id="user-content-工作原理" class="anchor" aria-label="Permalink: 工作原理" href="#工作原理"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">一、按钮靠 OCR 文字识别，不是图像模板</h3><a id="user-content-一按钮靠-ocr-文字识别不是图像模板" class="anchor" aria-label="Permalink: 一、按钮靠 OCR 文字识别，不是图像模板" href="#一按钮靠-ocr-文字识别不是图像模板"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
@@ -203,8 +206,17 @@ OCR 交给一条龙。</li>
 <p dir="auto"><strong>插件商店</strong>（推荐）：一条龙 → 插件 → 插件商店 → 搜索「米游启动器更新助手」→ 订阅。</p>
 <p dir="auto"><strong>手动导入</strong>：下载 Release 里的 <code>miyo_launcher_updater.zip</code>，在 插件 → 插件管理 → 导入 ZIP。</p>
 <p dir="auto"><strong>开发版</strong>：把本仓库克隆到 <code>plugins/.dev/miyo_launcher_updater/</code>，重启程序。</p>
-<p dir="auto">安装后在「应用运行」页即可看到「米游启动器更新助手」。它<strong>不会</strong>自动进入一条龙列表——
-游戏更新耗时长且通常要求游戏未运行，放进每日一条龙容易打断正常流程，请手动运行。</p>
+<p dir="auto">安装后，「<strong>应用运行</strong>」页和「<strong>一条龙</strong>」的应用列表里都会出现「米游启动器更新助手」。</p>
+<p dir="auto">插件设置了 <code>PRIORITY = -1</code>，在一条龙的<strong>默认顺序里排在最前面</strong>（一条龙的排序规则见
+<code>const.py</code> 注释）。这不只是排版问题——游戏一开始运行，启动器就不再显示
+「预下载」/「更新游戏」按钮，所以更新必须在其它日常流程把游戏拉起来之前做完。</p>
+<p dir="auto">不过仍有两点要注意：</p>
+<ul dir="auto">
+<li><strong>游戏更新耗时可能很长</strong>（几十分钟到几小时），放在一条龙里会显著拉长整轮时间。
+如果只想偶尔更新，建议先别在应用组里启用它，需要时单独点运行。</li>
+<li><strong>应用组里已保存过顺序的用户</strong>，新应用会按默认顺序出现在列表头部、初始为<strong>禁用</strong>，
+需要自己勾选启用；已有应用的顺序不会被打乱。</li>
+</ul>
 <hr>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">首次使用</h2><a id="user-content-首次使用" class="anchor" aria-label="Permalink: 首次使用" href="#首次使用"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ol dir="auto">

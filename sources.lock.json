@@ -5075,7 +5075,7 @@
   "miyo_launcher_updater": {
     "repoId": 1488102199,
     "repo": "Herrscher-x/miyo-launcher-updater-plugin",
-    "maxVersionCode": 3,
+    "maxVersionCode": 5,
     "releases": {
       "v1.1.1": {
         "version": "1.1.1",
@@ -5112,9 +5112,45 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v1.2.1": {
+        "version": "1.2.1",
+        "versionCode": 5,
+        "commit": "d8ee6e7a4aa20919c7f7984a96d0e036ef2a0163",
+        "assetId": "RA_kwDOWLKjN84yschz",
+        "assetName": "miyo_launcher_updater.zip",
+        "size": 42226,
+        "sha256": "ca0f215bff3536e24bcda5cf2182a24a8ef2593b48fd20b37deda48f0da8812d",
+        "verifiedAt": "2026-12-08T13:09:55.529Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "miyo_launcher_updater",
+          "name": "米游启动器更新助手",
+          "summary": "在一条龙里一键更新米哈游启动器与绝区零／原神／星穹铁道游戏本体：OCR 识别启动器按钮并自动点击，支持预下载、更新完成后关闭启动器，并按游戏分群推送企业微信通知。",
+          "version": "1.2.1",
+          "versionCode": 5,
+          "author": {
+            "name": "Herrscher",
+            "url": "https://github.com/Herrscher-x"
+          },
+          "homepage": "https://github.com/Herrscher-x/miyo-launcher-updater-plugin",
+          "risk": [
+            "filesystem",
+            "network",
+            "automation",
+            "ocr",
+            "process"
+          ],
+          "compatibility": {
+            "minAppVersion": "0.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
-    "readmeCommit": "f1ce1a9d4dfca53360c7734423316cbce87bf454"
+    "readmeCommit": "d8ee6e7a4aa20919c7f7984a96d0e036ef2a0163"
   }
 }
