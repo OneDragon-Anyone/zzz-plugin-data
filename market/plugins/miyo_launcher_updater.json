@@ -1,0 +1,17 @@
+{
+  "id": "miyo_launcher_updater",
+  "repo": "Herrscher-x/miyo-launcher-updater-plugin",
+  "repoId": 1488102199,
+  "tags": [
+    "工具",
+    "游戏更新"
+  ],
+  "extraRisk": [],
+  "status": "listed",
+  "pinned": false,
+  "review": {
+    "issue": 112,
+    "pr": 113,
+    "submittedBy": "Herrscher-x"
+  }
+}
