@@ -4837,11 +4837,17 @@
             "python": ">=3.11"
           },
           "cover": "assets/cover.webp"
-        }
+        },
+        "revokedAt": "2026-12-08T12:55:53.984Z",
+        "revokedReason": "asset_changed"
       }
     },
     "rejected": {},
-    "readmeCommit": "2b2917a6d87ca648d34db10f0ddc3d439cb06ef0"
+    "readmeCommit": "7b6763483dfb25445fac88ae6aa517005e99385e",
+    "revokedIssue": 114,
+    "revokedNotified": [
+      "v0.1.1"
+    ]
   },
   "auction_tycoon": {
     "repoId": 1484474717,
