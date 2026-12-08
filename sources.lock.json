@@ -4847,7 +4847,8 @@
     "revokedIssue": 114,
     "revokedNotified": [
       "v0.1.1"
-    ]
+    ],
+    "revokedResolved": "leftover attachments removed"
   },
   "auction_tycoon": {
     "repoId": 1484474717,
