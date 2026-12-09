@@ -12,17 +12,19 @@
 ```text
 ├── market/
 │   ├── plugins/{id}.json    # 各插件配置与审核信息（提交 Issue 后由机器人自动生成）
-│   └── policy.json          # 收录规则、站点品牌与客户端信息、索引镜像配置
+│   └── policy.json          # 收录规则、站点品牌与索引镜像配置
 ├── docs/                    # 站点设计方案预览页
-└── .github/workflows/       # 自动化流水线（定时构建、提交自动审核）
+└── .github/workflows/       # 自动化流水线（构建、审核、校验、模块清单）
 ```
 
 ## 自动化流水线
 
-- 三份流水线（定时构建、提交审核、规则校验）只是壳，实现放在[市场仓](https://github.com/OneDragon-Anyone/plugin-market)。仓库和版本取自 `uses`，换版本改 `@` 后的 tag 或分支，只能写死、不能写变量。
-- 校验脚本在[工具仓](https://github.com/OneDragon-Anyone/plugin-tools)，构建时会拉下来跑。仓库取自 `TOOLS_REPOSITORY`，版本取自 `TOOLS_REF`（可指定 tag 或分支），不填时默认取该仓版本号最大的 tag。
-- 站点地址：`SITE_URL` 是站点域名，`SITE_BASE_PATH` 是站点在该域名下的部署路径。
-- 构建有四种触发：每天定时兜底、master 分支更新、已登记插件的 Release 变化（市场仓的 release-watcher 每分钟比对一次），以及维护者在 Actions → [build-market](https://github.com/OneDragon-Anyone/plugin-data/actions/workflows/build-market.yml) → Run workflow。
+四份流水线只是壳，实现与参数见[市场仓·可复用工作流](https://github.com/OneDragon-Anyone/plugin-market/blob/master/README.md#可复用工作流)，下面只列本仓库设定的触发方式。
+
+- 市场构建：每天定时兜底、master 更新、已登记插件发新 Release（release-watcher 每分钟比对一次），以及维护者在 Actions → [build-market](https://github.com/OneDragon-Anyone/zzz-plugin-data/actions/workflows/build-market.yml) → Run workflow。
+- 提交审核：Issue 新开、编辑、重开或有人评论时，以及提交生成的 PR 关闭时。
+- 市场验证：每次 PR 打开或更新时。
+- 导出模块：市场构建完成后跟着跑，维护者也可在 Actions → [export-modules](https://github.com/OneDragon-Anyone/zzz-plugin-data/actions/workflows/export-modules.yml) → Run workflow。
 
 ## 插件收录与分发
 
