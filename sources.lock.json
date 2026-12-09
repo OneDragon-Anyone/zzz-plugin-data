@@ -5660,5 +5660,48 @@
     },
     "rejected": {},
     "readmeCommit": "27fb6951259fcf3588dd7cec85dd7886645cd3a6"
+  },
+  "auction_afk": {
+    "repoId": 1490221848,
+    "repo": "LS-plan/zzz-auction-afk",
+    "maxVersionCode": 10,
+    "releases": {
+      "v1.0.5": {
+        "version": "1.0.5",
+        "versionCode": 10,
+        "commit": "37bb5f403fea2941753d5443a35e5b671d9f4708",
+        "assetId": "RA_kwDOWNL7GM4zDNpu",
+        "assetName": "auction_afk.zip",
+        "size": 53313,
+        "sha256": "3566a78577e2c4f10ec671179712c592ee482434c93d78824e19008dccf3da96",
+        "verifiedAt": "2026-12-09T17:42:40.725Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "auction_afk",
+          "name": "拍卖大亨挂机助手",
+          "summary": "绝区零拍卖大亨全自动游玩与挂机插件：适配 zzz-auction-predictor v1.0.5 双向采信闭环（自动买高收益线索、理性抢拍、放弃线与剩余出价次数门控及结算回传进化），亦支持大众场20万跟拍、纯挂机分红与富豪场妮可压分。",
+          "version": "1.0.5",
+          "versionCode": 10,
+          "author": {
+            "name": "LS-plan",
+            "url": "https://github.com/LS-plan"
+          },
+          "homepage": "https://github.com/LS-plan/zzz-auction-afk",
+          "risk": [
+            "automation",
+            "ocr",
+            "network"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      }
+    },
+    "rejected": {},
+    "readmeCommit": "37bb5f403fea2941753d5443a35e5b671d9f4708"
   }
 }
