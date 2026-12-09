@@ -1,0 +1,30 @@
+name: export-modules
+
+# 客户端模块清单：收录插件时用它判断「插件 import 的模块，客户端本来有没有」。
+# 产出逻辑在 plugin-market 的 reusable 工作流里，这里只给实例参数。
+#
+# 客户端 ref 不在这里配，reusable 会去查该仓当前的默认分支，改名、换主分支都不用回来改。
+# 读默认分支而不跟 release：默认分支就是下一个版本的样子。跟它的偏差只出现在「客户端
+# 已合并依赖、尚未发版」的那几天，方向是漏报（该提醒的没提醒），不会误报。
+
+on:
+  # 构建完成后跟着刷新一次。构建本身已有每天定时兜底，清单不必再单设定时；
+  # 清单是给提交审核做依赖扫描用的，和构建成败无关，失败完成的构建也照样刷。
+  workflow_run:
+    workflows: [build-market]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: export-modules
+  cancel-in-progress: true
+
+jobs:
+  # 默认取市场仓最新代码。要钉死版本就把这里改成 @v1 这类 tag，二选一，@ 后面只能写死
+  refresh:
+    uses: OneDragon-Anyone/plugin-market/.github/workflows/reusable-export-modules.yml@master
+    with:
+      client_repository: OneDragon-Anything/ZenlessZoneZero-OneDragon

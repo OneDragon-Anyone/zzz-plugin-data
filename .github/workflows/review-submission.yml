@@ -1,4 +1,4 @@
-name: submission-bot
+name: review-submission
 
 on:
   issues:
@@ -26,8 +26,8 @@ jobs:
   # 默认两边都取最新，不用改
   #
   # 固定市场版本 —— 二选一，@ 后面只能写死，不能写变量：
-  #   uses: OneDragon-Anyone/plugin-market/.github/workflows/reusable-submission-bot.yml@v1  # 用 v1 tag 的代码，不再变，其他版本以此类推
-  #   uses: OneDragon-Anyone/plugin-market/.github/workflows/reusable-submission-bot.yml@master  # 用 master 分支最新代码
+  #   uses: OneDragon-Anyone/plugin-market/.github/workflows/reusable-review-submission.yml@v1  # 用 v1 tag 的代码，不再变，其他版本以此类推
+  #   uses: OneDragon-Anyone/plugin-market/.github/workflows/reusable-review-submission.yml@master  # 用 master 分支最新代码
   #
   # 固定工具版本 —— 二选一：
   #   tools_ref: v1  # 用 v1 tag 的代码，不再变，其他版本以此类推
@@ -39,7 +39,7 @@ jobs:
       github.event_name != 'issue_comment' ||
       (!github.event.issue.pull_request && startsWith(github.event.comment.body, '/recheck')) ||
       (!github.event.issue.pull_request && startsWith(github.event.comment.body, '/sync'))
-    uses: OneDragon-Anyone/plugin-market/.github/workflows/reusable-submission-bot.yml@master  # 用 master 分支最新代码
+    uses: OneDragon-Anyone/plugin-market/.github/workflows/reusable-review-submission.yml@master  # 用 master 分支最新代码
     with:
       tools_repository: ${{ vars.TOOLS_REPOSITORY || 'OneDragon-Anyone/plugin-tools' }}
       tools_ref: ${{ vars.TOOLS_REF }}  # 读仓库变量，留空就用最新 tag

@@ -62,7 +62,7 @@
 
 - **`asset_changed` 警告**：作者在已发 Release 下重新上传了同名 zip 附件。系统以 `lock` 分支首次记录的 sha256 为准，自动忽略被替换的文件。更新代码必须发布新版本号。
 - **`version_not_increased` 警告**：作者发版的 `versionCode` 小于或等于上一版本，通知作者递增整数版本号即可。
-- **提交机器人未响应**：检查 Issue 标题格式是否为 `[submission] 插件名`，且内容包含有效的 GitHub 仓库链接；在 Actions 页面查看 `submission-bot.yml` 日志。
+- **提交机器人未响应**：检查 Issue 标题格式是否为 `[submission] 插件名`，且内容包含有效的 GitHub 仓库链接；在 Actions 页面查看 `review-submission.yml` 日志。
 - **`lock` 分支的作用**：记录所有已收录版本的安全哈希，由 CI 自动维护，切勿手动删除该分支。
 
 ## 本地联调
