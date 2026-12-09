@@ -5059,7 +5059,9 @@
             "minCoreApiVersion": 1,
             "python": ">=3.11"
           }
-        }
+        },
+        "revokedAt": "2026-12-09T06:00:52.272Z",
+        "revokedReason": "missing_asset"
       },
       "v1.2.8": {
         "version": "1.2.8",
@@ -5093,7 +5095,9 @@
             "minCoreApiVersion": 1,
             "python": ">=3.11"
           }
-        }
+        },
+        "revokedAt": "2026-12-09T06:00:52.272Z",
+        "revokedReason": "missing_asset"
       },
       "v1.2.14": {
         "version": "1.2.14",
@@ -5127,7 +5131,9 @@
             "minCoreApiVersion": 1,
             "python": ">=3.11"
           }
-        }
+        },
+        "revokedAt": "2026-12-09T06:00:52.272Z",
+        "revokedReason": "missing_asset"
       },
       "v1.2.15": {
         "version": "1.2.15",
