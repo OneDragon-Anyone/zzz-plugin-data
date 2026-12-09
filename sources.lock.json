@@ -1157,7 +1157,7 @@
   "bagel": {
     "repoId": 1440859224,
     "repo": "Cora093/zzz-bagel-plugin",
-    "maxVersionCode": 19,
+    "maxVersionCode": 20,
     "releases": {
       "v0.1.0": {
         "version": "0.1.0",
@@ -1858,6 +1858,41 @@
           },
           "cover": "assets/cover.webp"
         }
+      },
+      "v1.0.1": {
+        "version": "1.0.1",
+        "versionCode": 20,
+        "commit": "e715536ef2bdc538a4c754e71071bf9fae6ec823",
+        "assetId": "RA_kwDOVeHEWM4y3TGT",
+        "assetName": "bagel.zip",
+        "size": 976092,
+        "sha256": "9f1817d2e4fd068c527c876b96d2d6a9e3b3a38cb3ecbf304b570db34701d0cd",
+        "verifiedAt": "2026-12-09T02:37:54.052Z",
+        "hasAppSetting": true,
+        "cover": "bagel-20.webp",
+        "manifest": {
+          "id": "bagel",
+          "name": "贝果计划",
+          "summary": "自动进入贝果计划，按路线开箱，把安全箱里的物品带回仓库，再按设置出售。",
+          "version": "1.0.1",
+          "versionCode": 20,
+          "author": {
+            "name": "Cora093、kawayiYokami、ShadowLemoon、PoorKid1112、RRRR623、wusaqi、Ada、A-nony-mous、kinggod899",
+            "url": "https://github.com/Cora093"
+          },
+          "homepage": "https://github.com/Cora093/zzz-bagel-plugin",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "0.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          },
+          "cover": "assets/cover.webp"
+        }
       }
     },
     "rejected": {},
@@ -1873,7 +1908,7 @@
       "1:20827b979b38d41de94d9c27fe42ea5e7d08ddb69f4bcc44af5ccd555a756758",
       "1:8ef11a40b85192753d297e21acfd1000d32354754ae2b6f1042a9ddb6b5e20de"
     ],
-    "readmeCommit": "feaf354fef42c4b087ee12436b33901f7aa9059e"
+    "readmeCommit": "e715536ef2bdc538a4c754e71071bf9fae6ec823"
   },
   "battery_exchange": {
     "repoId": 1440879046,
