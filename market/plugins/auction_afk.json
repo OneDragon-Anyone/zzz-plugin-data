@@ -1,0 +1,16 @@
+{
+  "id": "auction_afk",
+  "repo": "LS-plan/zzz-auction-afk",
+  "repoId": 1490221848,
+  "tags": [
+    "拍卖大亨",
+    "限时活动"
+  ],
+  "extraRisk": [],
+  "status": "listed",
+  "pinned": false,
+  "review": {
+    "issue": 122,
+    "submittedBy": "LS-plan"
+  }
+}
