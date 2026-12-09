@@ -24,7 +24,7 @@
 - 市场构建：每天定时兜底、master 更新、已登记插件发新 Release（release-watcher 每分钟比对一次），以及维护者在 Actions → [build-market](https://github.com/OneDragon-Anyone/zzz-plugin-data/actions/workflows/build-market.yml) → Run workflow。
 - 提交审核：Issue 新开、编辑、重开或有人评论时，以及提交生成的 PR 关闭时。
 - 市场验证：每次 PR 打开或更新时。
-- 导出模块：市场构建完成后跟着跑，维护者也可在 Actions → [export-modules](https://github.com/OneDragon-Anyone/zzz-plugin-data/actions/workflows/export-modules.yml) → Run workflow。
+- 导出模块：每天定时的市场构建完成后运行，维护者也可在 Actions → [export-modules](https://github.com/OneDragon-Anyone/zzz-plugin-data/actions/workflows/export-modules.yml) → Run workflow。
 
 ## 插件收录与分发
 
