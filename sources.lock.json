@@ -5331,5 +5331,86 @@
     },
     "rejected": {},
     "readmeCommit": "d8ee6e7a4aa20919c7f7984a96d0e036ef2a0163"
+  },
+  "auction_advisor": {
+    "repoId": 1487308615,
+    "repo": "LLsetnow/ZenlessZoneZero-Auction-Advisor",
+    "maxVersionCode": 10,
+    "releases": {
+      "v0.9.0": {
+        "version": "0.9.0",
+        "versionCode": 9,
+        "commit": "f336128f10e7f5d83fdbbf64df32cc00c7bdf887",
+        "assetId": "RA_kwDOWKaHR84ylg-I",
+        "assetName": "auction_advisor.zip",
+        "size": 874223,
+        "sha256": "df599c47cf0c83819e7b6123c6d4c19a92c9feb20590e0e6a0f447553007c408",
+        "verifiedAt": "2026-12-09T06:41:02.215Z",
+        "hasAppSetting": true,
+        "cover": "auction_advisor-9.png",
+        "manifest": {
+          "id": "auction_advisor",
+          "name": "拍卖大亨助手",
+          "version": "0.9.0",
+          "versionCode": 9,
+          "cover": "cover.png",
+          "summary": "绝区零全自动拍卖大亨脚本：支持全链路 RL 混合策略、329 全图鉴与 Z 级轻量 ONNX 识图、严格上下界估值与自动连打止损。",
+          "author": {
+            "name": "LLsetnow",
+            "url": "https://github.com/LLsetnow/ZenlessZoneZero-Auction-Advisor"
+          },
+          "homepage": "https://github.com/LLsetnow/ZenlessZoneZero-Auction-Advisor",
+          "risk": [
+            "ocr",
+            "network",
+            "filesystem",
+            "automation"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      },
+      "v0.9.1": {
+        "version": "0.9.1",
+        "versionCode": 10,
+        "commit": "e89be0f2fd4d02723d8a302b1d72a712bec148d8",
+        "assetId": "RA_kwDOWKaHR84ylojZ",
+        "assetName": "auction_advisor.zip",
+        "size": 875110,
+        "sha256": "470404e54c768df5e014e1eb9446ad47861e2f0fe8f35a7b7a034a10911cdab6",
+        "verifiedAt": "2026-12-09T06:41:02.215Z",
+        "hasAppSetting": true,
+        "cover": "auction_advisor-10.png",
+        "manifest": {
+          "id": "auction_advisor",
+          "name": "拍卖大亨助手",
+          "version": "0.9.1",
+          "versionCode": 10,
+          "cover": "cover.png",
+          "summary": "绝区零全自动拍卖大亨脚本：支持全链路 RL 混合策略、329 全图鉴与 Z 级轻量 ONNX 识图、严格上下界估值与自动连打止损。",
+          "author": {
+            "name": "LLsetnow",
+            "url": "https://github.com/LLsetnow/ZenlessZoneZero-Auction-Advisor"
+          },
+          "homepage": "https://github.com/LLsetnow/ZenlessZoneZero-Auction-Advisor",
+          "risk": [
+            "ocr",
+            "network",
+            "filesystem",
+            "automation"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      }
+    },
+    "rejected": {},
+    "readmeCommit": "e89be0f2fd4d02723d8a302b1d72a712bec148d8"
   }
 }
