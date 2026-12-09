@@ -5485,7 +5485,7 @@
   "auction_predictor": {
     "repoId": 1486406485,
     "repo": "cautious233/zzz-auction-predictor-upstream",
-    "maxVersionCode": 4,
+    "maxVersionCode": 5,
     "releases": {
       "v0.2.0": {
         "version": "0.2.0",
@@ -5554,9 +5554,43 @@
             "python": ">=3.11,<3.12"
           }
         }
+      },
+      "v0.2.2": {
+        "version": "0.2.2",
+        "versionCode": 5,
+        "commit": "a763bbdd656298315cf9afc97ce0ad3719ee01f9",
+        "assetId": "RA_kwDOWJjDVc4zApXc",
+        "assetName": "auction_predictor.zip",
+        "size": 23341,
+        "sha256": "c8ada99c8dca81f8dc09946794bfbc57045d5a7b601701e727378a616367a5a6",
+        "verifiedAt": "2026-12-09T14:46:55.613Z",
+        "hasAppSetting": false,
+        "cover": "",
+        "manifest": {
+          "id": "auction_predictor",
+          "name": "拍卖大亨估价助手",
+          "version": "0.2.2",
+          "versionCode": 5,
+          "summary": "读取新贵场的盘面和已获线索，显示参考估值、箱值分布、建议报价及结算记录。",
+          "author": {
+            "name": "cautious233",
+            "url": "https://github.com/cautious233"
+          },
+          "homepage": "https://github.com/cautious233/zzz-auction-predictor-upstream",
+          "risk": [
+            "ocr",
+            "filesystem",
+            "process"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11,<3.12"
+          }
+        }
       }
     },
     "rejected": {},
-    "readmeCommit": "705d29541658b1098dbd96306d01e985e307dbd0"
+    "readmeCommit": "a763bbdd656298315cf9afc97ce0ad3719ee01f9"
   }
 }
