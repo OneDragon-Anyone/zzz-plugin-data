@@ -1,0 +1,40 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">备份与恢复 (<code>config_backup</code>)</h1><a id="user-content-备份与恢复-config_backup" class="anchor" aria-label="Permalink: 备份与恢复 (config_backup)" href="#备份与恢复-config_backup"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">为绝区零一条龙（ZenlessZoneZero-OneDragon）提供配置、自定义脚本、已安装插件及插件数据的全量/分类打包备份与安全恢复功能。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">主要特性</h2><a id="user-content-主要特性" class="anchor" aria-label="Permalink: 主要特性" href="#主要特性"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>每类数据独立开关</strong>：
+<ul dir="auto">
+<li>全局基础配置（<code>config/*.yml</code>，自动排除缓存）</li>
+<li>账号实例配置（<code>config/&lt;NN&gt;/</code>）</li>
+<li>自定义战斗 / 躲避 / 空洞 / 路线 / 键鼠脚本（自动排除 <code>.sample.yml</code> / <code>.merged.yml</code>）</li>
+<li>已安装第三方插件（<code>plugins/</code>，自动排除缓存与临时目录）</li>
+<li>插件持久化数据（<code>plugin_data/</code>）</li>
+<li>今日运行记录（<code>app_run_record/</code>）、环境配置（<code>config/env.yml</code>）、推送密钥（<code>config/push.yml</code>）、开发版插件（<code>plugins/.dev/</code>）</li>
+</ul>
+</li>
+<li><strong>灵活触发方式（不占用一条龙日常列表）</strong>：
+<ul dir="auto">
+<li>支持在「应用运行」页面一键启动备份</li>
+<li>支持在设置界面手动立即备份</li>
+<li>支持监听一条龙开始/结束事件自动备份（可选：不自动 / 开始时 / 结束时 / 仅成功完成时 / 开始与结束时）</li>
+</ul>
+</li>
+<li><strong>本地指定文件夹 + WebDAV 双目标与通知提醒</strong>：
+<ul dir="auto">
+<li>备份产物统一为 <code>zzzod_backup_YYYYMMDD_HHMMSS_mmm.zip</code>，内含 <code>manifest.json</code>（含插件版本快照与 SHA-256 校验）</li>
+<li>支持本地与 WebDAV 各自独立设置「最多保留份数」，超出自动清理最旧备份（不碰目录内其他文件）</li>
+<li>WebDAV 基于主程序内置 <code>requests</code> 实现，内置<strong>坚果云</strong>、AList/OpenList、Nextcloud、群晖 NAS 预设模板，密码使用当前 Windows 用户 DPAPI 加密保存</li>
+<li>备份成功或失败均会尝试通过一条龙的通知服务发送提醒</li>
+</ul>
+</li>
+<li><strong>安全恢复</strong>：
+<ul dir="auto">
+<li>恢复前预览备份时间、插件版本对比并独立勾选要恢复的分类</li>
+<li>恢复前自动生成本机回滚快照到 <code>plugin_data/config_backup/rollback/</code></li>
+<li>校验归档路径与 SHA-256，防止覆盖正在运行的本备份插件自身</li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">云备份说明</h2><a id="user-content-云备份说明" class="anchor" aria-label="Permalink: 云备份说明" href="#云备份说明"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">云备份作者仅对坚果云做了验收测试，也更推荐该方式。如有问题欢迎来仓库主页反馈。</p>
+</article></div>
