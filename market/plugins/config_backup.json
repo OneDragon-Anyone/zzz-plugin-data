@@ -1,0 +1,18 @@
+{
+  "id": "config_backup",
+  "repo": "kinggod899/zzzod-plugin-config-backup",
+  "repoId": 1490147401,
+  "tags": [
+    "备份",
+    "恢复",
+    "工具"
+  ],
+  "extraRisk": [],
+  "status": "listed",
+  "pinned": false,
+  "review": {
+    "issue": 120,
+    "pr": 121,
+    "submittedBy": "kinggod899"
+  }
+}
