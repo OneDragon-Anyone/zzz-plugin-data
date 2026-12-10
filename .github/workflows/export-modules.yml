@@ -8,10 +8,9 @@ name: export-modules
 # 已合并依赖、尚未发版」的那几天，方向是漏报（该提醒的没提醒），不会误报。
 
 on:
-  # 只跟每天定时的那次市场构建：清单只在依赖变化时才变，构建触发频繁，成败都刷
-  workflow_run:
-    workflows: [build-market]
-    types: [completed]
+  # 每天定时刷新一次；依赖文件没变时 reusable 里的哈希比对会跳过导出，代价只有一次轻量检出
+  schedule:
+    - cron: "59 15 * * *"
   workflow_dispatch:
 
 permissions:
@@ -24,8 +23,6 @@ concurrency:
 jobs:
   # 默认取市场仓最新代码。要钉死版本就把这里改成 @v1 这类 tag，二选一，@ 后面只能写死
   refresh:
-    # 只有每天定时的那次构建和手动触发才真正执行，其它构建完成只让运行显示 skipped
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.event == 'schedule'
     uses: OneDragon-Anyone/plugin-market/.github/workflows/reusable-export-modules.yml@master
     with:
       client_repository: OneDragon-Anything/ZenlessZoneZero-OneDragon
