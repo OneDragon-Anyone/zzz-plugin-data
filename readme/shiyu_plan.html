@@ -1,0 +1,146 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">人工智能防卫战配队（shiyu_plan）</h1><a id="user-content-人工智能防卫战配队shiyu_plan" class="anchor" aria-label="Permalink: 人工智能防卫战配队（shiyu_plan）" href="#人工智能防卫战配队shiyu_plan"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">接管防卫战第五间智能配队，内置碳基模型实现精准匹配，匹配失败回落原版配队，并支持第五间未打满s重新挑战。作者游戏理解有限，内置编辑器，推荐访问<a href="https://zzz.nanoka.cc/shiyu" rel="nofollow">https://zzz.nanoka.cc/shiyu</a> ，查阅未来信息自行修改配置，更个性化的配队。因插件特性，请及时更新。作者已测试过多个账号，欢迎反馈。</p>
+<p dir="auto">前四间、以及没有配置过的期目，一律走原版自动配队；原版配队算法（<code>select_teams</code> / <code>DefenseTeamSearcher</code>）与前四间挑战流程一行未改。</p>
+<hr>
+<p dir="auto">编队要求：练度合格，武器正确，独立的完整配队。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">两层配置</h2><a id="user-content-两层配置" class="anchor" aria-label="Permalink: 两层配置" href="#两层配置"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>层</th>
+<th>文件</th>
+<th>谁维护</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>默认配置</td>
+<td><code>default_plans.yml</code>（随插件发布）</td>
+<td>作者按期维护</td>
+<td><strong>只有代理人</strong>，普适，不含任何队名</td>
+</tr>
+<tr>
+<td>用户配置</td>
+<td><code>plugin_data/shiyu_plan/plans.yml</code></td>
+<td>用户自己</td>
+<td>只存用户改过的期，可含队名备注</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">解析顺序，<strong>逐间独立判断</strong>：</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="用户这一间 → 默认这一间 → 原版自动配队"><pre lang="text" class="notranslate"><code>用户这一间 → 默认这一间 → 原版自动配队
+</code></pre></div>
+<p dir="auto">用户只改了第一间时，二三间仍然用默认配置，不会因为「这期动过」就整期丢掉默认值。</p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">期数：日期区间是主体，编号只是循环标签</h2><a id="user-content-期数日期区间是主体编号只是循环标签" class="anchor" aria-label="Permalink: 期数：日期区间是主体，编号只是循环标签" href="#期数日期区间是主体编号只是循环标签"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">每期写 <code>start</code> 和 <code>end</code>（都含当天），<strong>今天落在哪个区间就用哪期</strong>。</p>
+<p dir="auto">界面上显示的 <code>[1]</code>~<code>[4]</code> 是循环编号：以 <code>base_date</code>（2026-12-27）为锚，每 14 天进一格，
+4 期一轮回，所以永远在 1..4 之间，不会越滚越大。编号只给人对照游戏界面，
+<strong>不参与查找</strong>——否则「第 1 期」每 56 天重复一次，配置就没法定位了。</p>
+<p dir="auto">过期的期直接整段删掉，不影响任何计算。区间重叠时取起始日更晚的那条。</p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">数据字段</h2><a id="user-content-数据字段" class="anchor" aria-label="Permalink: 数据字段" href="#数据字段"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>base_date</code></td>
+<td>循环编号的锚点，默认 <code>2026-12-27</code></td>
+</tr>
+<tr>
+<td><code>period_days</code></td>
+<td>一期天数，默认 <code>14</code></td>
+</tr>
+<tr>
+<td><code>cycle_length</code></td>
+<td>几期一轮回，默认 <code>4</code></td>
+</tr>
+<tr>
+<td><code>periods[].start</code></td>
+<td>本期开始日 <code>yyyy-MM-dd</code>，含当天</td>
+</tr>
+<tr>
+<td><code>periods[].end</code></td>
+<td>本期结束日，含当天；留空时按 <code>period_days</code> 自动推</td>
+</tr>
+<tr>
+<td><code>periods[].note</code></td>
+<td>备注，只给人看</td>
+</tr>
+<tr>
+<td><code>periods[].rooms[]</code></td>
+<td>固定三间，<code>room</code> 取 <code>1</code>/<code>2</code>/<code>3</code></td>
+</tr>
+<tr>
+<td><code>rooms[].teams[]</code></td>
+<td><strong>有序</strong>，越靠前优先级越高</td>
+</tr>
+<tr>
+<td><code>teams[].agents</code></td>
+<td>代理人，写中文名（写 agent_id 也认）</td>
+</tr>
+<tr>
+<td><code>teams[].team_name</code></td>
+<td>可选队名备注，只在用户配置里有意义，<strong>不参与默认配置匹配</strong></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">匹配与通知规则</h2><a id="user-content-匹配与通知规则" class="anchor" aria-label="Permalink: 匹配与通知规则" href="#匹配与通知规则"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">默认配置只写代理人，没有队名，所以匹配以代理人为准：</p>
+<ol dir="auto">
+<li><strong>推荐里的代理人全部出现在某支编队里</strong>，那支就算命中（包含关系）。
+作者写「雅 / 柳 / 苍角」既能命中用户的「冰队」，也能命中「完全之雅」。</li>
+<li>不要求写满三人：写核心成员即可。</li>
+<li>命中多支时优先代理人数最少的（最贴近逐字一致），再按编队序号，结果可复现。</li>
+<li>已被其它房间占用的编队跳过。</li>
+<li>先要求代理人也不重复；全都挑不到时放宽到只要求编队不重复（两个编队共用一个角色是常态）。</li>
+<li>一条推荐匹配不到就自动试下一条；整间都匹配不到则<strong>三间整体回落原版</strong>，
+不会出现一半按计划、一半按原版算分的混合状态。</li>
+<li>接管配队成功、或未配出回落原版智能配队时，均会通过框架推送服务发一条通知（受全局通知总开关控制）。</li>
+</ol>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">未达 S 自动重打（第五间任意一路）</h2><a id="user-content-未达-s-自动重打第五间任意一路" class="anchor" aria-label="Permalink: 未达 S 自动重打（第五间任意一路）" href="#未达-s-自动重打第五间任意一路"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">在插件设置页顶部「未达 S 自动重打」可配置单间最多重打次数（默认 <code>0</code> 表示关闭，配置保存在 <code>plugin_data/shiyu_plan/settings.yml</code>）：</p>
+<ol dir="auto">
+<li>第五间每打完一间回到「三间选择」界面时，立即识别该间当前评级。</li>
+<li>若该间不是 <code>S</code> 且重打次数未达上限：自动选中该间 → 点击「下一步」→ 点击「开始挑战」原地重打。</li>
+<li>直到该间达成 <code>S</code> 或达到配置的次数上限，再继续挑战下一间；三间全部处理完后正常结束第五间。</li>
+<li>该逻辑严格限定在第五间，不影响前四间。</li>
+</ol>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">用户：改某一期（最短步骤）</h2><a id="user-content-用户改某一期最短步骤" class="anchor" aria-label="Permalink: 用户：改某一期（最短步骤）" href="#用户改某一期最短步骤"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ol dir="auto">
+<li>打开一条龙 →「应用运行」→ 找到 <strong>人工智能防卫战配队</strong> → 点齿轮。</li>
+<li>左边列表选一期（标 <code>◀ 今天</code> 的就是当前生效的）。</li>
+<li>每一间默认会显示作者的推荐（灰色），可以直接覆盖：
+<ul dir="auto">
+<li>想整支照搬游戏里的编队：在「从我的编队导入」下拉选一支，点「导入为推荐」；</li>
+<li>想自己挑人：点「新建一条推荐」，再用「代理人」下拉一个个加。</li>
+</ul>
+</li>
+<li>点「保存到我的配置」。</li>
+</ol>
+<p dir="auto">某间想回到默认值：点「恢复默认」，保存。
+整期想回到默认值：选中后在列表上「删除选中」，保存。
+界面上期数与代理人全部用中文；不出现 <code>agent_id</code>，也不用填队名。</p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">作者：更新默认配置</h2><a id="user-content-作者更新默认配置" class="anchor" aria-label="Permalink: 作者：更新默认配置" href="#作者更新默认配置"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">直接编辑插件包内的 <code>default_plans.yml</code> 往 <code>periods</code> 里新增或修改期数（或先写到一条龙本地 <code>default_plans.yml</code> 验证），<code>end</code> 可以不写，会按 <code>period_days</code> 自动推。
+发新版时递增 <code>plugin.json</code> 的 <code>version</code> 与 <code>versionCode</code>，推送提交与对应 <code>v&lt;version&gt;</code> tag 即可触发插件商店自动更新。</p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">已知边界</h2><a id="user-content-已知边界" class="anchor" aria-label="Permalink: 已知边界" href="#已知边界"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>只接管第五间。前四间走原版算分与原版战斗，补丁不参与。</li>
+<li>期数靠日期区间判断，不读游戏内任何界面文字（游戏里没有可靠的期数锚点）。
+填错日期会导致用错期，编辑器里的「今天用哪一期」可以直接核对。</li>
+<li>编队数据来自 <code>config/&lt;实例&gt;/team.yml</code>（上次扫描游戏预备编队时写入）。刚改过游戏内编队、
+还没跑过防卫战时，候选编队可能过期——先跑一次让它刷新即可。</li>
+</ul>
+</article></div>
