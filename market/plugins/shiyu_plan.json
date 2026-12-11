@@ -1,0 +1,18 @@
+{
+  "id": "shiyu_plan",
+  "repo": "kinggod899/zzzod-plugin-shiyu-plan",
+  "repoId": 1492705207,
+  "tags": [
+    "式舆防卫战",
+    "配队",
+    "战斗"
+  ],
+  "extraRisk": [],
+  "status": "listed",
+  "pinned": false,
+  "review": {
+    "issue": 132,
+    "pr": 133,
+    "submittedBy": "kinggod899"
+  }
+}
