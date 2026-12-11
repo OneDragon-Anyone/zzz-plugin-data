@@ -3101,7 +3101,7 @@
           "immutable": false,
           "publishedAt": "2026-12-07T15:48:49Z",
           "updatedAt": "2026-12-07T15:48:49Z",
-          "tagCommit": "1119c6c23d7ad6b26fe0c886faa5d3e6c3da3264",
+          "tagCommit": "5804c7e9384e9a3f28eec9d94bd7fcfffda61e23",
           "zipHash": "1742bd5dc9b0710593262d8f98ef30ae5342539a7725d99ab1bffd6137adfa4e",
           "zipDigest": "sha256:66e3da037f0ccda051e6a834799f28c88679de041f14bee0a15417a7cca3bcae"
         },
@@ -3114,7 +3114,7 @@
           "immutable": false,
           "publishedAt": "2026-11-14T14:36:33Z",
           "updatedAt": "2026-11-14T14:36:33Z",
-          "tagCommit": "d40e6bf198a8ddbf1fb5778d6c682f4ed478a0bf",
+          "tagCommit": "3853146c42f7f9f35dbcd88b27ff4049ac42bc01",
           "zipHash": "9ab75e3565f9fabe7d167b3810e9d6081ce936fbf6de9b0bb5b080074e05fff7",
           "zipDigest": "sha256:57e5a2dd08bd0dcea963438fea887bce9521707c4a55e0a226f4d7cbc1cbba1b"
         },
@@ -3127,7 +3127,7 @@
           "immutable": false,
           "publishedAt": "2026-11-03T09:03:17Z",
           "updatedAt": "2026-11-03T09:03:17Z",
-          "tagCommit": "61d9f6da4d9be757513bb41afdd316f190b48654",
+          "tagCommit": "ea04178f380bc894b6c50738b6d944da0a26f92d",
           "zipHash": "9580f98451fd3566aeae1adf247bbdf41d1ba860a590bb94e73cdc882cde4c49",
           "zipDigest": "sha256:45aa40920795793848e77202caa6bb27933f6d6de613f1d70fd34231305c0408"
         },
@@ -3140,7 +3140,7 @@
           "immutable": false,
           "publishedAt": "2026-11-03T08:22:44Z",
           "updatedAt": "2026-11-03T08:22:44Z",
-          "tagCommit": "278f40570c70a06585dfb97b244cc4f382c72c56",
+          "tagCommit": "f3d356c1561222231d22723cec27572256e28ced",
           "zipHash": "7fd37e0a20b554cca5ca4bcdb986a39db63230c703965a5535012e75334d207b",
           "zipDigest": "sha256:e63ce86988d0445b6b5b38afe87ecf19b57748a5127f5943a0fa297c3d7f8c8b"
         },
@@ -3153,7 +3153,7 @@
           "immutable": false,
           "publishedAt": "2026-11-01T23:49:53Z",
           "updatedAt": "2026-11-01T23:49:53Z",
-          "tagCommit": "cd951d7a66581dc1e447222bd5552aa11b079d5a",
+          "tagCommit": "c62aa19528b7a34b8005482b7df15a433a1d7569",
           "zipHash": "1e3ce18cf1459014581142bbe825918a040507ebef2d363f3d796f52a3bbbc40",
           "zipDigest": "sha256:8b3b626afd633274d7e454a04df273c33d7b04732873f630232e99f15988aecd"
         },
@@ -3166,7 +3166,7 @@
           "immutable": false,
           "publishedAt": "2026-11-01T19:05:02Z",
           "updatedAt": "2026-11-01T19:05:02Z",
-          "tagCommit": "dbe3d9afae9c0f197f8dd52f6cafe6272492316c",
+          "tagCommit": "dff4234e7ba872680570fd4fbe7853674d0114a3",
           "zipHash": "1a83fd599c15423a1214cd4076174d244e0fead11e64532a7deff139f42d7872",
           "zipDigest": "sha256:faec7dfd67eefe86b52e5c9e5fa5e516f161173bfd9b9b56e6aa65d86e64641d"
         }
@@ -3350,7 +3350,7 @@
           "immutable": false,
           "publishedAt": "2026-11-14T14:36:23Z",
           "updatedAt": "2026-11-14T14:36:23Z",
-          "tagCommit": "016f94405a3edcbd21ed61caeeb0afca6c9a1e7a",
+          "tagCommit": "5fc633f39db13006c45815d768698e2ddc15fe88",
           "zipHash": "19b34aa43b5c008c55171c9a887daeb620f92a1cec42fafc4879c0c22876e8f9",
           "zipDigest": "sha256:c34b42a6ef4a05b0b6ee08def2b8ad981f904ebcb65c263c8aff11f8e6372a08"
         },
@@ -3363,7 +3363,7 @@
           "immutable": false,
           "publishedAt": "2026-11-03T09:03:06Z",
           "updatedAt": "2026-11-03T09:03:06Z",
-          "tagCommit": "3ae9d9c45f90fce4a2c31a22158a2e33132fcc17",
+          "tagCommit": "827d7e62989067c3876fb48d68756d0203262817",
           "zipHash": "f685903e1f32daf907d2c05221dafd5b7d179e449bc113490421f012a73f47ab",
           "zipDigest": "sha256:cf206da620d39cd3de5edefe56df90dd267524ab871539530a59a4320e6c191d"
         },
@@ -3376,7 +3376,7 @@
           "immutable": false,
           "publishedAt": "2026-11-01T23:50:10Z",
           "updatedAt": "2026-11-01T23:50:10Z",
-          "tagCommit": "6a7502ff8e6af5681d9634623420a68dd2ae1c9a",
+          "tagCommit": "eb738e4aefda4dc2ae0ff23beffc24c0d5784227",
           "zipHash": "cd87cbaff631c2d0e083f8bd51e30371dded66c5f44f210dabe14130d98c7160",
           "zipDigest": "sha256:c028f715edcb2410609e0cef6b1edbc022f5c2253931e94b1d15aa6fd10e7c08"
         },
@@ -3389,7 +3389,7 @@
           "immutable": false,
           "publishedAt": "2026-11-01T19:04:56Z",
           "updatedAt": "2026-11-01T19:04:56Z",
-          "tagCommit": "434c4f06f3849445acab8c8d82a849f2cca204f4",
+          "tagCommit": "f0e928e08c141c3cc63c0417b60e48714817e639",
           "zipHash": "11e5a77c2246448815ea69ac83b64007bb02373cab00d30fc478d1f3d7f3e404",
           "zipDigest": "sha256:5b1a986734810ae4ed09cade1caba908e71ca46204b47cb8ad03dfafc7d602ab"
         }
@@ -5981,7 +5981,7 @@
         "version": "1.0.0",
         "versionCode": 1,
         "commit": "e72566edde69f533b155e5bdeae04871199392cd",
-        "assetId": "RA_kwDOV6fGE84u_T4V",
+        "assetId": "RA_kwDOV6fGE84zpYs-",
         "assetName": "hollow_login_guard.zip",
         "size": 11387,
         "sha256": "4a26607097929cff8719b19895f3c8bef45f79db186c6222e5ebc3419a07ca03",
@@ -6013,7 +6013,7 @@
         "version": "1.0.1",
         "versionCode": 2,
         "commit": "44dd9b5b4e4793a591881d799da56421e1dad2ee",
-        "assetId": "RA_kwDOV6fGE84u_kbY",
+        "assetId": "RA_kwDOV6fGE84zpYrI",
         "assetName": "hollow_login_guard.zip",
         "size": 85436,
         "sha256": "a83f5346f09e6e8a5f6b63a735136a3303835aef07cff98f636e1b9557c22a71",
@@ -6046,7 +6046,7 @@
         "version": "1.0.2",
         "versionCode": 3,
         "commit": "bb474cf19d00b28e48b9757e5ca4ad9dadd67856",
-        "assetId": "RA_kwDOV6fGE84voeVb",
+        "assetId": "RA_kwDOV6fGE84zpYro",
         "assetName": "hollow_login_guard.zip",
         "size": 85439,
         "sha256": "7b6e25c450a1a92d7e9d2fa8aa7726ddf4f149eeb9156dc5e55279e2d707c6ee",
@@ -6094,9 +6094,9 @@
           "prerelease": false,
           "immutable": false,
           "publishedAt": "2026-11-27T05:38:32Z",
-          "updatedAt": "2026-11-27T05:38:32Z",
-          "tagCommit": "bb474cf19d00b28e48b9757e5ca4ad9dadd67856",
-          "zipHash": "3026aee2c3e019f8da4e4587cb6888eb71d92547896c0a5e4f155c37c2392e76",
+          "updatedAt": "2026-12-11T17:41:10Z",
+          "tagCommit": "0591083427d2074cc038fab2c5dbc08d54c82f23",
+          "zipHash": "9017cc774c4a9d8ed3f1153621c4c630d809add5c6fddfe295f635e2fd4c2ffb",
           "zipDigest": "sha256:7b6e25c450a1a92d7e9d2fa8aa7726ddf4f149eeb9156dc5e55279e2d707c6ee"
         },
         "v1.0.1": {
@@ -6107,9 +6107,9 @@
           "prerelease": false,
           "immutable": false,
           "publishedAt": "2026-11-24T18:47:00Z",
-          "updatedAt": "2026-11-24T18:47:00Z",
-          "tagCommit": "44dd9b5b4e4793a591881d799da56421e1dad2ee",
-          "zipHash": "7638cd25ead83bae48c1a2a08db38909b5be6b3f7b3a748f5a5e964731f1040e",
+          "updatedAt": "2026-12-11T17:41:10Z",
+          "tagCommit": "63aeddd1a031d5714e4a84c4630026eb014a8f26",
+          "zipHash": "02dbb8c9348542da080f620950acff09fcac6e59e02f48ec0774876fcf7ab2bd",
           "zipDigest": "sha256:a83f5346f09e6e8a5f6b63a735136a3303835aef07cff98f636e1b9557c22a71"
         },
         "v1.0.0": {
@@ -6120,9 +6120,9 @@
           "prerelease": false,
           "immutable": false,
           "publishedAt": "2026-11-24T18:26:11Z",
-          "updatedAt": "2026-11-24T18:26:11Z",
-          "tagCommit": "e72566edde69f533b155e5bdeae04871199392cd",
-          "zipHash": "e70103e43a8a27aefd41e36c281e6571a26cc640d4f746b6e39b9050e2cbc0e9",
+          "updatedAt": "2026-12-11T17:41:12Z",
+          "tagCommit": "6d29dc3e94d687d93b0121c99067cbbc51991227",
+          "zipHash": "6190f0843d54427b71b45531e539d9c166261249bb6d5a25b8076d7b86ddad06",
           "zipDigest": "sha256:4a26607097929cff8719b19895f3c8bef45f79db186c6222e5ebc3419a07ca03"
         }
       }
@@ -7606,7 +7606,7 @@
         "version": "1.0.0",
         "versionCode": 1,
         "commit": "51c3206f9a7973cfc75e4eed02ffd74dc90ca936",
-        "assetId": "RA_kwDOWKXOUc4ycLQ0",
+        "assetId": "RA_kwDOWKXOUc4zpYjU",
         "assetName": "auto_language_switch.zip",
         "size": 60359,
         "sha256": "4546715a1bc4f8d1e02d3c90cc3e83bd66edccc60d93ef0a2c150bf31024298d",
@@ -7656,9 +7656,9 @@
           "prerelease": false,
           "immutable": false,
           "publishedAt": "2026-12-07T15:49:13Z",
-          "updatedAt": "2026-12-07T15:49:13Z",
-          "tagCommit": "51c3206f9a7973cfc75e4eed02ffd74dc90ca936",
-          "zipHash": "8168e1adfe94c5e6c686cbc88dff690625652aa7ad2af9b9e751c361b9ea66df",
+          "updatedAt": "2026-12-11T17:41:01Z",
+          "tagCommit": "b46de03b3ebc77b84e4b2d4b49eef5ae75dabfd9",
+          "zipHash": "9095ffd2a6b141e408422066274092006f4c7bf78844602b544b78bdc11bf5ec",
           "zipDigest": "sha256:4546715a1bc4f8d1e02d3c90cc3e83bd66edccc60d93ef0a2c150bf31024298d"
         }
       }
@@ -8274,7 +8274,7 @@
         "version": "0.1.0",
         "versionCode": 1,
         "commit": "815a35a291f0aede935ff389ebbc6500e6df18c8",
-        "assetId": "RA_kwDOWNHYSc4zCKT3",
+        "assetId": "RA_kwDOWNHYSc4zpaT6",
         "assetName": "config_backup.zip",
         "size": 176231,
         "sha256": "fb47248ab1eddde1aff43804dd45360e3b1f85be4e18ce0400a5300e1ba49ec0",
@@ -8308,7 +8308,7 @@
         "version": "0.1.1",
         "versionCode": 2,
         "commit": "e5704b04db051e8f3315688566c982061b2f7cde",
-        "assetId": "RA_kwDOWNHYSc4zPla0",
+        "assetId": "RA_kwDOWNHYSc4zpaU4",
         "assetName": "config_backup.zip",
         "size": 176793,
         "sha256": "857be3cdad825077d78ae6577135e6889b2f63e7e1f207153e255ca57311d30d",
@@ -8357,9 +8357,9 @@
           "prerelease": false,
           "immutable": false,
           "publishedAt": "2026-12-10T09:56:21Z",
-          "updatedAt": "2026-12-10T09:56:21Z",
-          "tagCommit": "e5704b04db051e8f3315688566c982061b2f7cde",
-          "zipHash": "9b6b9923a48b937d81c885c8e4ecea7467f20f4836d2b589769cac2021200802",
+          "updatedAt": "2026-12-11T17:43:16Z",
+          "tagCommit": "8c00175fa88298aa11342766cb2f4ad2d0300559",
+          "zipHash": "1afe598ce346b411c274f604f5d78e2c65885364a15956e85b2a487583c9b79f",
           "zipDigest": "sha256:857be3cdad825077d78ae6577135e6889b2f63e7e1f207153e255ca57311d30d"
         },
         "v0.1.0": {
@@ -8370,9 +8370,9 @@
           "prerelease": false,
           "immutable": false,
           "publishedAt": "2026-12-09T16:24:14Z",
-          "updatedAt": "2026-12-09T16:24:14Z",
-          "tagCommit": "815a35a291f0aede935ff389ebbc6500e6df18c8",
-          "zipHash": "2a460db9725e6f592469f517ffa4b3b4eaecf0bf0f15ab9b909da5a623de812b",
+          "updatedAt": "2026-12-11T17:43:15Z",
+          "tagCommit": "2f4e1cf22b123e175603f9d4ee65019959a2edb3",
+          "zipHash": "59aac10ce321c71151c2e7138e85b86b02a35d3006ca6ed4781c52c3633ed181",
           "zipDigest": "sha256:fb47248ab1eddde1aff43804dd45360e3b1f85be4e18ce0400a5300e1ba49ec0"
         }
       }
