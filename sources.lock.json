@@ -1341,11 +1341,11 @@
           "releaseId": 435183617,
           "name": "v1.3.5",
           "bodyHash": "642d439fd916abe1363e0d364b2d051a2ee3a020b9837fa67a674e66fbedcb9f",
-          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "assetsHash": "12a9fe084f29f4c7231d2bd9f82b555ff8c13f4c9c59901e094a730e02c182b3",
           "prerelease": false,
           "immutable": false,
           "publishedAt": "2026-11-05T12:37:00Z",
-          "updatedAt": "2026-11-05T12:37:00Z",
+          "updatedAt": "2026-12-11T15:44:09Z",
           "tagCommit": "3e29492f4cf92b0bd6b69a29471b84accd75f670",
           "zipHash": "e96107b7a548a88f1844a9dc5c9c7950032f3d91f6dafae8a702e608a9274ffc",
           "zipDigest": "sha256:7de0a62682da29fe2f424119be25b068e4a4efe0f1f903e678e2527e8a911f62"
@@ -2572,20 +2572,6 @@
           "tagCommit": "3145b62078f218829dcab16ff7fb26b6a54bff26",
           "zipHash": "8d78f297a22a1b4306743ef5e37f9f6ed4d19b66b7145d81be07538a39e87154",
           "zipDigest": "sha256:6fb16ead7782727304975cba3801ad12e79370ec65559e787fac7fbea12e666a"
-        },
-        "v0.2.1": {
-          "releaseId": 430584445,
-          "name": "v0.2.1",
-          "bodyHash": "ecdce1186df774ef03921dbe25c0023f4a76a75764befcd81a719ee0f9b37f04",
-          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-          "prerelease": false,
-          "immutable": false,
-          "publishedAt": "2026-11-01T12:54:29Z",
-          "updatedAt": "2026-11-01T12:54:29Z",
-          "tagCommit": "009ad620464b21dbcc0e22fe9a77547ba417deff",
-          "zipHash": "68bc4f70a00a54ef7ac5143a7480498f61365b62c3ce5c539c8394859c16d1c6",
-          "zipDigest": "sha256:13127d0d94fd95ff19b45ecb482324f4af8f522e623523b4ef7eeab1e5111afe",
-          "absent": true
         }
       }
     }
