@@ -1678,7 +1678,9 @@
           },
           "cover": "assets/cover.webp"
         },
-        "mirrorUrl": "https://pypi.cnb.cool/OneDragon-Anyone/plugin-mirror-release/-/packages/packages/88/10/295be6f5e06e48ff489a7765ed299fa94897449a2bf241066bac16a0527c/bagel-0.2.1.zip"
+        "mirrorUrl": "https://pypi.cnb.cool/OneDragon-Anyone/plugin-mirror-release/-/packages/packages/88/10/295be6f5e06e48ff489a7765ed299fa94897449a2bf241066bac16a0527c/bagel-0.2.1.zip",
+        "revokedAt": "2026-12-11T15:34:57.184Z",
+        "revokedReason": "missing_asset"
       },
       "v0.3.0": {
         "version": "0.3.0",
@@ -2545,19 +2547,6 @@
           "zipHash": "2b2820cf9c4a94947f4ebaf63d42f70929a3fd5764db04d0ace01068aa8e257c",
           "zipDigest": "sha256:f78e0fa710bed73fc37d542f4a71db96d8b60e8cd14dc89efc296f4ac6313fd9"
         },
-        "v0.2.1": {
-          "releaseId": 430584445,
-          "name": "v0.2.1",
-          "bodyHash": "ecdce1186df774ef03921dbe25c0023f4a76a75764befcd81a719ee0f9b37f04",
-          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-          "prerelease": false,
-          "immutable": false,
-          "publishedAt": "2026-11-01T12:54:29Z",
-          "updatedAt": "2026-11-01T12:54:29Z",
-          "tagCommit": "009ad620464b21dbcc0e22fe9a77547ba417deff",
-          "zipHash": "68bc4f70a00a54ef7ac5143a7480498f61365b62c3ce5c539c8394859c16d1c6",
-          "zipDigest": "sha256:13127d0d94fd95ff19b45ecb482324f4af8f522e623523b4ef7eeab1e5111afe"
-        },
         "v0.2.0": {
           "releaseId": 430453420,
           "name": "v0.2.0",
@@ -2583,6 +2572,20 @@
           "tagCommit": "3145b62078f218829dcab16ff7fb26b6a54bff26",
           "zipHash": "8d78f297a22a1b4306743ef5e37f9f6ed4d19b66b7145d81be07538a39e87154",
           "zipDigest": "sha256:6fb16ead7782727304975cba3801ad12e79370ec65559e787fac7fbea12e666a"
+        },
+        "v0.2.1": {
+          "releaseId": 430584445,
+          "name": "v0.2.1",
+          "bodyHash": "ecdce1186df774ef03921dbe25c0023f4a76a75764befcd81a719ee0f9b37f04",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-01T12:54:29Z",
+          "updatedAt": "2026-11-01T12:54:29Z",
+          "tagCommit": "009ad620464b21dbcc0e22fe9a77547ba417deff",
+          "zipHash": "68bc4f70a00a54ef7ac5143a7480498f61365b62c3ce5c539c8394859c16d1c6",
+          "zipDigest": "sha256:13127d0d94fd95ff19b45ecb482324f4af8f522e623523b4ef7eeab1e5111afe",
+          "absent": true
         }
       }
     }
