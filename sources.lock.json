@@ -7784,7 +7784,7 @@
   "auction_advisor": {
     "repoId": 1487308615,
     "repo": "LLsetnow/ZenlessZoneZero-Auction-Advisor",
-    "maxVersionCode": 10,
+    "maxVersionCode": 11,
     "releases": {
       "v0.9.0": {
         "version": "0.9.0",
@@ -7857,10 +7857,45 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v0.10.0": {
+        "version": "0.10.0",
+        "versionCode": 11,
+        "commit": "f0f5ec643033884713084ba25c49e4d8e6b0a645",
+        "assetId": "RA_kwDOWKaHR84zqQ_q",
+        "assetName": "auction_advisor.zip",
+        "size": 906467,
+        "sha256": "d20e4a5bcf0b9372ce205fccd05ee2b95493f5c4f83f6220e9a6345ff68db283",
+        "verifiedAt": "2026-12-11T18:41:51.583Z",
+        "hasAppSetting": true,
+        "cover": "auction_advisor-11.png",
+        "manifest": {
+          "id": "auction_advisor",
+          "name": "拍卖大亨助手",
+          "version": "0.10.0",
+          "versionCode": 11,
+          "cover": "cover.png",
+          "summary": "绝区零全自动拍卖大亨脚本：支持全链路 RL 混合策略、329 全图鉴与 Z 级轻量 ONNX 识图、严格上下界估值与自动连打止损。",
+          "author": {
+            "name": "LLsetnow",
+            "url": "https://github.com/LLsetnow/ZenlessZoneZero-Auction-Advisor"
+          },
+          "homepage": "https://github.com/LLsetnow/ZenlessZoneZero-Auction-Advisor",
+          "risk": [
+            "ocr",
+            "filesystem",
+            "automation"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
-    "readmeCommit": "e89be0f2fd4d02723d8a302b1d72a712bec148d8",
+    "readmeCommit": "f0f5ec643033884713084ba25c49e4d8e6b0a645",
     "observed": {
       "repo": {
         "fullName": "LLsetnow/ZenlessZoneZero-Auction-Advisor",
@@ -7869,6 +7904,19 @@
         "private": false
       },
       "releases": {
+        "v0.10.0": {
+          "releaseId": 478676879,
+          "name": "v0.10.0",
+          "bodyHash": "826377e32d5de68424380aade83c2448c60611417edaa322ccfd86c64ca91e0d",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-11T18:39:54Z",
+          "updatedAt": "2026-12-11T18:39:54Z",
+          "tagCommit": "f0f5ec643033884713084ba25c49e4d8e6b0a645",
+          "zipHash": "4953f30979d33819cb445f87a3006ba9cdcb319c43446368fceb4c92cf908fca",
+          "zipDigest": "sha256:d20e4a5bcf0b9372ce205fccd05ee2b95493f5c4f83f6220e9a6345ff68db283"
+        },
         "v0.9.1": {
           "releaseId": 473232397,
           "name": "v0.9.1",
