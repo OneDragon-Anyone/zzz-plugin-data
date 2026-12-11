@@ -80,7 +80,43 @@
     },
     "rejected": {},
     "cnbDownloads": 160,
-    "readmeCommit": "424f18d7bb64df410d1349a335283854359f643e"
+    "readmeCommit": "424f18d7bb64df410d1349a335283854359f643e",
+    "observed": {
+      "repo": {
+        "fullName": "idk500/zzzod-plugin-life-on-line",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.0.2": {
+          "releaseId": 431474113,
+          "name": "v1.0.2",
+          "bodyHash": "2326aa2633cb7725959d020e8344b8006dcedeaf6ffcbfbcbc50d41aea5b235b",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-02T13:07:29Z",
+          "updatedAt": "2026-11-02T13:07:29Z",
+          "tagCommit": "424f18d7bb64df410d1349a335283854359f643e",
+          "zipHash": "ade71ebbc2480c458087cb87d426635ec14adc864d80bb3820516ee8aa27cd15",
+          "zipDigest": "sha256:c0063598a635ade68cb8babe66322e98e7812549f89205a0257b01813d0adf81"
+        },
+        "v1.0.1": {
+          "releaseId": 422528900,
+          "name": "v1.0.1",
+          "bodyHash": "4a07671bfaaad4488d9a11c4358889bc1f1f5760d98d45440386ff9330a538d3",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-24T05:04:24Z",
+          "updatedAt": "2026-10-24T05:04:24Z",
+          "tagCommit": "e3e6a402060efe3179db7c119918d806db78ca48",
+          "zipHash": "33e2769eb0124e7ffb7107b22dac75f8026ff8e2e2435fd45b9117b6b8c65683",
+          "zipDigest": "sha256:33fae1e5fcc8a011b969212d0763bc2167a8f65a220ef48f5cbdee89e018d7ef"
+        }
+      }
+    }
   },
   "music_game_26": {
     "repoId": 1244891200,
@@ -127,7 +163,43 @@
     },
     "rejected": {},
     "cnbDownloads": 81,
-    "readmeCommit": "4e0bcdce9d3d5c31b6a1798fb9702920da6bbae0"
+    "readmeCommit": "4e0bcdce9d3d5c31b6a1798fb9702920da6bbae0",
+    "observed": {
+      "repo": {
+        "fullName": "A-nony-mous/rhythm_game_v2.6_zzzod_plugin",
+        "archived": false,
+        "fork": true,
+        "private": false
+      },
+      "releases": {
+        "v1.1.0": {
+          "releaseId": 422104943,
+          "name": "v1.1.0",
+          "bodyHash": "0470b3f894a969724cd6c27f458acdae4294544f3a30bf8a3b0eacc03d72cab8",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-23T17:04:35Z",
+          "updatedAt": "2026-10-23T17:04:35Z",
+          "tagCommit": "4e0bcdce9d3d5c31b6a1798fb9702920da6bbae0",
+          "zipHash": "3bf68dd6d5d871cdcb49c18e3de3157b470398d447661f96d9fd50d4606f7cf9",
+          "zipDigest": "sha256:ac90e49b3dd5eb289542083d043fa5dcf27bc5e45433d28828890eccb5168425"
+        },
+        "v0.1.0": {
+          "releaseId": 326152234,
+          "name": "v0.1.0",
+          "bodyHash": "bb30a7bb64548eeb0c8761a863f12fe970954704a92df542d1886d8f29ee6777",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-05-20T18:09:08Z",
+          "updatedAt": "2026-05-20T18:09:08Z",
+          "tagCommit": "c9a4f809d14a69dd68bb06f8d3850fa210e1b999",
+          "zipHash": "",
+          "zipDigest": ""
+        }
+      }
+    }
   },
   "demo_plugin": {
     "repoId": 1431540916,
@@ -1152,7 +1224,342 @@
       "cbf508a9bc74904b4d2d5e9e2638cd858a1827c018c7ad5a0b4eac8758e82a52",
       "ebb1ebb349cba2106d674ffad448db9db0452a96ff8daf947fe5d0660b970888"
     ],
-    "readmeCommit": "380cae86c399f08074d475d4a0b0ebdc8285e9e7"
+    "readmeCommit": "380cae86c399f08074d475d4a0b0ebdc8285e9e7",
+    "observed": {
+      "repo": {
+        "fullName": "idk500/zzzod-plugin-inventory-scan",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.5.0": {
+          "releaseId": 467765802,
+          "name": "v1.5.0",
+          "bodyHash": "9b6886df8d35054cf42613c16c1519557f27972dc7d505fb9c6428a19d663ab9",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-03T13:12:55Z",
+          "updatedAt": "2026-12-03T13:12:55Z",
+          "tagCommit": "380cae86c399f08074d475d4a0b0ebdc8285e9e7",
+          "zipHash": "154bdcbe744859ca583ec616bf4b35869eaf9a7542ea61866348b133747b6458",
+          "zipDigest": "sha256:5f1c118c2e7f67528acf4f5bdcb7b081dbf50479f0b4cdb65101e5260aae9708"
+        },
+        "v1.4.7": {
+          "releaseId": 436530099,
+          "name": "v1.4.7",
+          "bodyHash": "272f26b8d67b3b3e06ace48e4e9bfa8156138fe980738e4b2f4adfc80369fee7",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-06T13:24:04Z",
+          "updatedAt": "2026-11-06T13:24:04Z",
+          "tagCommit": "1bb7d01004a5303d4612f15c6ede80d4cfaca42f",
+          "zipHash": "9499a4d83bd9fea9ab31542b34ffcf3bc8e6f23b48ebdc9cac1fa8655a20f5f1",
+          "zipDigest": "sha256:ebb1ebb349cba2106d674ffad448db9db0452a96ff8daf947fe5d0660b970888"
+        },
+        "v1.4.6": {
+          "releaseId": 436206629,
+          "name": "v1.4.6",
+          "bodyHash": "c810e4d6464b66330d37d70b681f1144e8f0f9891d4bd5734e77b9402ddbdc6b",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-06T07:16:08Z",
+          "updatedAt": "2026-11-06T07:16:08Z",
+          "tagCommit": "3704721d303ec6e6994069d7e778e9c529619f2a",
+          "zipHash": "a5ad69de4ba268da9636221fbb0b4d6618ba8b5bbf3c333126288932b1baf30e",
+          "zipDigest": "sha256:cbf508a9bc74904b4d2d5e9e2638cd858a1827c018c7ad5a0b4eac8758e82a52"
+        },
+        "v1.4.5": {
+          "releaseId": 436073130,
+          "name": "v1.4.5 实机两 bug 修复",
+          "bodyHash": "5bf8888428ad44bf3b711b9b25e824ac015f645f02dacffc78f3c991e3dbe850",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-06T04:12:26Z",
+          "updatedAt": "2026-11-06T04:12:26Z",
+          "tagCommit": "d477ce7446b14c2f8bd55fcbac8e7348982d0e77",
+          "zipHash": "c7ed471e2c52fac395ae92f6833723fe0acb6acf710a77087f9465ae1f1cbbac",
+          "zipDigest": "sha256:a5a5a38824e2ed21361bbc5d5229c2febc6d853a627333179e21ec08c7846a8e"
+        },
+        "v1.4.4": {
+          "releaseId": 436037447,
+          "name": "v1.4.4 翻译层修复",
+          "bodyHash": "7e53c4c6b0c351de37e392165ee497c4e95666c6e1e7210aa1f47163e7b37187",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-06T02:37:57Z",
+          "updatedAt": "2026-11-06T02:38:08Z",
+          "tagCommit": "cf280efeb94bb4683b6b20ea784516fe7f7d1154",
+          "zipHash": "00fdf2f94053933e033a1d59e76ec807fe91c567648e90c08bd16cb32b9b2ceb",
+          "zipDigest": "sha256:df326cf27cc23a30258669f078f8d9c8c7f172db97393c5bc8d552f5039242cc"
+        },
+        "v1.4.3": {
+          "releaseId": 435531428,
+          "name": "v1.4.3",
+          "bodyHash": "92f097f3e7ebf167463f35a6da8f8d90be568139f264c9f4926d8f2357a349d7",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-05T17:50:50Z",
+          "updatedAt": "2026-11-05T17:50:50Z",
+          "tagCommit": "d58fba2640d9422f7f1d7ab126b767aa9b4fa16d",
+          "zipHash": "29e73378f327d816577129ae346f004572296973d4a1943a4bea7e0ca018d589",
+          "zipDigest": "sha256:5e657683a28562349d582cb333527b5b4c28be1c7c50832cd0a6221359e8f644"
+        },
+        "v1.3.8": {
+          "releaseId": 435495649,
+          "name": "v1.3.8",
+          "bodyHash": "fae3697830baefeb6a6870ad570428827047c791490efd7ce343f3620750560e",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-05T17:16:25Z",
+          "updatedAt": "2026-11-05T17:16:25Z",
+          "tagCommit": "4d5f23f7a3c855e99239d68cb247eb597b554130",
+          "zipHash": "dcd4e77727f00f778ab2da4dbedf877189d2a4dfe21230d2ee1a2a6dafd7aac5",
+          "zipDigest": "sha256:315c76808acd6e4fa33e23a08f75420d5e895785ff637460daba2e84481e03b0"
+        },
+        "v1.3.7": {
+          "releaseId": 435420889,
+          "name": "v1.3.7",
+          "bodyHash": "442a84f4dfabb811a5ec2c0b5b5c32f2d1ddf39fa630ed2298f4325725d292db",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-05T16:05:44Z",
+          "updatedAt": "2026-11-05T16:05:44Z",
+          "tagCommit": "13cc7ea910927a93415c814f7f3265a01e000d1a",
+          "zipHash": "d6040efc6dd8ffb124d8cd118e3f252c34b073561031e33024eab120f9bb4688",
+          "zipDigest": "sha256:2bea1e542285db6bfd10030002316cbae0295462e8a3284900a28d2e76a79b74"
+        },
+        "v1.3.5": {
+          "releaseId": 435183617,
+          "name": "v1.3.5",
+          "bodyHash": "642d439fd916abe1363e0d364b2d051a2ee3a020b9837fa67a674e66fbedcb9f",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-05T12:37:00Z",
+          "updatedAt": "2026-11-05T12:37:00Z",
+          "tagCommit": "3e29492f4cf92b0bd6b69a29471b84accd75f670",
+          "zipHash": "e96107b7a548a88f1844a9dc5c9c7950032f3d91f6dafae8a702e608a9274ffc",
+          "zipDigest": "sha256:7de0a62682da29fe2f424119be25b068e4a4efe0f1f903e678e2527e8a911f62"
+        },
+        "v1.3.2": {
+          "releaseId": 432694625,
+          "name": "v1.3.2",
+          "bodyHash": "b1c85568d80a9c44c69016002b37102300733724d03d98b237640074c1c1ef62",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-03T12:51:58Z",
+          "updatedAt": "2026-11-03T12:51:58Z",
+          "tagCommit": "473534bbd567973a781de1f0c64612674a98cb46",
+          "zipHash": "72fdf133df7ee3836122e702a6fcaa8fe274decc468f8024b413b38421974b8d",
+          "zipDigest": "sha256:ca6465889709c18e0766a60ceb29522b52d31f88716678b7a87369377968c3bd"
+        },
+        "v1.3.1": {
+          "releaseId": 432309823,
+          "name": "v1.3.1",
+          "bodyHash": "146c3680fb489ad5dfad5dede8bacad325c8c53793b597522f8ac67ebc667589",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-03T05:26:42Z",
+          "updatedAt": "2026-11-03T05:26:42Z",
+          "tagCommit": "4003bc4eeaff73a542665cbde609d2421f69a6bd",
+          "zipHash": "ae01fa73624ccda8f2b475fc0a86c7b52bb1cce9723f891f5460dfc67db666fa",
+          "zipDigest": "sha256:0bc84a192c3d87ab19bbf6c934359bc3cdb0679dc5cd4b6304ae77a2bcbaa5d6"
+        },
+        "v1.3.0": {
+          "releaseId": 431603393,
+          "name": "v1.3.0",
+          "bodyHash": "670dca39dd3234512a6ec21a036de400fb6a62dad5d54f4b7c9486b8928fa160",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-02T15:05:27Z",
+          "updatedAt": "2026-11-02T15:05:27Z",
+          "tagCommit": "3ad066156456b981e67bd7fc41516be93956d6b9",
+          "zipHash": "6f82db3c0a53f984a8ab032ffa14c9c1bfc17dfa6b148dca17825eaa017b806a",
+          "zipDigest": "sha256:d17c847315f3820f6ddefa7114894fb3b1c1bee10e3402533fc03c27a768cda2"
+        },
+        "v1.2.1": {
+          "releaseId": 431473938,
+          "name": "v1.2.1",
+          "bodyHash": "b89b678925c2a84bf737f41e766130137641246a709776aeecb379b4d0d31e3a",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-02T13:07:19Z",
+          "updatedAt": "2026-11-02T13:07:19Z",
+          "tagCommit": "855d17be27a583274b6ba55ba4714b8279e2f980",
+          "zipHash": "c5caf182c35e3eb60bbab21b2bf89882a7f75b6b7538f1a88446b175efa31bb2",
+          "zipDigest": "sha256:53a12308c71a05bbbd9c484fb21e344ff06768e3c9ecb322094158817938f807"
+        },
+        "v1.1.2": {
+          "releaseId": 430632183,
+          "name": "v1.1.2",
+          "bodyHash": "df6be6a5d0472c5f97cfcc0314652fce4f2139f8a709945beb1dcb52641e1740",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-01T14:19:49Z",
+          "updatedAt": "2026-11-01T14:19:49Z",
+          "tagCommit": "4f9aa4fbb0da55d8a4313ba4651d5b3667ecedb7",
+          "zipHash": "e5a626bc5c74e1b4fd573e588861fdf9b1514db4caaab891fe2edfe1fa5ce66d",
+          "zipDigest": "sha256:78835fc4f2d9a1ccb10de6bab1f15677fe7194ebc39f9c200807bafc954c1800"
+        },
+        "v1.1.1": {
+          "releaseId": 430011307,
+          "name": "v1.1.1",
+          "bodyHash": "f55f40b17acd781ac97f69b40025e7f6969aa560d175c3903b7cf9ab885aab8b",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-31T15:16:27Z",
+          "updatedAt": "2026-10-31T15:16:30Z",
+          "tagCommit": "9d5033e74b4892fff9cabb54f57b761abfeea769",
+          "zipHash": "f1c2e8d4040a177e44d15e5ac04a0d4faba06d410951be49a9659f61f35d3e13",
+          "zipDigest": "sha256:e5553ab63747605e813faf9011b0a63bb8fd2a4825f50cd94828599bd59f2d18"
+        },
+        "v1.1.0": {
+          "releaseId": 429122944,
+          "name": "v1.1.0",
+          "bodyHash": "1d51db13ffb315b978a1bde37d5d55eaf97c1e2944e263d8d985d262c7a1deb3",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-30T14:24:23Z",
+          "updatedAt": "2026-10-30T14:24:40Z",
+          "tagCommit": "4b771b10caea083352fae5384c963ec6790c3b72",
+          "zipHash": "54658e04867541d77b8f0a71c382092e13185624537d2db0c85b09295d12c6c0",
+          "zipDigest": "sha256:f9439d91fb3905b4f64125183be2ca9276bb13e4603e864b985109740108863a"
+        },
+        "v1.0.9": {
+          "releaseId": 422927326,
+          "name": "v1.0.9",
+          "bodyHash": "0939a5055b29f07f508022543a3b7c273ae1d116c7958d0f3ae0785e853ce927",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-24T19:08:16Z",
+          "updatedAt": "2026-10-24T19:08:16Z",
+          "tagCommit": "0b9d723198538671184b03b8b60419450e95b5c7",
+          "zipHash": "0d8b6823abf84047625c6e000db29a3d8a346368220cc2b4a20ebe6ba1e1474f",
+          "zipDigest": "sha256:5a86210b30435b7bf25b52e2f398d4a2d659b2341ef8111865a4d15a810a10db"
+        },
+        "v1.0.8": {
+          "releaseId": 422914936,
+          "name": "v1.0.8",
+          "bodyHash": "590e9f11782c8a99bd2cac57528ff1b2003c55f1bd9bc9827957ff59c33066c4",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-24T18:42:21Z",
+          "updatedAt": "2026-10-24T18:42:21Z",
+          "tagCommit": "a3da29641703d93916095cad92906a65c9e3d898",
+          "zipHash": "e117c654504a1d93477913e0de214dd8797f9cd5541abb422da819cb803dabb2",
+          "zipDigest": "sha256:6131bf0e87dbcd03f84f9c366a261c53959707919a58645af207ccdc864518d0"
+        },
+        "v1.0.7": {
+          "releaseId": 422888611,
+          "name": "v1.0.7",
+          "bodyHash": "b9017ece49427ad584d387881bc874776359f2181f187a0f7768c4d24ef1ef25",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-24T17:50:28Z",
+          "updatedAt": "2026-10-24T17:50:28Z",
+          "tagCommit": "7f4d82de80d0434f1e333d7ac32257284e1a0429",
+          "zipHash": "78faa98067025b956c4bd9467fab32e558f01a601f3ae2b7799759790c7fa7a7",
+          "zipDigest": "sha256:c3021b91d10bb47ab93365393e7ac69a5e865fead1bab9cfce7a6966ed7957ba"
+        },
+        "v1.0.6": {
+          "releaseId": 422865054,
+          "name": "v1.0.6",
+          "bodyHash": "bc88e03594ea071c84b5e8b927e550ae8a71c9ac0d3c416e5e1284802f9c5d13",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-24T17:05:35Z",
+          "updatedAt": "2026-10-24T17:05:35Z",
+          "tagCommit": "750460ce7777b72f53e91e25ef0496e219c90b7b",
+          "zipHash": "4f942656c661adea028c8a8e8b1535459d118dc9b9ecc583eabe62d59e683448",
+          "zipDigest": "sha256:b5539488ecd00eb7532f68d3982449f0c2a7c5eae6a16bfee88a5d738120de9c"
+        },
+        "v1.0.5": {
+          "releaseId": 422846073,
+          "name": "v1.0.5",
+          "bodyHash": "5358cc9e54e4d76080d851ac827b7d9abd1f3bbae73f34a97799f8e36ba206b8",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-24T16:29:24Z",
+          "updatedAt": "2026-10-24T16:29:24Z",
+          "tagCommit": "a5302dbe8c4cae7df0dede52169a94a0faf85d6e",
+          "zipHash": "aa4b296e6d9c97087e5c0732b45a3901f1f4c476503e20a4c6abec6b9a91db90",
+          "zipDigest": "sha256:52f3b79b2099f2193e9e153d6f5213af9d680fa1c4fc92f58ec57fe816e74128"
+        },
+        "v1.0.4": {
+          "releaseId": 422842125,
+          "name": "v1.0.4",
+          "bodyHash": "b7b2520a69d143075c6643dbdce0ffd9aa292cba039b2a7a2161cb943e144acb",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-24T16:21:58Z",
+          "updatedAt": "2026-10-24T16:21:58Z",
+          "tagCommit": "f05d9b4bb4e1484f11d7101d13fd3bdb30ceafcc",
+          "zipHash": "25bd14d04f3f38e0b85dc36ebcb9d77b52c4b927f1a3b03c39081b5a697b7707",
+          "zipDigest": "sha256:9119c7e0ec6eb2bbefc1dde2de1993d42183e652c613cdca025ec5059c88ee99"
+        },
+        "v1.0.3": {
+          "releaseId": 422818379,
+          "name": "v1.0.3",
+          "bodyHash": "6c1e93fdde26dcc85e25344f8b8685fd228d49da045ebd474c1c964f484db0ff",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-24T15:36:50Z",
+          "updatedAt": "2026-10-24T15:36:50Z",
+          "tagCommit": "909887ba46434b9de040013605469aaebb7ccd8f",
+          "zipHash": "00686eb8b0b5dc45f8e697d60669d300b7f0a96d80be5ac48238493b4d78e751",
+          "zipDigest": "sha256:4995d322381a258d78277e1bcb7bd0dbe7239905e218fe67b500fe187134f35e"
+        },
+        "v1.0.2": {
+          "releaseId": 422772923,
+          "name": "v1.0.2",
+          "bodyHash": "c5bdb6567654a9f5b735e6f62c1385b1b9b21521100343840bb496a6d4ed862f",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-24T14:15:50Z",
+          "updatedAt": "2026-10-24T14:15:50Z",
+          "tagCommit": "91e7831176951b62c93354890600b0bdc7efd970",
+          "zipHash": "dc1f925d993cede527ef0d02194d0aa4acca70111c8e6a19af443e61530ef1e3",
+          "zipDigest": "sha256:f0a04b0e77e198df421a6760e7e272eacf7d33c0c6c44a62cf7eade040de9d0b"
+        },
+        "v1.0.1": {
+          "releaseId": 422763338,
+          "name": "v1.0.1",
+          "bodyHash": "1e0752602671bb2f3eb178f99259804d731ce6b3aa33507e23f42ac89ccc76a8",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-24T13:57:46Z",
+          "updatedAt": "2026-10-24T13:57:46Z",
+          "tagCommit": "69cec90ddf9970beb73b345c2bb0df89f2367b5d",
+          "zipHash": "6946fb384cc548fb7abd8f985e224b2bc20e17e9724cb26c7b3c28274b175f73",
+          "zipDigest": "sha256:c465deb194888392f4a01aa8ab4a9cf1013428c6a2ae7d2c6a4e85dad00e7199"
+        }
+      }
+    }
   },
   "bagel": {
     "repoId": 1440859224,
@@ -1908,7 +2315,277 @@
       "1:20827b979b38d41de94d9c27fe42ea5e7d08ddb69f4bcc44af5ccd555a756758",
       "1:8ef11a40b85192753d297e21acfd1000d32354754ae2b6f1042a9ddb6b5e20de"
     ],
-    "readmeCommit": "e715536ef2bdc538a4c754e71071bf9fae6ec823"
+    "readmeCommit": "e715536ef2bdc538a4c754e71071bf9fae6ec823",
+    "observed": {
+      "repo": {
+        "fullName": "Cora093/zzz-bagel-plugin",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.0.1": {
+          "releaseId": 474603731,
+          "name": "v1.0.1",
+          "bodyHash": "c10e0f83a6bb49852507e7dd48b1128147508018f34c0b821df0176b2819e1a3",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-09T02:36:26Z",
+          "updatedAt": "2026-12-09T02:36:37Z",
+          "tagCommit": "e715536ef2bdc538a4c754e71071bf9fae6ec823",
+          "zipHash": "ea65f6c05d5d29021bae4542a9dd150d9e226cafa7f2a11405d4fa3812ccbb32",
+          "zipDigest": "sha256:9f1817d2e4fd068c527c876b96d2d6a9e3b3a38cb3ecbf304b570db34701d0cd"
+        },
+        "v1.0.0": {
+          "releaseId": 470978135,
+          "name": "v1.0.0",
+          "bodyHash": "a0fd79413d5167f9215d64ce712fd81ede67989b9d43ea0c2f714b31b199eed2",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-06T07:09:54Z",
+          "updatedAt": "2026-12-06T07:10:06Z",
+          "tagCommit": "feaf354fef42c4b087ee12436b33901f7aa9059e",
+          "zipHash": "5659b1be64953a136bc44b22543e7a7adfa2a65af67f0737a32ae9e1888f694e",
+          "zipDigest": "sha256:6ec14ead21139e0b99b17d77157ffbb5e3c5c88b7db74792edb56056a72da590"
+        },
+        "v0.7.0": {
+          "releaseId": 466758858,
+          "name": "v0.7.0",
+          "bodyHash": "ff9eee8c3adde2d5c1239b1fd1d8e6d587ac72c8227bbb5bf0ffb0e3805a0cb8",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-02T19:12:42Z",
+          "updatedAt": "2026-12-02T19:13:01Z",
+          "tagCommit": "aaab4aceb3eaa7e4e08d35b0bc7e9aa4e9fc610f",
+          "zipHash": "d7b6d634e902b8e50dbbf15fd5976a94ba37d9c29a860b1ef1354c865e82da8b",
+          "zipDigest": "sha256:26fe191eefcfcd4e445dc8297beea1e558331dc634adc2c2cd391ff114a94b80"
+        },
+        "v0.6.6": {
+          "releaseId": 462895570,
+          "name": "v0.6.6",
+          "bodyHash": "a0d424597d212b68497f16a9f213c0ff5db327784b594e3143a91714f6b9272b",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-30T03:53:35Z",
+          "updatedAt": "2026-11-30T03:53:45Z",
+          "tagCommit": "b7864122dbd8f88ff8a4a97e7076d518f7270542",
+          "zipHash": "d4a445ad8f1ccc98ae1908f90bacb199d2197f05f2942f864538d92caf6ed86d",
+          "zipDigest": "sha256:608a929bbd80ace43be8abe602f43b36e39feab49c2dddc903557dbd8ebb1589"
+        },
+        "v0.6.5": {
+          "releaseId": 460537311,
+          "name": "v0.6.5",
+          "bodyHash": "e2b2564797503e29e3021dcbb19577f1c39bf8c1bd50a3b96acaea4d2dd1bcf5",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-27T11:50:03Z",
+          "updatedAt": "2026-11-27T11:50:13Z",
+          "tagCommit": "9f5a1b7713720277147b811dfd1825930930d930",
+          "zipHash": "3acdc3ee44a7bfaa945e0481bdb1f4356b6ce990d4f7dc12021a037efcb7cc1a",
+          "zipDigest": "sha256:7fb90efc4c493749a482718b0920c914296624f350d46740bd992af97103d3b7"
+        },
+        "v0.6.4": {
+          "releaseId": 458356288,
+          "name": "v0.6.4",
+          "bodyHash": "ca78ddc4d62efefa4e4f855d282339c0ab2bf2fd7d80717268aefbd9cbaeb011",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-25T16:30:10Z",
+          "updatedAt": "2026-11-25T16:30:19Z",
+          "tagCommit": "696a2028c8bd9e7ab4d0d10ddfaaa4c1d563137d",
+          "zipHash": "fb6fa41a695b4ff034f13b763f0eee5a9a85755cad99ac3a2e854a12ebdf0264",
+          "zipDigest": "sha256:737a0627e33276b3bd005d81ecdd9638cdcc003a7ad2d1a75d29b7fba4ebaf9f"
+        },
+        "v0.6.3": {
+          "releaseId": 456835465,
+          "name": "v0.6.3",
+          "bodyHash": "47b0a894b8e6fcbff6c7106d480cb11b5b6a4a139857a3e4cd3beb07f24b7992",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-24T13:54:32Z",
+          "updatedAt": "2026-11-24T13:54:42Z",
+          "tagCommit": "e2469b99110a683ad24b1363df0c2e1216356ac9",
+          "zipHash": "10e587a2e14e17ba9f07748e9496830071ec1fc37a49886870d215d130225e60",
+          "zipDigest": "sha256:9e5d956da07e49e328a61827faf993a43c619437efa9ff68d06f68fd601e127f"
+        },
+        "v0.6.2": {
+          "releaseId": 455434645,
+          "name": "v0.6.2",
+          "bodyHash": "919ef6ce01e39cbba4b72743a29e11afb0ec174ae2eedda52d5caec5af232cd4",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-23T13:01:58Z",
+          "updatedAt": "2026-11-23T13:02:11Z",
+          "tagCommit": "e49672b52fdf122cddf6e996feda20f8761b43bb",
+          "zipHash": "dfb73f030ca819c8f19407a223217a88db4169bc0666ccfca07e0d36687c3ecd",
+          "zipDigest": "sha256:47f670f1c457a9c77c9f3de266c1da771289f969a58a20c80de50ede0338cbea"
+        },
+        "v0.6.1": {
+          "releaseId": 454624710,
+          "name": "v0.6.1",
+          "bodyHash": "2a9fc2169411d850dc8cc0c9e03ebf2b65b795ca32608988be89d2500e48482d",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-22T17:36:19Z",
+          "updatedAt": "2026-11-22T17:36:32Z",
+          "tagCommit": "a703541ed1fc93c99018581e43c23cdb7bcced96",
+          "zipHash": "b2dcddcc88069762ea03cd88f6d344bdf32756f7b823d06bec31239c4c032322",
+          "zipDigest": "sha256:ccbe4c75aed7b2eb57390266f34c7bcd670466baa4ca71d71343e0fe75f92f34"
+        },
+        "v0.6.0": {
+          "releaseId": 453516231,
+          "name": "v0.6.0",
+          "bodyHash": "9db52f22e021631bd5be630f468e73e504265c12a89bbd181d6c33ddddc9982e",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-21T07:22:58Z",
+          "updatedAt": "2026-11-21T07:33:12Z",
+          "tagCommit": "db0dd78022a7fe6b1a56494a8f9ff34255c0d43b",
+          "zipHash": "ad17e36a7252afa58184a3ae073c1fb7c32d6c8321df043f5c1ccaf88f4d8c08",
+          "zipDigest": "sha256:5f67cd064fe14f64d21936d8376896ab574490d9341e5b5cf0ba8202b2508504"
+        },
+        "v0.5.0": {
+          "releaseId": 447055876,
+          "name": "v0.5.0",
+          "bodyHash": "35d8fbecfb947a0404d82ff770b6f92012a7b3ef14e7ad67bab4a1332fc9dc04",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-16T13:08:53Z",
+          "updatedAt": "2026-11-16T13:08:53Z",
+          "tagCommit": "3091e7f4de036ddceacd67b260ae6a5dcd1e5a14",
+          "zipHash": "5db77383a85fecb93fae503010cc6dbb534018a7955de3b71cd39cf7bf3709dc",
+          "zipDigest": "sha256:141be0575eb9006d60c9a105a600311aeaa452930a2ad75cfdf18284801769f5"
+        },
+        "v0.4.0": {
+          "releaseId": 445054277,
+          "name": "v0.4.0",
+          "bodyHash": "611b4d14f516a0a9fd1c23867b69d8f741093642bdcf06d1cbf5c3b01a7857f6",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-14T05:53:46Z",
+          "updatedAt": "2026-11-14T05:53:46Z",
+          "tagCommit": "3a25b648879e4c6a4e7efda6ca5a3d754d01cf98",
+          "zipHash": "0d0c48f817ce751f532db805ed52aaf27d2fed012bb0f740281593046a206869",
+          "zipDigest": "sha256:e96aa32e9b214b3d9b51a1b95e2cc1aa986d9dbd02c2c0da81601c4167859962"
+        },
+        "v0.3.4": {
+          "releaseId": 437578141,
+          "name": "v0.3.4",
+          "bodyHash": "fd043f69bd04d79820842a368c6a5e4bda9a54e25af840db8383043b7b20aa66",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-07T12:57:37Z",
+          "updatedAt": "2026-11-07T13:00:04Z",
+          "tagCommit": "8a13545d0af27cc7a23c4cecef464a0e84fb4e5f",
+          "zipHash": "dc62f53a1435c416a0a2588b0e4c36314869415c8c2f58f489df58221eebc7a0",
+          "zipDigest": "sha256:8ef11a40b85192753d297e21acfd1000d32354754ae2b6f1042a9ddb6b5e20de"
+        },
+        "v0.3.3": {
+          "releaseId": 434177435,
+          "name": "v0.3.3",
+          "bodyHash": "a4f5a6012708185677401fd1ec0825d06c28bc64c3aab6b45e7a548e2465a1d0",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-04T16:37:13Z",
+          "updatedAt": "2026-11-04T16:37:13Z",
+          "tagCommit": "11fcaf32fe0eda80c682168b55085718efad8743",
+          "zipHash": "23c63724ab64db00799dc5b2027894aafdc3b92fd708d25492c20abfcf510915",
+          "zipDigest": "sha256:20827b979b38d41de94d9c27fe42ea5e7d08ddb69f4bcc44af5ccd555a756758"
+        },
+        "v0.3.2": {
+          "releaseId": 432675607,
+          "name": "v0.3.2",
+          "bodyHash": "ec8502b994ea53839f514a0aff90a0865d3bdfcba33ad2050f7e61aaaf3d1c4f",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-03T12:36:45Z",
+          "updatedAt": "2026-11-03T12:36:45Z",
+          "tagCommit": "d1db7f72166518f0f233bb51206b2f5e4594e02d",
+          "zipHash": "228d1e27b1307ba1b7c4687a6f3559584f1e0fe6eae7c8c36c28dcb7072af636",
+          "zipDigest": "sha256:ec7c09059ecf6b5b036040b72f9f592035565b2379e6376ab0e4805c35b76ed6"
+        },
+        "v0.3.1": {
+          "releaseId": 431891706,
+          "name": "v0.3.1",
+          "bodyHash": "56c227863868a8ed69519f801905180572d664a4e9cb30552e8e6750bc4720b4",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-02T19:41:36Z",
+          "updatedAt": "2026-11-02T19:41:36Z",
+          "tagCommit": "1d4b0534986f9355dd176c86c2d138d621047777",
+          "zipHash": "4f0d0eedd0c95ab8c00b7d8c87a727a2c2238c881cb7fd6ec616bbdb4684578c",
+          "zipDigest": "sha256:7e1f0392bd8f62264258ab0666a7a4e56fff16f9d0767e615ffb13927f38decc"
+        },
+        "v0.3.0": {
+          "releaseId": 431637142,
+          "name": "v0.3.0",
+          "bodyHash": "b0941ddd74ebf2cdb1003b3a75944b2c5a9c646874b61be68f41bed47013fcf4",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-02T15:35:33Z",
+          "updatedAt": "2026-11-02T15:35:33Z",
+          "tagCommit": "e65622d7981e2c7c4f4f217a4c356c50bb54e6c2",
+          "zipHash": "2b2820cf9c4a94947f4ebaf63d42f70929a3fd5764db04d0ace01068aa8e257c",
+          "zipDigest": "sha256:f78e0fa710bed73fc37d542f4a71db96d8b60e8cd14dc89efc296f4ac6313fd9"
+        },
+        "v0.2.1": {
+          "releaseId": 430584445,
+          "name": "v0.2.1",
+          "bodyHash": "ecdce1186df774ef03921dbe25c0023f4a76a75764befcd81a719ee0f9b37f04",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-01T12:54:29Z",
+          "updatedAt": "2026-11-01T12:54:29Z",
+          "tagCommit": "009ad620464b21dbcc0e22fe9a77547ba417deff",
+          "zipHash": "68bc4f70a00a54ef7ac5143a7480498f61365b62c3ce5c539c8394859c16d1c6",
+          "zipDigest": "sha256:13127d0d94fd95ff19b45ecb482324f4af8f522e623523b4ef7eeab1e5111afe"
+        },
+        "v0.2.0": {
+          "releaseId": 430453420,
+          "name": "v0.2.0",
+          "bodyHash": "966a2d2afe3de66f6c10c4775d15063fb6d18d52340a90d373b5ac21f2a6dcb3",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-01T09:34:52Z",
+          "updatedAt": "2026-11-01T09:34:52Z",
+          "tagCommit": "a4ad1d7f5adc3b3aa380754c1bba868d8d721c5a",
+          "zipHash": "e123832d7785ee652720a36e459031b315a3e19bcbe13b82b156479538678abc",
+          "zipDigest": "sha256:b7c8f6a6281580cd2331281ca0fe231b323ca3a416cdd8d2692533b6701c648b"
+        },
+        "v0.1.0": {
+          "releaseId": 429967429,
+          "name": "v0.1.0",
+          "bodyHash": "306e0da369099a59fc7fccec6684addfbd051609f152910c3d10b8c7c2cd0f9c",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-31T13:53:08Z",
+          "updatedAt": "2026-10-31T13:53:08Z",
+          "tagCommit": "3145b62078f218829dcab16ff7fb26b6a54bff26",
+          "zipHash": "8d78f297a22a1b4306743ef5e37f9f6ed4d19b66b7145d81be07538a39e87154",
+          "zipDigest": "sha256:6fb16ead7782727304975cba3801ad12e79370ec65559e787fac7fbea12e666a"
+        }
+      }
+    }
   },
   "battery_exchange": {
     "repoId": 1440879046,
@@ -2108,7 +2785,82 @@
       "1:fa72e3efdd736d5401eb0c3631d2ffc66ea89608566112018f341724f8621bd9",
       "1:3f84a344cc531dea8d84a1a2389015bb08435c2fe484e9216b99be019f6799d9"
     ],
-    "readmeCommit": "8bc590d4d27ecb4d28af23a705483ed9c249f8a2"
+    "readmeCommit": "8bc590d4d27ecb4d28af23a705483ed9c249f8a2",
+    "observed": {
+      "repo": {
+        "fullName": "idk500/zzzod-plugin-battery-exchange",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.0.4": {
+          "releaseId": 435183866,
+          "name": "v1.0.4",
+          "bodyHash": "4a67e777e4a2f49cee8efedbee2d3f0e84ac11ab63c721d5d5c04283db25396e",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-05T12:37:15Z",
+          "updatedAt": "2026-11-05T12:37:15Z",
+          "tagCommit": "339fa7e0915c913dfa6b69e8f7a1476a72e04efd",
+          "zipHash": "6bf96a5e9761fe29fba516facb0f3fa6be9816760370d6b1a61846cbf1d9c550",
+          "zipDigest": "sha256:3f84a344cc531dea8d84a1a2389015bb08435c2fe484e9216b99be019f6799d9"
+        },
+        "v1.0.3": {
+          "releaseId": 431473970,
+          "name": "v1.0.3",
+          "bodyHash": "35f9192f94abcda9d4e7fcf82e88f632e346f4eb335a3d3935d3fafaa9ce5f56",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-02T13:07:21Z",
+          "updatedAt": "2026-11-02T13:07:21Z",
+          "tagCommit": "e78314330cda5430742770d8fae37faed66fca9d",
+          "zipHash": "92d56637fa219dd7b0fb9125fdf5073387602629b674311d13ea9385c9698f01",
+          "zipDigest": "sha256:fa72e3efdd736d5401eb0c3631d2ffc66ea89608566112018f341724f8621bd9"
+        },
+        "v1.0.2": {
+          "releaseId": 430621843,
+          "name": "v1.0.2",
+          "bodyHash": "222b591b27d10c3818ab6aaf600c3f2cb6a4040e7e2c58da4ed595adfafb1867",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-01T14:01:53Z",
+          "updatedAt": "2026-11-01T14:01:53Z",
+          "tagCommit": "fb64f2de2adfa9ea19710a1081a9259c8e9e7e9a",
+          "zipHash": "f93214f830501a82713f1d8c45a8743fd1a72bf76092f313fde333502575b212",
+          "zipDigest": "sha256:16d1313274d32bec4e00646c8a58bfcbf14d662d38eb72fbeb8490aad960257f"
+        },
+        "v1.0.1": {
+          "releaseId": 430011570,
+          "name": "v1.0.1",
+          "bodyHash": "2de566f7d0c51b0a9c2ae7e8ff093c347b690de465f53d643ca7508f360da8ab",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-31T15:16:58Z",
+          "updatedAt": "2026-10-31T15:16:58Z",
+          "tagCommit": "3411a4971cf4c84f3cf8598e0ab57ecc947a49da",
+          "zipHash": "b3be1c0a0f1eacc931a62d2b773a86f6098a2cbe388b548cb0f17866efa0d0fb",
+          "zipDigest": "sha256:40935bd0577fdac67a096b07ab57624d1729863a03340dfdca7cae87beecf5d5"
+        },
+        "v1.0.0": {
+          "releaseId": 429961710,
+          "name": "v1.0.0",
+          "bodyHash": "70da9d8c6a9b905136b2e6f313ef82f87ecabfcfc673bc1f234bc992f1b85564",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-31T13:42:00Z",
+          "updatedAt": "2026-10-31T13:42:00Z",
+          "tagCommit": "a14d98c93f464463f8b0dea17f6d48cf48251449",
+          "zipHash": "42ba0db53c98d5717f2edd33e0fbc44c8992df9b6f1e351d16ff4bc1b8a852ac",
+          "zipDigest": "sha256:e8068c8814bf73a47651ee0db48b5f37794666c0a96a3a0e76e8a4ceb56884f9"
+        }
+      }
+    }
   },
   "graphics_restore": {
     "repoId": 1442127559,
@@ -2342,7 +3094,95 @@
     },
     "rejected": {},
     "cnbDownloads": 101,
-    "readmeCommit": "1119c6c23d7ad6b26fe0c886faa5d3e6c3da3264"
+    "readmeCommit": "1119c6c23d7ad6b26fe0c886faa5d3e6c3da3264",
+    "observed": {
+      "repo": {
+        "fullName": "kinggod899/graphics_restore",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.5.0": {
+          "releaseId": 472529634,
+          "name": "v1.5.0",
+          "bodyHash": "b5e23818fe209716b5e40eff41af74e3b4ac5e4129a027aa6c8be7a7520a20c3",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-07T15:48:49Z",
+          "updatedAt": "2026-12-07T15:48:49Z",
+          "tagCommit": "1119c6c23d7ad6b26fe0c886faa5d3e6c3da3264",
+          "zipHash": "1742bd5dc9b0710593262d8f98ef30ae5342539a7725d99ab1bffd6137adfa4e",
+          "zipDigest": "sha256:66e3da037f0ccda051e6a834799f28c88679de041f14bee0a15417a7cca3bcae"
+        },
+        "v1.4.0": {
+          "releaseId": 445356995,
+          "name": "v1.4.0",
+          "bodyHash": "65aeefb8aa3fed51554693e759c9c1dec945b78c1c58dba63b4e11002569c801",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-14T14:36:33Z",
+          "updatedAt": "2026-11-14T14:36:33Z",
+          "tagCommit": "d40e6bf198a8ddbf1fb5778d6c682f4ed478a0bf",
+          "zipHash": "9ab75e3565f9fabe7d167b3810e9d6081ce936fbf6de9b0bb5b080074e05fff7",
+          "zipDigest": "sha256:57e5a2dd08bd0dcea963438fea887bce9521707c4a55e0a226f4d7cbc1cbba1b"
+        },
+        "v1.3.0": {
+          "releaseId": 432467967,
+          "name": "v1.3.0",
+          "bodyHash": "2e5627ab456051ec539c672e1540acdb1f93780fc95af55eb16f3fbc843fb155",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-03T09:03:17Z",
+          "updatedAt": "2026-11-03T09:03:17Z",
+          "tagCommit": "61d9f6da4d9be757513bb41afdd316f190b48654",
+          "zipHash": "9580f98451fd3566aeae1adf247bbdf41d1ba860a590bb94e73cdc882cde4c49",
+          "zipDigest": "sha256:45aa40920795793848e77202caa6bb27933f6d6de613f1d70fd34231305c0408"
+        },
+        "v1.2.0": {
+          "releaseId": 432430320,
+          "name": "v1.2.0",
+          "bodyHash": "bb53cb90c6ec835180b3ef1a4ff694642fe9db78cc459764513b36d007c35441",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-03T08:22:44Z",
+          "updatedAt": "2026-11-03T08:22:44Z",
+          "tagCommit": "278f40570c70a06585dfb97b244cc4f382c72c56",
+          "zipHash": "7fd37e0a20b554cca5ca4bcdb986a39db63230c703965a5535012e75334d207b",
+          "zipDigest": "sha256:e63ce86988d0445b6b5b38afe87ecf19b57748a5127f5943a0fa297c3d7f8c8b"
+        },
+        "v1.1.0": {
+          "releaseId": 430937999,
+          "name": "v1.1.0",
+          "bodyHash": "db78b32fe65f960abf111ff6a7ede68dc45f75114b2f6e1a011669ea2278a5fb",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-01T23:49:53Z",
+          "updatedAt": "2026-11-01T23:49:53Z",
+          "tagCommit": "cd951d7a66581dc1e447222bd5552aa11b079d5a",
+          "zipHash": "1e3ce18cf1459014581142bbe825918a040507ebef2d363f3d796f52a3bbbc40",
+          "zipDigest": "sha256:8b3b626afd633274d7e454a04df273c33d7b04732873f630232e99f15988aecd"
+        },
+        "v1.0.0": {
+          "releaseId": 430793310,
+          "name": "v1.0.0",
+          "bodyHash": "c6fdeecfc4b5edbf38b00971ef2acbd7e3a57530c39bae1cd33da1cf16d13b09",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-01T19:05:02Z",
+          "updatedAt": "2026-11-01T19:05:02Z",
+          "tagCommit": "dbe3d9afae9c0f197f8dd52f6cafe6272492316c",
+          "zipHash": "1a83fd599c15423a1214cd4076174d244e0fead11e64532a7deff139f42d7872",
+          "zipDigest": "sha256:faec7dfd67eefe86b52e5c9e5fa5e516f161173bfd9b9b56e6aa65d86e64641d"
+        }
+      }
+    }
   },
   "graphics_low": {
     "repoId": 1442127504,
@@ -2503,7 +3343,69 @@
     },
     "rejected": {},
     "cnbDownloads": 118,
-    "readmeCommit": "016f94405a3edcbd21ed61caeeb0afca6c9a1e7a"
+    "readmeCommit": "016f94405a3edcbd21ed61caeeb0afca6c9a1e7a",
+    "observed": {
+      "repo": {
+        "fullName": "kinggod899/graphics_low",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.3.0": {
+          "releaseId": 445356866,
+          "name": "v1.3.0",
+          "bodyHash": "e21105cd1310498e6af3b43cd4418ad0df64d01b4c944bfd0ab6437b261eec74",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-14T14:36:23Z",
+          "updatedAt": "2026-11-14T14:36:23Z",
+          "tagCommit": "016f94405a3edcbd21ed61caeeb0afca6c9a1e7a",
+          "zipHash": "19b34aa43b5c008c55171c9a887daeb620f92a1cec42fafc4879c0c22876e8f9",
+          "zipDigest": "sha256:c34b42a6ef4a05b0b6ee08def2b8ad981f904ebcb65c263c8aff11f8e6372a08"
+        },
+        "v1.2.0": {
+          "releaseId": 432467801,
+          "name": "v1.2.0",
+          "bodyHash": "c917c06b2df1c5e1efc1351007311b0b18a3a704b72fd030077f758d887a6b53",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-03T09:03:06Z",
+          "updatedAt": "2026-11-03T09:03:06Z",
+          "tagCommit": "3ae9d9c45f90fce4a2c31a22158a2e33132fcc17",
+          "zipHash": "f685903e1f32daf907d2c05221dafd5b7d179e449bc113490421f012a73f47ab",
+          "zipDigest": "sha256:cf206da620d39cd3de5edefe56df90dd267524ab871539530a59a4320e6c191d"
+        },
+        "v1.1.0": {
+          "releaseId": 430938121,
+          "name": "v1.1.0",
+          "bodyHash": "d771d8804997c863e8f3ef758902eef4438093ff6de8b81dc4fde71c61fb2407",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-01T23:50:10Z",
+          "updatedAt": "2026-11-01T23:50:10Z",
+          "tagCommit": "6a7502ff8e6af5681d9634623420a68dd2ae1c9a",
+          "zipHash": "cd87cbaff631c2d0e083f8bd51e30371dded66c5f44f210dabe14130d98c7160",
+          "zipDigest": "sha256:c028f715edcb2410609e0cef6b1edbc022f5c2253931e94b1d15aa6fd10e7c08"
+        },
+        "v1.0.0": {
+          "releaseId": 430793258,
+          "name": "v1.0.0",
+          "bodyHash": "7606f59ad1b332c79ed2a5db4f949f90e95f70f1d78d446995df14881b9601cd",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-01T19:04:56Z",
+          "updatedAt": "2026-11-01T19:04:56Z",
+          "tagCommit": "434c4f06f3849445acab8c8d82a849f2cca204f4",
+          "zipHash": "11e5a77c2246448815ea69ac83b64007bb02373cab00d30fc478d1f3d7f3e404",
+          "zipDigest": "sha256:5b1a986734810ae4ed09cade1caba908e71ca46204b47cb8ad03dfafc7d602ab"
+        }
+      }
+    }
   },
   "disc_cleanup": {
     "repoId": 1440878973,
@@ -2738,7 +3640,95 @@
       "1:f2638b4fa87b5caec498330529149b093dbdcc897ecb1bc9bd8264e9057ed7a9",
       "1:8dea5661af8850b966d888284c7d8d6ba34f0769697e2abd90afae6221db0353"
     ],
-    "readmeCommit": "935b5294610c472e297943da33d462453b466e86"
+    "readmeCommit": "935b5294610c472e297943da33d462453b466e86",
+    "observed": {
+      "repo": {
+        "fullName": "idk500/zzzod-plugin-disc-cleanup",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.0.6": {
+          "releaseId": 436206660,
+          "name": "v1.0.6",
+          "bodyHash": "caebb44e1511ab691ecac6435aa60c6731117740cec0086ef43dd88a14ab2137",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-06T07:16:11Z",
+          "updatedAt": "2026-11-06T07:16:11Z",
+          "tagCommit": "935b5294610c472e297943da33d462453b466e86",
+          "zipHash": "d2d326c0cfc02cc1ea89bb7c5c7e927b317ca284c9d81e75fb8c7dc24dcf98d6",
+          "zipDigest": "sha256:b91892bd0c2fd59f907959bf69927830fbd143d3071fb6f0125a1235c1dc72b6"
+        },
+        "v1.0.5": {
+          "releaseId": 436037610,
+          "name": "v1.0.5 新套装矩阵",
+          "bodyHash": "d3fae3073c6af0a0b71a42cbe4731a12653cf96896804888f7c551c58c4d5329",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-06T02:38:12Z",
+          "updatedAt": "2026-11-06T02:38:19Z",
+          "tagCommit": "20c3317c568192277082abd08e296538b13cb731",
+          "zipHash": "1296855c5440cab2a5746a434af269119d88e03fdc1e0e9ed15af06d2d7b1601",
+          "zipDigest": "sha256:8dea5661af8850b966d888284c7d8d6ba34f0769697e2abd90afae6221db0353"
+        },
+        "v1.0.4": {
+          "releaseId": 435183784,
+          "name": "v1.0.4",
+          "bodyHash": "e24677507d0f6641d2748449bfde3cb42b7b93784688f71eab8b8972373c5a80",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-05T12:37:10Z",
+          "updatedAt": "2026-11-05T12:37:10Z",
+          "tagCommit": "e3e03d97480af0782c2745ae4f4df320a0fee951",
+          "zipHash": "aacb2bafa637ce04cf4bafb5a757aa3c19c84c789d996a6a69bc4eb431d589cf",
+          "zipDigest": "sha256:f2638b4fa87b5caec498330529149b093dbdcc897ecb1bc9bd8264e9057ed7a9"
+        },
+        "v1.0.2": {
+          "releaseId": 430622693,
+          "name": "v1.0.2",
+          "bodyHash": "dd3ffd76939b68c68ac04b1a07691acf7efb279ff4b23bf3944cba07d125455e",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-01T14:03:14Z",
+          "updatedAt": "2026-11-01T14:03:14Z",
+          "tagCommit": "c829921f367b4b3f3ae24269f90a66188f6fa924",
+          "zipHash": "053b42b9a5c7d5e455952c9918e98acbe8a0f301b8adfad9f4c76fbeb5381114",
+          "zipDigest": "sha256:d3cc8885ff40d43911161a6257f0547846c66af246a76bd0ea072174c2f3bd17"
+        },
+        "v1.0.1": {
+          "releaseId": 430011512,
+          "name": "v1.0.1",
+          "bodyHash": "62a143c78846aa83c3f82a254972bc9facaaf41b2a39433b2683cf39070e8cd3",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-31T15:16:51Z",
+          "updatedAt": "2026-10-31T15:16:51Z",
+          "tagCommit": "35456279796daaff88250506d319b796f804bc3a",
+          "zipHash": "e58de9991aa0413369ee303096efa3f448ccfe2a75caa08986f0ed36df9469f1",
+          "zipDigest": "sha256:85cdbf206c5357dab2a26bf5d15a50eafe5e69ff674b6bf5495c22985b8e8885"
+        },
+        "v1.0.0": {
+          "releaseId": 429961622,
+          "name": "v1.0.0",
+          "bodyHash": "ac58f8f5e54268a3bc11e7aef74e9b0422b062cf20d7649821f243c2ca430b03",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-10-31T13:41:50Z",
+          "updatedAt": "2026-10-31T13:41:50Z",
+          "tagCommit": "532d423c32e77911c9a13bc2d2c3c84716313e29",
+          "zipHash": "0b94bd74bc086496121c53783212f1de709231f221b37b22328c06b3c73ff3e7",
+          "zipDigest": "sha256:9993b8e456500b6a340a6f7a1c00bcf328bed785afdd7ce5cda0b2f86eb93797"
+        }
+      }
+    }
   },
   "bangboo_companion": {
     "repoId": 1444204673,
@@ -2992,7 +3982,108 @@
       "1:2b92bf2ed8220a4cce2103827d7832c987bd2c8dee5f1e0fc2eb29ba05c4ca26",
       "1:fe70cab749fabfe254dcb1ec1ecc39c7b5a456b57f864db066bd5ee3ea87c816"
     ],
-    "readmeCommit": "e31d57f8ae082333c2a0c76ebe534d07e1540ebf"
+    "readmeCommit": "e31d57f8ae082333c2a0c76ebe534d07e1540ebf",
+    "observed": {
+      "repo": {
+        "fullName": "idk500/zzzod-plugin-bangboo-companion",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.6.0": {
+          "releaseId": 463691520,
+          "name": "v0.6.0",
+          "bodyHash": "6b54d67267155964a18acfa87e987b02f97f2306a393acb9a754c62088def5f8",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-30T17:13:32Z",
+          "updatedAt": "2026-11-30T17:13:32Z",
+          "tagCommit": "e31d57f8ae082333c2a0c76ebe534d07e1540ebf",
+          "zipHash": "43fb56d08ff49e896c1837de4c87a3e7947241fe97b86ad65a6408f04511d043",
+          "zipDigest": "sha256:a736965fa0b9c5cf3ca6f295076fbe3d27398b82ffdc11841397766bd2610a9e"
+        },
+        "v0.5.0": {
+          "releaseId": 463649779,
+          "name": "v0.5.0",
+          "bodyHash": "a5d3a1db7d348d6ec4710e9b00e7b9cff9909018d22c033bab9cd29d23299a55",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-30T16:38:37Z",
+          "updatedAt": "2026-11-30T16:38:37Z",
+          "tagCommit": "53fd88d1acb5a781da09e9060952948543855316",
+          "zipHash": "db4324ef803da04aa7f14f8882ec0baeab3f1c98ecce5e28344cdb4fddefe567",
+          "zipDigest": "sha256:a743bbfdceb5d609d6e8300195d8eccfdb1e16987ecc43d51b0746ca0b9becea"
+        },
+        "v0.4.0": {
+          "releaseId": 458374308,
+          "name": "v0.4.0",
+          "bodyHash": "4a2a37c2aa7eec97678c881b2c3f4bdee3102c19a19b04b3ea4c54115bb75e4c",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-25T16:45:13Z",
+          "updatedAt": "2026-11-25T16:45:13Z",
+          "tagCommit": "894eea50bd00c15c0b44b012a4ec43d436c7ad28",
+          "zipHash": "6d723a3f3b2078e95da54817e969c3c6490cc0881e6a106c3528bcea115e4bbe",
+          "zipDigest": "sha256:5a380f5d6fc19aa855c67383fd68e761e2b2fa6164ca89d585c9ca6ba1df7d24"
+        },
+        "v0.3.0": {
+          "releaseId": 458349014,
+          "name": "v0.3.0",
+          "bodyHash": "dc5332b424e1dd9129bf505147b49daef9fde2944f63fe1b1dcd0ee4fc78c7d1",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-25T16:24:09Z",
+          "updatedAt": "2026-11-25T16:24:09Z",
+          "tagCommit": "5068c22baf3dab1e2f920fb0f7da5a1760d7eba1",
+          "zipHash": "8d667b2391ea1c08403781eeaab1fcbb987c36e54270f6afe9535b3e176f00d3",
+          "zipDigest": "sha256:86ff25d2c46ee81f2cb940fa68f3bd67072a91fcb6c25e261ad666cfbf26ca5d"
+        },
+        "v0.2.0": {
+          "releaseId": 458296806,
+          "name": "v0.2.0",
+          "bodyHash": "2b0c9a53a0014bfdd8b0b51c32b161695afced1f6db3d23575fb6cedd5f5e084",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-25T15:22:14Z",
+          "updatedAt": "2026-11-25T15:22:14Z",
+          "tagCommit": "aa0b1564dbcbbb684276d1533d838a1ba526e026",
+          "zipHash": "dac299aa38028f24b97010a6e725b8733da6dbdb3ca85eaf3085154ec29701a3",
+          "zipDigest": "sha256:06246d0167f6d27974cf5e98172a073670663f40ea3481a17893cfb1212eb047"
+        },
+        "v0.1.1": {
+          "releaseId": 432721933,
+          "name": "v0.1.1",
+          "bodyHash": "cdef915a8729df5c60dab1a48a69d7d9d9e727446e69e7ea8eeea18d4b515b3c",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-03T13:17:19Z",
+          "updatedAt": "2026-11-05T13:15:40Z",
+          "tagCommit": "8bc057df78f0fddbe1fe9db353b6dccb83888887",
+          "zipHash": "ba1bdc7ff4d2e21226cb5c77b5cc75a3bdb6d2efd3c3d039f863d4bfdf3649f7",
+          "zipDigest": "sha256:fe70cab749fabfe254dcb1ec1ecc39c7b5a456b57f864db066bd5ee3ea87c816"
+        },
+        "v0.1.0": {
+          "releaseId": 432619094,
+          "name": "v0.1.0",
+          "bodyHash": "b2c8ce34f35312fddf03e5abb88829b699f010fee27b8a93defe3e969b0e6e6a",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-03T11:40:32Z",
+          "updatedAt": "2026-11-05T13:15:44Z",
+          "tagCommit": "d4161d15f618801715df2dc0b855ae4b25f051b0",
+          "zipHash": "e51da903bce870f49c42825483980e740d9b544091311d9362763c26fa3d2dbf",
+          "zipDigest": "sha256:2b92bf2ed8220a4cce2103827d7832c987bd2c8dee5f1e0fc2eb29ba05c4ca26"
+        }
+      }
+    }
   },
   "mys_checkin": {
     "repoId": 1446451406,
@@ -3391,7 +4482,147 @@
     "rejectedPublishedAt": "2026-12-01T02:58:19.000Z",
     "rejectedTags": [],
     "readmeCommit": "fd3cada746717a01e403826be28fef468a4b1484",
-    "rejectedResolved": true
+    "rejectedResolved": true,
+    "observed": {
+      "repo": {
+        "fullName": "idk500/zzzod-plugin-mys-checkin",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.4.3": {
+          "releaseId": 470131526,
+          "name": "v0.4.3",
+          "bodyHash": "4827a14b6a9171d2ce7c8f2252e1e275287847224dfc360ed095135404b1fa46",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-05T07:54:28Z",
+          "updatedAt": "2026-12-05T07:54:28Z",
+          "tagCommit": "fd3cada746717a01e403826be28fef468a4b1484",
+          "zipHash": "d7040a0ee46bbe75deb828d01d13225286a4cf81e3bb78917d72f34c37588c9a",
+          "zipDigest": "sha256:53b6a7899183a8b6e945425733e569a730eeed422bbf9889923c2c73dd13950b"
+        },
+        "v0.4.2": {
+          "releaseId": 464947571,
+          "name": "v0.4.2",
+          "bodyHash": "ef3dfcd2179aae04244d30a47fb6182aa15d02f812a024aff98d12a8966049a4",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-01T15:04:48Z",
+          "updatedAt": "2026-12-01T15:04:48Z",
+          "tagCommit": "ec87075bad8c77fbb0c23990bcc5ed6ca0aa197a",
+          "zipHash": "ebea096b6a56bb247370882626904148bf65a22c1b655d218809fa0bff962a2c",
+          "zipDigest": "sha256:278ff80dbc03f622011a5a535e17ea1a1f7197a3677f6d068e029de508a5e787"
+        },
+        "v0.4.1": {
+          "releaseId": 464919977,
+          "name": "v0.4.1",
+          "bodyHash": "050554dfeead651fca5fffe119b1987226e933bbae9d63cdbf3778a277d9c3ca",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-01T14:44:19Z",
+          "updatedAt": "2026-12-01T14:44:19Z",
+          "tagCommit": "a11c083f11534d0bbd023358bae57bc6486a7008",
+          "zipHash": "2be551ea06575449f7678934ab89fcd53d7324a1ed1ec6dfa5b54c7033fd0e0e",
+          "zipDigest": "sha256:af5bf26e942ca3c9ef091bd475fc3e40f20fcf1ac439e818f2da892d88eccb60"
+        },
+        "v0.4.0": {
+          "releaseId": 464220092,
+          "name": "v0.4.0",
+          "bodyHash": "f9be8a8f012dc31fa05d92ae47ecc81945c8c7961a6f5139592d25eda66adb94",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-01T02:58:20Z",
+          "updatedAt": "2026-12-01T02:58:20Z",
+          "tagCommit": "20eb25c3b519183c618af3bf48a818c4086baf7a",
+          "zipHash": "351a9a2d674a5c6e3dbbcf6baf1b841c8a3feda5dc7c2651d47a7bd4540c7173",
+          "zipDigest": "sha256:9ce6504c128e6a2486bcaacc252a5e154c9f0eefeb9fbb0821284645d8b21356"
+        },
+        "v0.2.0": {
+          "releaseId": 438018074,
+          "name": "v0.2.0",
+          "bodyHash": "624fdcfecfa35cc6d2126ad9963be5e2eb96fc8610a6533dec60514246978804",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-08T03:53:19Z",
+          "updatedAt": "2026-11-08T03:53:19Z",
+          "tagCommit": "fcdf5360f8cec589e8d0f348d2c2840759791066",
+          "zipHash": "d03c50dc3b1d68f979f39925c3d31650e2252ab4f2de25cf94c11bbc9b53ced6",
+          "zipDigest": "sha256:08684b65babf20efb8edfabf2578160aea4814f426314fb6c4b896fffc5b7a9c"
+        },
+        "v0.1.5": {
+          "releaseId": 435495773,
+          "name": "v0.1.5",
+          "bodyHash": "ce33988615e868e669cd21ee857a1ae5d118e2b6aedb53721e726296e3fb7a8d",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-05T17:16:32Z",
+          "updatedAt": "2026-11-05T17:16:32Z",
+          "tagCommit": "1b263c989d78ab4d0bd4bdee1cd22d2da6b8b436",
+          "zipHash": "e9ed44b130175fce6a9f810cc09645b5d7322c851f5cfbc45b3be1d680b43f1e",
+          "zipDigest": "sha256:8fab7d49e73d872334e1e186df97f61e825fd641ef56055695846c2a23cf3742"
+        },
+        "v0.1.4": {
+          "releaseId": 435226883,
+          "name": "v0.1.4",
+          "bodyHash": "ae451fef97952478dc69d847f9ce23d1ffeb6f0ffb91a5ba339353b2176608d4",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-05T13:17:18Z",
+          "updatedAt": "2026-11-08T08:29:47Z",
+          "tagCommit": "2999a6936710cefea2957b5ddd7c4403bf036f78",
+          "zipHash": "",
+          "zipDigest": ""
+        },
+        "v0.1.3": {
+          "releaseId": 435204478,
+          "name": "v0.1.3",
+          "bodyHash": "85449cfa42002f6b9d6cfcb9bbcd93318e4d406f18cf33c5afd564d8427bdf6e",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-05T12:57:30Z",
+          "updatedAt": "2026-11-08T08:29:46Z",
+          "tagCommit": "f4c31a9903e766968924b0bcc1294592be6f5bb2",
+          "zipHash": "",
+          "zipDigest": ""
+        },
+        "v0.1.2": {
+          "releaseId": 435204210,
+          "name": "v0.1.2",
+          "bodyHash": "0cc90e16e1059758f696c1bb3dd7180ac7adce470c809198d525711b4404f1ab",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-05T12:57:14Z",
+          "updatedAt": "2026-11-08T08:29:45Z",
+          "tagCommit": "6baaf76e895a625289c4e3e0c4d81749b0061d76",
+          "zipHash": "",
+          "zipDigest": ""
+        },
+        "v0.1.1": {
+          "releaseId": 435203805,
+          "name": "v0.1.1",
+          "bodyHash": "978c1ec06813f256986cc865156e4c15b7046f7259218a40e559dd15112a27f1",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-05T12:56:48Z",
+          "updatedAt": "2026-11-05T12:56:48Z",
+          "tagCommit": "e67a89f245f32ceffb1e980d50e3bf8151cba27c",
+          "zipHash": "5424dc71c09fe939b189db14aaab4eb11419174d5a2566cca1e990f80a9077cb",
+          "zipDigest": "sha256:668a926d18746eb2ad6860489fd0473c95fc4c8cc3c76bd48eaae7de3ff9af6c"
+        }
+      }
+    }
   },
   "discord_channel_push": {
     "repoId": 1452247385,
@@ -3501,7 +4732,56 @@
       "8f912ae46e54936dd8bd26a62debe5494239d8d170469e04a4f0836e328c2cf2",
       "a824ca028bcddcf38c40508248f9a93272f0e7cb55dd3bc740241590c5660aec"
     ],
-    "readmeCommit": "1a8411df6b396d34e2ef383d93b30cf7cf5f9d2f"
+    "readmeCommit": "1a8411df6b396d34e2ef383d93b30cf7cf5f9d2f",
+    "observed": {
+      "repo": {
+        "fullName": "moonlight0XD/zzzod-discord-push",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.0.2": {
+          "releaseId": 444074039,
+          "name": "v1.0.2",
+          "bodyHash": "c2b109e73252654966c48530272042d73ef3f07f79dba3934d91dbaf4da2c57d",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-13T10:05:43Z",
+          "updatedAt": "2026-11-13T10:54:13Z",
+          "tagCommit": "1a8411df6b396d34e2ef383d93b30cf7cf5f9d2f",
+          "zipHash": "be335dc046996ae51d944adbb183f94f15511a36331942565d9ec45b9dda0341",
+          "zipDigest": "sha256:9c2139ef27a79d2fd324bddf8213f9a8875e03ebc18060df9a658a349961ac67"
+        },
+        "v1.0.1": {
+          "releaseId": 440004334,
+          "name": "v1.0.1",
+          "bodyHash": "63494cfa15fde75750a40bbca67e448e1c746494e0fa7b5e5b825e91dc21a284",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-10T06:08:49Z",
+          "updatedAt": "2026-11-10T06:08:49Z",
+          "tagCommit": "830811d3e21bb4293f2aba9a6b19f8b254e2c9f4",
+          "zipHash": "ea9e284062df8e28149a1ce49e4a74be1dd71f7f116038fb2b56f3948286e81d",
+          "zipDigest": "sha256:a824ca028bcddcf38c40508248f9a93272f0e7cb55dd3bc740241590c5660aec"
+        },
+        "v1.0.0": {
+          "releaseId": 439999646,
+          "name": "v1.0.0",
+          "bodyHash": "d782994e58578a0f573e210504fca79f49edee4c33dc4b744fec910349997df6",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-10T06:00:41Z",
+          "updatedAt": "2026-11-10T06:00:41Z",
+          "tagCommit": "a5b7495a73164cf3bbee9e6aaed2f5d8a261e837",
+          "zipHash": "67bcfe4e13244aab3eca53d0c7fed0812309c4e50201c03cf961a5e2e092027c",
+          "zipDigest": "sha256:8f912ae46e54936dd8bd26a62debe5494239d8d170469e04a4f0836e328c2cf2"
+        }
+      }
+    }
   },
   "zzz_saved_account": {
     "repoId": 1453598609,
@@ -3611,7 +4891,56 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "5a3bc92f0e059e3061570aa8b0362537bfc4ebca"
+    "readmeCommit": "5a3bc92f0e059e3061570aa8b0362537bfc4ebca",
+    "observed": {
+      "repo": {
+        "fullName": "xiaoguangOMO/zzzod-plugin-saved-account",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.3.1": {
+          "releaseId": 445157484,
+          "name": "v1.3.1",
+          "bodyHash": "fb39c7a8fa311119b240fa94abe253cc2f55359f892739726871399128d8d106",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": true,
+          "publishedAt": "2026-11-14T08:51:03Z",
+          "updatedAt": "2026-11-14T08:51:03Z",
+          "tagCommit": "5a3bc92f0e059e3061570aa8b0362537bfc4ebca",
+          "zipHash": "c3f77754d02b460d24d8e44055ac539f28028ef0036b0cd1d3edcd125fe6fb19",
+          "zipDigest": "sha256:d253cc08687075e2c6fe4b8a0e307e6ce6a5fd0e5dab5a3c089b888c0517dd49"
+        },
+        "v1.3.0": {
+          "releaseId": 443816326,
+          "name": "v1.3.0",
+          "bodyHash": "bdb7efedd3ef0badd9d55b5336635317bdb21e54ad25be47199ff147cd98d45b",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": true,
+          "publishedAt": "2026-11-13T04:29:43Z",
+          "updatedAt": "2026-11-13T04:29:43Z",
+          "tagCommit": "e8c57afd501bbeff3655fb6079726ab80197c9c1",
+          "zipHash": "d3a273ccef10ac36a820636c15520e975c73b301861977a7c71d9ef25f1d4721",
+          "zipDigest": "sha256:208a0e0e1c5792a33722a53c3fd8146ef2485a8904009fe0855a933d48fd783e"
+        },
+        "v1.2.0": {
+          "releaseId": 441305840,
+          "name": "v1.2.0",
+          "bodyHash": "8947e6c829b63b38a4166ea0e8a9f1ae80909c3781b6df6a673839afa779eb1d",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-11T06:21:00Z",
+          "updatedAt": "2026-11-11T06:21:00Z",
+          "tagCommit": "e4ced6907d8cc29b7d53a6ed7368fc3ec69db7d6",
+          "zipHash": "1981f8d2885f7b8a534b6504fa10fb365501acfd43d9fc0a17ddb88a16a6e841",
+          "zipDigest": "sha256:17634356ca38977f4fd867882d69ac0bfa7d343fc09ea51463373f38d3d4df3f"
+        }
+      }
+    }
   },
   "zzz_task_dashboard": {
     "repoId": 1456549350,
@@ -3684,7 +5013,43 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "4d7032adf629793f856dd03cc9c86e7d8ec8ec04"
+    "readmeCommit": "4d7032adf629793f856dd03cc9c86e7d8ec8ec04",
+    "observed": {
+      "repo": {
+        "fullName": "xiaoguangOMO/zzzod-plugin-task-dashboard",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.4.1": {
+          "releaseId": 445157575,
+          "name": "v1.4.1",
+          "bodyHash": "ebb650eb4b36e61728a2864d932a4c2fd9ece7127ce392836e3ef4913f394e53",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-14T08:51:13Z",
+          "updatedAt": "2026-11-14T08:51:13Z",
+          "tagCommit": "4d7032adf629793f856dd03cc9c86e7d8ec8ec04",
+          "zipHash": "070f5c4a06e637cac633de6637272f22a71e5f175e20c149abee59ac569c2e38",
+          "zipDigest": "sha256:db95a153e31b3bb926724677388dace8fb4bad88613dbf7ccea8425d7f7cf00e"
+        },
+        "v1.4.0": {
+          "releaseId": 444185961,
+          "name": "v1.4.0",
+          "bodyHash": "95f41e3e4558331821b2f5378b5794d32c12916385c12d410be312115652ed47",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-13T12:10:10Z",
+          "updatedAt": "2026-11-13T12:10:10Z",
+          "tagCommit": "f3af1af832dbe020b4c4e60d72afcf1129e79203",
+          "zipHash": "bea334d9287623b178973b273b27f602c3718465b4c61b5093fd5df0cb321cb5",
+          "zipDigest": "sha256:fec323b932d902497e66d01f69bb0bea292c757e5453c84811404bd5e3337d3d"
+        }
+      }
+    }
   },
   "knock_knock": {
     "repoId": 1466147398,
@@ -3897,7 +5262,95 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "979f5b22f98a6d2f074ba7eea8aded5256a65b08"
+    "readmeCommit": "979f5b22f98a6d2f074ba7eea8aded5256a65b08",
+    "observed": {
+      "repo": {
+        "fullName": "kinggod899/knock_knock",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.1.5": {
+          "releaseId": 457068124,
+          "name": "v0.1.5",
+          "bodyHash": "db7d74b1eda49c204d9211bcfb27bfc981fb8f43de4ee9141010ff21731ae700",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-24T16:56:55Z",
+          "updatedAt": "2026-11-24T16:56:55Z",
+          "tagCommit": "979f5b22f98a6d2f074ba7eea8aded5256a65b08",
+          "zipHash": "60cae9e1473d4c8f696bf48819e47813899e25faa6fd3b756049afa50313fb54",
+          "zipDigest": "sha256:0c001a6727ede4e12e16afbd338e5dc930f319c8099edbac9fa5082f1ec7ed97"
+        },
+        "v0.1.4": {
+          "releaseId": 453527695,
+          "name": "v0.1.4",
+          "bodyHash": "41fbc393f52086aa249ed4f3f576b4a6e5e0864c58ec88696d654f72f9f92b27",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-21T07:47:17Z",
+          "updatedAt": "2026-11-21T07:47:17Z",
+          "tagCommit": "fc671f751fb035ab4a1e9f7c5dac5e89fee538a7",
+          "zipHash": "c27c5bbc1b89b2c6d48639ddad631c7353779f3949c809ef0d7cfc66cf3dce07",
+          "zipDigest": "sha256:5ca4811b161414a8d684257b3f6263d6c94e323378e7e11ad7d48dc7fb5e64c4"
+        },
+        "v0.1.3": {
+          "releaseId": 453524992,
+          "name": "v0.1.3",
+          "bodyHash": "1208723b54332a15a18b82bb58a6ec350ea029cfde4542a16d84c8376e6a0f3f",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-21T07:41:29Z",
+          "updatedAt": "2026-11-21T07:41:29Z",
+          "tagCommit": "0e45828c8f7bab66a675c0ae202509df3927dd78",
+          "zipHash": "3ef19500eb6da62564d1d46ea6e6dcf8da349fd46084d92804ab9a80ca483007",
+          "zipDigest": "sha256:936ee3b1cd0866ed84a637baa651306b355a325b73060acd2b0b84cb8f2820ea"
+        },
+        "v0.1.2": {
+          "releaseId": 453445107,
+          "name": "v0.1.2",
+          "bodyHash": "0cd1cbcdcf5f70fdcfccb1585f1381be43037cc0ed1c4e074c69abf2a488f8b4",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-21T04:44:55Z",
+          "updatedAt": "2026-11-21T04:44:55Z",
+          "tagCommit": "ac8ce32ea85d5efab72957e98eb5bfaeef021fd2",
+          "zipHash": "b86373c855cd0a8346942765ca934a7120ba75d401858957639882a00d06547b",
+          "zipDigest": "sha256:22dcb33af39847e22a86fee69db29eea037bdc9bf02d615e26056514245c56af"
+        },
+        "v0.1.1": {
+          "releaseId": 453443494,
+          "name": "v0.1.1",
+          "bodyHash": "df4e07b76ae64cfde0c6322f53520789444af93a56a34fd7794df85f62ca6336",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-21T04:41:08Z",
+          "updatedAt": "2026-11-21T04:41:08Z",
+          "tagCommit": "a0e517f75c175299b0ed2228b76aaaf03a06f147",
+          "zipHash": "119b82ce798d623a48e0a7dcee92d660b5e300b3286fb8a1b92af2b90ab42a39",
+          "zipDigest": "sha256:e33871223d5047ee1c53a0c040c25cde49ec27919e0476c82c9f5ca221020b36"
+        },
+        "v0.1.0": {
+          "releaseId": 453422183,
+          "name": "v0.1.0",
+          "bodyHash": "68ba59480364af2da1ddc2d503fd140ee5a623605f64224e1313de08e9a98886",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-21T03:52:38Z",
+          "updatedAt": "2026-11-21T03:52:47Z",
+          "tagCommit": "006b6c4d7ef00d7d799ad522746caaad559cc0cf",
+          "zipHash": "9321a0b91461f31ce6fe3145c3c7f7a51af069ff240fa6479e0c3f0802995aef",
+          "zipDigest": "sha256:a4ca46087371568d8d9fafec5cd1b357dadad0dea2108c5627e1f38a0746f783"
+        }
+      }
+    }
   },
   "deadly_assault_battle": {
     "repoId": 1465619200,
@@ -4019,7 +5472,56 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "2308a3b550fa31dcd5b3114c5f982dce218a7ab7"
+    "readmeCommit": "2308a3b550fa31dcd5b3114c5f982dce218a7ab7",
+    "observed": {
+      "repo": {
+        "fullName": "PoorKid1112/zzz-deadly-assault-prepare",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.0.2": {
+          "releaseId": 458059237,
+          "name": "v1.0.2",
+          "bodyHash": "a3e3025f4f2c38eec8948c730940ed2e67a70667336bd3650b3bc85f0e822e5b",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-25T12:06:42Z",
+          "updatedAt": "2026-11-25T12:06:51Z",
+          "tagCommit": "2308a3b550fa31dcd5b3114c5f982dce218a7ab7",
+          "zipHash": "0d3425be2a699a4300e9d76c5db8c7812360395314ff052ad868b9acc8fa2caa",
+          "zipDigest": "sha256:49c005fdc300a0967b516e09b5705c523c9aa9445ede25b3f3adae7cdcae7a2f"
+        },
+        "v1.0.1": {
+          "releaseId": 453494817,
+          "name": "v1.0.1",
+          "bodyHash": "586474bc520ceccb0ae6db94bafb75e52746a45741a82eb239ffa6ac2c2ad97a",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-21T06:37:15Z",
+          "updatedAt": "2026-11-21T07:06:56Z",
+          "tagCommit": "92dee3f09ed0c8f4a7f64d6f2a6ba913376b6778",
+          "zipHash": "a69ccf3c91926af456145c3ea3fadb050ebee8e851e0a01b5f8df878a749ed04",
+          "zipDigest": "sha256:1286d89d759070b19e89fba46046313ee7939e619a1d1959c40476ea3b47dd16"
+        },
+        "v1.0.0": {
+          "releaseId": 452888416,
+          "name": "v1.0.0",
+          "bodyHash": "49e0a646c8f59ff853d082f4f0759787c319bd3f211de8f8587e9d5bc24db8ca",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-20T15:54:24Z",
+          "updatedAt": "2026-11-20T16:13:39Z",
+          "tagCommit": "aa3f882d87584e175ec140d20e026f09fcc65d39",
+          "zipHash": "3fd4d89d52e43b2639e9465437c0491df43ae5243e5c25285f5090ba092ae5bd",
+          "zipDigest": "sha256:eb2d32f181a69df953f977f0ffa7e867840dd5d97c5399e53f609a8831d4e43a"
+        }
+      }
+    }
   },
   "deadly_assault": {
     "repoId": 1464362860,
@@ -4236,7 +5738,95 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "2314fb3feef955303600171b49cb7723c2057e8f"
+    "readmeCommit": "2314fb3feef955303600171b49cb7723c2057e8f",
+    "observed": {
+      "repo": {
+        "fullName": "PoorKid1112/zzz-deadly-assault",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.2.2": {
+          "releaseId": 463614339,
+          "name": "v1.2.2",
+          "bodyHash": "d4a602e509597e89ad4d3cd8084a765c26656085d912636a407333eec06bc30b",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-30T16:08:34Z",
+          "updatedAt": "2026-11-30T16:08:44Z",
+          "tagCommit": "2314fb3feef955303600171b49cb7723c2057e8f",
+          "zipHash": "cd8b32e91d53ee47fa216c4538df5fbddba887c9275bd0d7cb3e38c7b15cdef7",
+          "zipDigest": "sha256:c5a5cec616ea9b8902d624e2cde1b499cb44af96ae0b9b604158b4018d6f98ab"
+        },
+        "v1.2.1": {
+          "releaseId": 458051397,
+          "name": "v1.2.1",
+          "bodyHash": "289d459ad0c04ce2a42adffac616a4f9ba729f01911a36f6903cd3b3af192f70",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-25T11:59:18Z",
+          "updatedAt": "2026-11-25T11:59:29Z",
+          "tagCommit": "8c86a97ef29905b1b275d46e9da002ae4a85ba42",
+          "zipHash": "4f024bde340478f1aef46a0fbab61b2d68f043f2f171e812293303fb203da1fe",
+          "zipDigest": "sha256:d9f894d4319c7f554914cac69cca6028a2e84b3f6366ab34969e373be9dbc5de"
+        },
+        "v1.2.0": {
+          "releaseId": 453494768,
+          "name": "v1.2.0",
+          "bodyHash": "b9028223c3aa6a2e4ba39ede0347dde3c307ec4ab9e8720816f806603c776170",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-21T06:37:06Z",
+          "updatedAt": "2026-11-21T07:06:19Z",
+          "tagCommit": "5f23e2677f67188ed9a0fd0a330bd0e81767fae3",
+          "zipHash": "2ff269f62478e58b88c17231ee743979fe63524ca51c09dd15f86aac774cc4c3",
+          "zipDigest": "sha256:8affb12a53ccc4489b649e3b87e555c97e37ed73bcc0981137f56ee3d8ae396e"
+        },
+        "v1.1.0": {
+          "releaseId": 452888166,
+          "name": "v1.1.0",
+          "bodyHash": "bad140e0b9101007bf1405615a7ac3fcf6ee8dcda8a9ea185cf65649bae9e1b5",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-20T15:54:10Z",
+          "updatedAt": "2026-11-20T16:33:50Z",
+          "tagCommit": "2862facbb9db9cdeec06877baf0550d2a92dfed8",
+          "zipHash": "d68007a4f59c93c446885ffb7388ce3bf4998b72ecc5db8626cbc08fc4d61a08",
+          "zipDigest": "sha256:c97b79f8288a04deea3f79bb1f77a77e661d7f0de6a0dad726dac1f08ae5d7f1"
+        },
+        "v1.0.1": {
+          "releaseId": 452289273,
+          "name": "v1.0.1",
+          "bodyHash": "19e97857de6917b332807876cc35faab066dc43b7584612e1771a5709b49c28b",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-20T05:04:04Z",
+          "updatedAt": "2026-11-20T05:04:04Z",
+          "tagCommit": "137a9e442c8d4cf0a970f6ea980a516523064987",
+          "zipHash": "8420374b77e9ff9c0e1fe1acac4ace86a40a6a852565589fb83775826bb69fa6",
+          "zipDigest": "sha256:753a760ff98f59ec033df5911f8439833aa25fda38c232862dc0f560fbc6a445"
+        },
+        "v1.0.0": {
+          "releaseId": 451580736,
+          "name": "v1.0.0",
+          "bodyHash": "05aa6b2a40201ff91371c17d02ffe5f2cc85aba4478ba173feba6f834c133f15",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-19T16:03:21Z",
+          "updatedAt": "2026-11-19T16:03:21Z",
+          "tagCommit": "d515d5df34a74d9aeb70176e4d304355c9beeab6",
+          "zipHash": "a1caae23c50aa704ce0b06f0a8d41503df01f3d7f8e1a53cf2ef0213278c7e86",
+          "zipDigest": "sha256:340c831158990b160b64c3f3bcfb09c48ded98965fb71d347d553f2fdce7dccd"
+        }
+      }
+    }
   },
   "monkey_jigsaw": {
     "repoId": 1466818968,
@@ -4309,7 +5899,43 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "85fec4f913f72525bb4d58a950b95993f68b626f"
+    "readmeCommit": "85fec4f913f72525bb4d58a950b95993f68b626f",
+    "observed": {
+      "repo": {
+        "fullName": "kinggod899/monkey-jigsaw-plugin",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.0.1": {
+          "releaseId": 457069405,
+          "name": "v1.0.1",
+          "bodyHash": "78449b390db32d9e8a0f112b32c413a938fb45f2d81c53098004555c2edc4dbc",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-24T16:57:58Z",
+          "updatedAt": "2026-11-24T16:57:58Z",
+          "tagCommit": "85fec4f913f72525bb4d58a950b95993f68b626f",
+          "zipHash": "156568c449ed60077382c84ac37751c8ab187fbf754f493f9e427ee18702b916",
+          "zipDigest": "sha256:f118654ccb3fd0b6e54dca9bd5cd1a71d9ee05698849738bfd85a88879df37ee"
+        },
+        "v1.0.0": {
+          "releaseId": 453880708,
+          "name": "v1.0.0",
+          "bodyHash": "93d60e522788e0c64ee2ae40badcd105207aab3af394e9255ba3bc598fee55d3",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-21T18:05:58Z",
+          "updatedAt": "2026-11-21T18:05:58Z",
+          "tagCommit": "474e649ba46b43bf2adb40771aebfb1564c076bf",
+          "zipHash": "f964e749b611f0b6bc5646370b566790a11bba4ebed5468f667b0ead8cf15d37",
+          "zipDigest": "sha256:6647fd2b2e3344ac3bcd4c6e0dea0f8e4de07538347e4be6ac3049ca6b76d5f4"
+        }
+      }
+    }
   },
   "hollow_login_guard": {
     "repoId": 1470613011,
@@ -4416,7 +6042,56 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "bb474cf19d00b28e48b9757e5ca4ad9dadd67856"
+    "readmeCommit": "bb474cf19d00b28e48b9757e5ca4ad9dadd67856",
+    "observed": {
+      "repo": {
+        "fullName": "kinggod899/zzzod-plugin-hollow-login-guard",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.0.2": {
+          "releaseId": 460207716,
+          "name": "v1.0.2",
+          "bodyHash": "b51bea3d479ee4ce3e689623f72df6b4ed8d8744554056536dff575d448c43ee",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-27T05:38:32Z",
+          "updatedAt": "2026-11-27T05:38:32Z",
+          "tagCommit": "bb474cf19d00b28e48b9757e5ca4ad9dadd67856",
+          "zipHash": "3026aee2c3e019f8da4e4587cb6888eb71d92547896c0a5e4f155c37c2392e76",
+          "zipDigest": "sha256:7b6e25c450a1a92d7e9d2fa8aa7726ddf4f149eeb9156dc5e55279e2d707c6ee"
+        },
+        "v1.0.1": {
+          "releaseId": 457191267,
+          "name": "v1.0.1",
+          "bodyHash": "1af0ab2df8949bdc341f993ded467b42c53d55a8069c71c7112e377613a01ecc",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-24T18:47:00Z",
+          "updatedAt": "2026-11-24T18:47:00Z",
+          "tagCommit": "44dd9b5b4e4793a591881d799da56421e1dad2ee",
+          "zipHash": "7638cd25ead83bae48c1a2a08db38909b5be6b3f7b3a748f5a5e964731f1040e",
+          "zipDigest": "sha256:a83f5346f09e6e8a5f6b63a735136a3303835aef07cff98f636e1b9557c22a71"
+        },
+        "v1.0.0": {
+          "releaseId": 457169542,
+          "name": "v1.0.0",
+          "bodyHash": "ef418f2564d82309e08cade4ea1e9dec7422d899f1a8cfe6aade8143dceaf45e",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-24T18:26:11Z",
+          "updatedAt": "2026-11-24T18:26:11Z",
+          "tagCommit": "e72566edde69f533b155e5bdeae04871199392cd",
+          "zipHash": "e70103e43a8a27aefd41e36c281e6571a26cc640d4f746b6e39b9050e2cbc0e9",
+          "zipDigest": "sha256:4a26607097929cff8719b19895f3c8bef45f79db186c6222e5ebc3419a07ca03"
+        }
+      }
+    }
   },
   "achievement_scan": {
     "repoId": 1448384603,
@@ -4465,7 +6140,43 @@
         "sha256": "dddd79b34254f877b5bc57ec32de48a14fbc1ca29db9ee98a3340c402b741254"
       }
     },
-    "readmeCommit": "c70de02f350e70d269f25388ea40963963ac507e"
+    "readmeCommit": "c70de02f350e70d269f25388ea40963963ac507e",
+    "observed": {
+      "repo": {
+        "fullName": "idk500/zzzod-plugin-achievement-scan",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.0.1": {
+          "releaseId": 458031685,
+          "name": "v1.0.1",
+          "bodyHash": "b7bfda001841a9ca63f6392646e13649878c0cde81dc40966a76843b4d508be6",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-25T11:40:23Z",
+          "updatedAt": "2026-11-25T11:40:23Z",
+          "tagCommit": "c70de02f350e70d269f25388ea40963963ac507e",
+          "zipHash": "fe8fd3421ff8331826b60099b4bba72524724c14c0be76d5cd3dda40241cc8e1",
+          "zipDigest": "sha256:91b77c20b9e86ac8fb6175ff9bb80841e6286a8ca71a06220e22584e0a392f2e"
+        },
+        "v1.0.0": {
+          "releaseId": 436621483,
+          "name": "v1.0.0",
+          "bodyHash": "fb74111e63480059aa88b724dff6178c8d23ef673a1b4daee458ec660c04defd",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-06T14:50:10Z",
+          "updatedAt": "2026-11-06T14:50:10Z",
+          "tagCommit": "a0cfd6387812a4de771c3af1a9a1177ccc416d27",
+          "zipHash": "ab653c91b2226545a6015874aefa2b6841b8279281fc646c12cbe1051afbc78a",
+          "zipDigest": "sha256:dddd79b34254f877b5bc57ec32de48a14fbc1ca29db9ee98a3340c402b741254"
+        }
+      }
+    }
   },
   "close_game_and_sleep": {
     "repoId": 1476162738,
@@ -4538,7 +6249,43 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "d8d4bb23a65ff6c7ca52f881abe667518d61c9e6"
+    "readmeCommit": "d8d4bb23a65ff6c7ca52f881abe667518d61c9e6",
+    "observed": {
+      "repo": {
+        "fullName": "GGADB/close_game_and_sleep",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.1.0": {
+          "releaseId": 462005511,
+          "name": "v1.1.0",
+          "bodyHash": "4f987cf016b27d77ab38ddeb6a2c5e73e6ac2263f6b2d3540950fad6dae5db4b",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-29T02:01:37Z",
+          "updatedAt": "2026-11-29T02:01:37Z",
+          "tagCommit": "d8d4bb23a65ff6c7ca52f881abe667518d61c9e6",
+          "zipHash": "a46b97e65434fa1a7a0c3fb75b55d6e0682dc8504fdb75234c56ea2d80acca15",
+          "zipDigest": "sha256:15dc4f77baee4cca0bc58583d1c04d594269c762c03b45ee3ea61ae402c0dd40"
+        },
+        "v1.0.0": {
+          "releaseId": 461998961,
+          "name": "v1.0.0",
+          "bodyHash": "4e05a692e64fc335a2ece3b9b26b6c62e08f21bdd4d4b32c452f74669ae53ad9",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-11-29T01:47:04Z",
+          "updatedAt": "2026-11-29T01:47:04Z",
+          "tagCommit": "8d80c9ebe03bdbfa7fe3fc058adfcace32a96b2b",
+          "zipHash": "0470d1921061b1e0e81f927fc7d497411b4142093903b4b9324f7010c487b240",
+          "zipDigest": "sha256:a9723c25385601188f7aaa1592fe5b90878600aa3b66371fe6cb60cf074e5f9a"
+        }
+      }
+    }
   },
   "account_record": {
     "repoId": 1481016654,
@@ -4617,7 +6364,43 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "5894958c4463ad3186e137cd90d16a5b47860033"
+    "readmeCommit": "5894958c4463ad3186e137cd90d16a5b47860033",
+    "observed": {
+      "repo": {
+        "fullName": "kinggod899/zzz-account-record",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.1.1": {
+          "releaseId": 467175588,
+          "name": "v0.1.1",
+          "bodyHash": "304e10ee2a00f403ee07b6841884425b9c2fbb7bac9b2a45b73251d747b6882c",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-03T02:35:24Z",
+          "updatedAt": "2026-12-03T02:35:24Z",
+          "tagCommit": "5894958c4463ad3186e137cd90d16a5b47860033",
+          "zipHash": "47fa04da7e740dc7cdf7475cdb2d77cb109d2d68e2828480fe7683a4f7b59ee0",
+          "zipDigest": "sha256:add80a21c9ae44db6dcc9e471e3347c942e7dd447563a4c3e47d5e5696e07845"
+        },
+        "v0.1.0": {
+          "releaseId": 466612084,
+          "name": "v0.1.0",
+          "bodyHash": "c0ec7fe02d195389ea7a436d45231a14450a42f466f822d8e5ee1d665592d00f",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-02T16:44:18Z",
+          "updatedAt": "2026-12-02T16:44:18Z",
+          "tagCommit": "8a29543d52891b1d853c018ecb25f2e3ec3148be",
+          "zipHash": "08236aff29c84346636fe8d5677057e5106c7bf6c3b08865a964c6c320cdc9f3",
+          "zipDigest": "sha256:98c94c9371cd858deaa5c9fb42a673f6e5c8e0954877200095c8e07a8e5c44cf"
+        }
+      }
+    }
   },
   "cultivate_planner": {
     "repoId": 1480824734,
@@ -4788,7 +6571,82 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "4344fe9aca9f8f9582b8e9ddfe225f81d5faf1df"
+    "readmeCommit": "4344fe9aca9f8f9582b8e9ddfe225f81d5faf1df",
+    "observed": {
+      "repo": {
+        "fullName": "lonelyman0108/zzzod-plugin-cultivate-planner",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.4.0": {
+          "releaseId": 476007776,
+          "name": "v0.4.0",
+          "bodyHash": "1d2f36afeb2e3ef23c81107a24d1811a6fe93053750cfc6a8dd31d7280015941",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": true,
+          "publishedAt": "2026-12-10T00:32:53Z",
+          "updatedAt": "2026-12-10T00:32:53Z",
+          "tagCommit": "4344fe9aca9f8f9582b8e9ddfe225f81d5faf1df",
+          "zipHash": "632eb78f4c178afa3dc4560cb326938e09e73feddf38dee7846dd74c1a80314a",
+          "zipDigest": "sha256:6c5bcdd603c036c485cd2e08bcc651d1f547821f193e339a9b48195146a69d41"
+        },
+        "v0.3.1": {
+          "releaseId": 467368051,
+          "name": "v0.3.1",
+          "bodyHash": "9755a56bb8ad806f092daa3d55894f5288da3a1da2601fbdd31347f7669de844",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-03T07:05:05Z",
+          "updatedAt": "2026-12-03T07:05:05Z",
+          "tagCommit": "ba215aae24d8b3b47d98bd1677174eb4d754b80a",
+          "zipHash": "0c79a754867fb7aa3d5d77c1932b340d2fdd3c284f10cd5f023addbde4550d32",
+          "zipDigest": "sha256:056a97d1513d63e3649f9743aabfa13d66073b901881c89b5e6e69e638559051"
+        },
+        "v0.3.0": {
+          "releaseId": 467286754,
+          "name": "v0.3.0",
+          "bodyHash": "b27db50da6689ba9e1b3f36ab300e783e24556f9e25cde24ee0429b6b963c6f2",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-03T05:15:23Z",
+          "updatedAt": "2026-12-03T05:15:23Z",
+          "tagCommit": "cf0ab05e5a1aaa5c9d27c4fab3f46859b2209448",
+          "zipHash": "164e5ae3e551934f46d6c35a9ccc5e588b721c0825150dcbfdafb884542eeda6",
+          "zipDigest": "sha256:48d35197ecd38059c823380b98fa8078bb18432e426d43139a7e474e786160de"
+        },
+        "v0.2.0": {
+          "releaseId": 467195304,
+          "name": "v0.2.0",
+          "bodyHash": "f6b1b39f90635fc907ca867916af7cf1bba0d3d9254ee9dddca6dafca3fdc247",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-03T03:02:33Z",
+          "updatedAt": "2026-12-03T03:02:33Z",
+          "tagCommit": "1e018c23dca9192ebd8ae98fdad29a35b2eed617",
+          "zipHash": "b4f91987313eafb32b8bf14240135c9c1373e3ee8eade598d4cd6449931e02bb",
+          "zipDigest": "sha256:97d7194c1b71d78a139bb35048b157de633fc4d214199adc3479cd776c221a8d"
+        },
+        "v0.1.0": {
+          "releaseId": 466404566,
+          "name": "v0.1.0",
+          "bodyHash": "eed1810d92ad5a7aa1ad6ecba8f8a26170269d89e452f29e806b37a27dec5848",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-02T14:11:16Z",
+          "updatedAt": "2026-12-02T14:11:16Z",
+          "tagCommit": "ab0e607fd8f40a2c936b7c06c619542431fdba77",
+          "zipHash": "bc8661758278fb25b15aa6f5e1da2057dd88dbe6baec953491e87b516a586e42",
+          "zipDigest": "sha256:a42f356ad211ef0c9162375296e5b1990ccc2581197ca5aae480f4190a4bfb22"
+        }
+      }
+    }
   },
   "jigsaw_puzzle": {
     "repoId": 1484419081,
@@ -4830,7 +6688,30 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "191f906dc78b47fc3684550b5fd5a06f67d99bc2"
+    "readmeCommit": "191f906dc78b47fc3684550b5fd5a06f67d99bc2",
+    "observed": {
+      "repo": {
+        "fullName": "JoshCai233/ZenlessZoneZero-jigsaw",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.1.1": {
+          "releaseId": 470271781,
+          "name": "",
+          "bodyHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-05T11:42:10Z",
+          "updatedAt": "2026-12-05T11:42:20Z",
+          "tagCommit": "191f906dc78b47fc3684550b5fd5a06f67d99bc2",
+          "zipHash": "c06c6740e8f91f325e337d67ceaa70eda9f861c904a04dd5acf342d2041860ed",
+          "zipDigest": "sha256:b3f8e9aa14686471face4c53ff4df553741d9c597aa320d94b0732c841ecda49"
+        }
+      }
+    }
   },
   "affinity_helper": {
     "repoId": 1484555765,
@@ -4986,7 +6867,56 @@
     "revokedNotified": [
       "v0.1.1"
     ],
-    "revokedResolved": "leftover attachments removed"
+    "revokedResolved": "leftover attachments removed",
+    "observed": {
+      "repo": {
+        "fullName": "kongmingxiao/zzz-affinity-helper",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.1.3": {
+          "releaseId": 474903423,
+          "name": "好感度助手 v0.1.3",
+          "bodyHash": "52a21b8fbdd6bf36d49837384300db6fc5866f8881fa0b6254d49d954a7d1a3c",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-09T08:54:35Z",
+          "updatedAt": "2026-12-09T08:59:38Z",
+          "tagCommit": "40457413cfc158ace0bf46814c1f3362a010d12a",
+          "zipHash": "fd9d75efbf46a6850a982d2363800765b60200bcf5c14d4c3ed089f06883aa78",
+          "zipDigest": "sha256:3c011edb6a542046c9b957fcdb02d228ddd6b3bc28c169b3d488ef2535388637"
+        },
+        "v0.1.2": {
+          "releaseId": 473775357,
+          "name": "好感度助手 v0.1.2",
+          "bodyHash": "0496a8822d24358b9a412024691665953b81bd21aae8a8e62584d2717934a1a6",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-08T13:26:46Z",
+          "updatedAt": "2026-12-08T13:28:15Z",
+          "tagCommit": "121f560162572ae2de5f61d5c8f8b95383f21d64",
+          "zipHash": "2b163ffcae3e15b03adef6eedf8b27a4be30686ba64ce11e214a85b49c44e232",
+          "zipDigest": "sha256:3082a658977411e70eda8ed96195a8af3a92ce6643bf36fe892ca03d9228beab"
+        },
+        "v0.1.0": {
+          "releaseId": 470238359,
+          "name": "v0.1.0",
+          "bodyHash": "12cabaeb9ba4d3ac8eb3a99367ff908f348f32f9b987eac1b89d62e0082c661f",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-05T10:50:34Z",
+          "updatedAt": "2026-12-05T10:50:34Z",
+          "tagCommit": "7b6763483dfb25445fac88ae6aa517005e99385e",
+          "zipHash": "ad80a19c2d91243a1d851bea49ce42b555ed5e8d64d40e93ef8464abfaf082c2",
+          "zipDigest": "sha256:f35cf4b7e1b4b7dbe0e5ce31e4c99884e635e8936f899e151a5458f33ce44c54"
+        }
+      }
+    }
   },
   "auction_tycoon": {
     "repoId": 1484474717,
@@ -5477,7 +7407,160 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "fcdd289241d7443d1312b660d278b3d6cd947d4d"
+    "readmeCommit": "fcdd289241d7443d1312b660d278b3d6cd947d4d",
+    "observed": {
+      "repo": {
+        "fullName": "yyRobin1134/auction-tycoon",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.2.23": {
+          "releaseId": 478056828,
+          "name": "v1.2.23",
+          "bodyHash": "f46c4fda63186a1779c5fbee035215905af23e292e5a59d58d0b7b5804302dc3",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-11T11:10:53Z",
+          "updatedAt": "2026-12-11T11:17:03Z",
+          "tagCommit": "fcdd289241d7443d1312b660d278b3d6cd947d4d",
+          "zipHash": "adacbaeb4dcda42276cea89050a620464b805643af44606b50abe9069602ba7f",
+          "zipDigest": "sha256:e216e62d24c6a8f8ced636db50b9ed73d072d0384d05a535a957d53049caa014"
+        },
+        "v1.2.21": {
+          "releaseId": 476190580,
+          "name": "v1.2.21",
+          "bodyHash": "ae068806dfeb13a6b5c8f24a39239219f5e4064a043b1f4b158cbf9e66f3c5ac",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-10T04:54:11Z",
+          "updatedAt": "2026-12-10T04:54:33Z",
+          "tagCommit": "7fabf59080e582a0694d14c4a9a66e36108bec1c",
+          "zipHash": "d2b1edf4cb8ad187e681f148de0d63110f4f876e1bb461a9fd0bf5050d9327c3",
+          "zipDigest": "sha256:a775ecb7d150df76d54e09d1e7c5d31beff20a57f314034fd775d089970746cd"
+        },
+        "v1.2.20": {
+          "releaseId": 475948398,
+          "name": "v1.2.20",
+          "bodyHash": "0c682109c6f9bbf9f362fe003e0e116955181a6fbf28144d8d95d48d0dffad8d",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-09T23:14:50Z",
+          "updatedAt": "2026-12-09T23:15:13Z",
+          "tagCommit": "5d084d078e3d1ec204f445ba0aa51d2c24140922",
+          "zipHash": "6cdec4180648b7082f6725628983f346ad9cd29bb8cac9e78191aa971d5fbfc3",
+          "zipDigest": "sha256:c5a6152d4f8dd7902e715b03bedd207884134ef2ff25a3e5460ee0bbf9a1ef05"
+        },
+        "v1.2.19": {
+          "releaseId": 475894628,
+          "name": "v1.2.19",
+          "bodyHash": "f6599531b50b445befe8fe0c4b4346c38cb0efd44d0e2eec0706604b207f566c",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-09T22:14:47Z",
+          "updatedAt": "2026-12-09T22:15:09Z",
+          "tagCommit": "6db3e52cb03fcb296459e4ce4b9c04522bc50336",
+          "zipHash": "f3d8975ad41e356a20ce5ac24de6d244234f288a16c095576b7ec248bc617567",
+          "zipDigest": "sha256:05d414ef903bf292db29d97037484e11420dc654a99260c5039ca7357f02bd7a"
+        },
+        "v1.2.18": {
+          "releaseId": 475373464,
+          "name": "v1.2.18",
+          "bodyHash": "10d1ccd138c6e3d205ac8d41b7d1555c0ed66ab904f6cc5ccfd5ecacacddf79a",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-09T15:08:12Z",
+          "updatedAt": "2026-12-09T15:08:48Z",
+          "tagCommit": "336b7462bdcf60bc0e4786c344433d9fff980cfb",
+          "zipHash": "8c164fef88890d15e5503db736c1313c046d2426a540338bedc696bcd471f928",
+          "zipDigest": "sha256:fe45a4336a2485461d12d10efd60764dacb988528b096398119cb2d8c377b62e"
+        },
+        "v1.2.17": {
+          "releaseId": 474806484,
+          "name": "v1.2.17",
+          "bodyHash": "0d2d25bed9572ed53c1dd21cdb0434d91c99dc00fd536fdb8a087da51765d118",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-09T07:15:03Z",
+          "updatedAt": "2026-12-09T07:15:25Z",
+          "tagCommit": "c94ac933f6bbde7b7857d4e54ee3b8aeff66ed4c",
+          "zipHash": "ae98ccc137fab189e33e3b1d5bc9b978075a019d26ac578aa07e3881ac334f5c",
+          "zipDigest": "sha256:f8f4b3eaaf92208a9947e2a6997a998bafa6ff4a529312c4b3766188e34a9a2f"
+        },
+        "v1.2.16": {
+          "releaseId": 474756212,
+          "name": "v1.2.16",
+          "bodyHash": "8ba21e4d757f580049c6a7e365f0b144caf6d7d6751bc6eedf87e0dec6e1d2f9",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-09T06:12:34Z",
+          "updatedAt": "2026-12-09T06:12:56Z",
+          "tagCommit": "859be4e108a3ccbcbd8c7e79b02e42b38db445b5",
+          "zipHash": "a430eb6d42cce95383ca8ab579ddec46ad06b218b545fe492ab2c483e9f23e4b",
+          "zipDigest": "sha256:628b0f88aab0496e1c2c6c5064c173c159811f49b9e0054eaae52cb86c18f30b"
+        },
+        "v1.2.15": {
+          "releaseId": 474735412,
+          "name": "v1.2.15",
+          "bodyHash": "e084aa39e7ccf511f4502f90c7afe918e6726f237eb28b6ffc0ef2c1cdfae389",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-09T05:43:45Z",
+          "updatedAt": "2026-12-09T05:44:07Z",
+          "tagCommit": "f81a29daab70639e5369ce82560e69016a761fa0",
+          "zipHash": "38da93c2705903a5a5c23d2656b939168cc685f43c7c7aa54d16c3a87f8fb175",
+          "zipDigest": "sha256:29391ad30b1b1a9b9509bcfbdc4b2e966db076f76038b19a7c05f45bbbbb417b"
+        },
+        "v1.2.4": {
+          "releaseId": 470912750,
+          "name": "v1.2.4",
+          "bodyHash": "3665b0e442971ad40888681a464461e2a385dac7a3a589e939156fe1212151c9",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-06T04:58:43Z",
+          "updatedAt": "2026-12-06T04:58:43Z",
+          "tagCommit": "137d177886a90c60cf2ac0ac01b1f829fee6726e",
+          "zipHash": "53f9ca3a7bc62f3cb6de96ec3076064e18f6b5637c63f9be8f0f4aca77bb9bf9",
+          "zipDigest": "sha256:d6df478f0f9eba5826cf3312ef268e39c309dd62321eadcd6f9d08b863e542ab"
+        },
+        "v1.1.0": {
+          "releaseId": 470844755,
+          "name": "v1.1.0",
+          "bodyHash": "894352f7d6f2e9fffd979706c6c46899cd562d70386b25ea9ca4f9254962e86a",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-06T02:45:26Z",
+          "updatedAt": "2026-12-06T02:45:26Z",
+          "tagCommit": "ed94169ce034ebcf3e192c60163492069671161f",
+          "zipHash": "278c01c8fe512c270e4bc4d6fa16875932ddb1abb93abc70ce91eedccadfcfb1",
+          "zipDigest": "sha256:1d5c1f3a0a282a91374e1f97afcf76c42b92e17ed4b7866304e0c36339942f4c"
+        },
+        "v0.6.1": {
+          "releaseId": 470161772,
+          "name": "拍卖大亨 v0.6.1",
+          "bodyHash": "9db4c620572c487b7b5140e3efcfee85631e04870f317c509d94d7ae456fb85f",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-05T08:45:44Z",
+          "updatedAt": "2026-12-05T08:45:44Z",
+          "tagCommit": "7876d93c105b17ad174eeecb94cac67b86acd63a",
+          "zipHash": "8d560ed189babf127942a674df509e474e2fa6472605546066814425a8c5598b",
+          "zipDigest": "sha256:81e745e5b58d57a771415c296ddb9ad7b86c45effd4f00c1a42b04e21ea02e61"
+        }
+      }
+    }
   },
   "auto_language_switch": {
     "repoId": 1487261265,
@@ -5521,7 +7604,30 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "51c3206f9a7973cfc75e4eed02ffd74dc90ca936"
+    "readmeCommit": "51c3206f9a7973cfc75e4eed02ffd74dc90ca936",
+    "observed": {
+      "repo": {
+        "fullName": "kinggod899/auto_language_switch",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.0.0": {
+          "releaseId": 472530170,
+          "name": "v1.0.0",
+          "bodyHash": "bd2c09aace3172beec4b985eec5dc2718f9205bbdd0cbaa9f0a4c936246bbb59",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-07T15:49:13Z",
+          "updatedAt": "2026-12-07T15:49:13Z",
+          "tagCommit": "51c3206f9a7973cfc75e4eed02ffd74dc90ca936",
+          "zipHash": "8168e1adfe94c5e6c686cbc88dff690625652aa7ad2af9b9e751c361b9ea66df",
+          "zipDigest": "sha256:4546715a1bc4f8d1e02d3c90cc3e83bd66edccc60d93ef0a2c150bf31024298d"
+        }
+      }
+    }
   },
   "miyo_launcher_updater": {
     "repoId": 1488102199,
@@ -5602,7 +7708,43 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "d8ee6e7a4aa20919c7f7984a96d0e036ef2a0163"
+    "readmeCommit": "d8ee6e7a4aa20919c7f7984a96d0e036ef2a0163",
+    "observed": {
+      "repo": {
+        "fullName": "Herrscher-x/miyo-launcher-updater-plugin",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.2.1": {
+          "releaseId": 473752047,
+          "name": "v1.2.1",
+          "bodyHash": "0794da1707348e3b9adcd8e43463e2b3c812d8d2899d3c18f4d523ae80bf06e9",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-08T13:08:50Z",
+          "updatedAt": "2026-12-08T13:08:50Z",
+          "tagCommit": "d8ee6e7a4aa20919c7f7984a96d0e036ef2a0163",
+          "zipHash": "5ebd660a76d951f36026beff5b169095a92ffa9b3260c5525eac6e87db60c1f9",
+          "zipDigest": "sha256:ca0f215bff3536e24bcda5cf2182a24a8ef2593b48fd20b37deda48f0da8812d"
+        },
+        "v1.1.1": {
+          "releaseId": 473374826,
+          "name": "v1.1.1",
+          "bodyHash": "c4af161f97c572020cb28162b8be532a817c20d65659af8e73713498522ff08f",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-08T07:31:30Z",
+          "updatedAt": "2026-12-08T07:31:30Z",
+          "tagCommit": "f1ce1a9d4dfca53360c7734423316cbce87bf454",
+          "zipHash": "6ae2ebd4c9503d63bd53cf21cc46a7edba4e5324fa1d90ead6f8a5e8ce0093e9",
+          "zipDigest": "sha256:a302a876bce35b4bef6454693affceee679f4b44969e1e559a20a503f7bcf025"
+        }
+      }
+    }
   },
   "auction_advisor": {
     "repoId": 1487308615,
@@ -5683,7 +7825,43 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "e89be0f2fd4d02723d8a302b1d72a712bec148d8"
+    "readmeCommit": "e89be0f2fd4d02723d8a302b1d72a712bec148d8",
+    "observed": {
+      "repo": {
+        "fullName": "LLsetnow/ZenlessZoneZero-Auction-Advisor",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.9.1": {
+          "releaseId": 473232397,
+          "name": "v0.9.1",
+          "bodyHash": "c65adf1b022d886182aa39a8627282f879c1106e40f3e47f85b1850af0a55780",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-08T04:22:25Z",
+          "updatedAt": "2026-12-08T04:27:09Z",
+          "tagCommit": "e89be0f2fd4d02723d8a302b1d72a712bec148d8",
+          "zipHash": "07036226aac3af2bddc7655d2a85ea4dcccdaee9e3c86e8c4a2b63137f7d8268",
+          "zipDigest": "sha256:470404e54c768df5e014e1eb9446ad47861e2f0fe8f35a7b7a034a10911cdab6"
+        },
+        "v0.9.0": {
+          "releaseId": 472634545,
+          "name": "v0.9.0",
+          "bodyHash": "1123a64130c4e1fba4b3d5f4328df6e8a94af45e36317579cae841cf8372320d",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-07T17:08:29Z",
+          "updatedAt": "2026-12-08T04:16:54Z",
+          "tagCommit": "f336128f10e7f5d83fdbbf64df32cc00c7bdf887",
+          "zipHash": "69ff4344adfa763924228d906e52b94d1221c98498ef0e459c2ce3ee7f8bf2b8",
+          "zipDigest": "sha256:df599c47cf0c83819e7b6123c6d4c19a92c9feb20590e0e6a0f447553007c408"
+        }
+      }
+    }
   },
   "auction_predictor": {
     "repoId": 1486406485,
@@ -5896,7 +8074,95 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "30da35d733093d7a64aa2c70e56b971395a5259f"
+    "readmeCommit": "30da35d733093d7a64aa2c70e56b971395a5259f",
+    "observed": {
+      "repo": {
+        "fullName": "cautious233/zzz-auction-predictor-upstream",
+        "archived": false,
+        "fork": true,
+        "private": false
+      },
+      "releases": {
+        "v0.2.5": {
+          "releaseId": 476934558,
+          "name": "拍卖大亨估价助手 v0.2.5",
+          "bodyHash": "225b0cef29eaa47abff97081b0a3f3fc53dbe2f83ed06cea2c732e9561716b47",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-10T16:01:12Z",
+          "updatedAt": "2026-12-10T16:01:12Z",
+          "tagCommit": "30da35d733093d7a64aa2c70e56b971395a5259f",
+          "zipHash": "93d51d72a4b27491718b94b6b2232998383c60e781c9ca86a2ba0a8ee8387a65",
+          "zipDigest": "sha256:a5cb1e156583b506db879199a24239cd1b7d1bffdc4469927edddfcb305e62a3"
+        },
+        "v0.2.4": {
+          "releaseId": 476116583,
+          "name": "拍卖大亨估价助手 v0.2.4",
+          "bodyHash": "b61ed02594b2b52a8c37358bdac58ee8346fda8cd86eefabd99680ab8ac64f1a",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-10T03:08:41Z",
+          "updatedAt": "2026-12-10T03:08:41Z",
+          "tagCommit": "b306d321bb10f874b70da5cd4fb9ff3f6ff5e4b8",
+          "zipHash": "d513217c4e98390aaa2926314ad6e65262dede935b43dadb2206532973c43aad",
+          "zipDigest": "sha256:ccdf25b78bb29080be7beb1a0dab3b0f187ff25d2d9c2d9dca61792ef8b43e5e"
+        },
+        "v0.2.3": {
+          "releaseId": 475496123,
+          "name": "拍卖大亨估价助手 v0.2.3",
+          "bodyHash": "47990a38bff3a63219c4493aed843098c23a35ca40b1e400c70489b134155e5e",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-09T16:34:52Z",
+          "updatedAt": "2026-12-09T16:34:52Z",
+          "tagCommit": "27fb6951259fcf3588dd7cec85dd7886645cd3a6",
+          "zipHash": "b1fbaa1edcf7c58d6390ad0e681b35509ee6a4c5c160dac918b5a21327f0aa09",
+          "zipDigest": "sha256:d1e4455128802f278f926061055bcf3c62e05cc701147d8c424df09e6b2a512d"
+        },
+        "v0.2.2": {
+          "releaseId": 475341672,
+          "name": "拍卖大亨估价助手 v0.2.2",
+          "bodyHash": "3d6af285ef95e3ec94558923229dfd2112bfc22da84c93fb12bf89149b6b6222",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-09T14:45:57Z",
+          "updatedAt": "2026-12-09T14:45:57Z",
+          "tagCommit": "a763bbdd656298315cf9afc97ce0ad3719ee01f9",
+          "zipHash": "ed63fc6102b3d0ab0cc85bf066162602551aef72f00599f37fbab083ff1b816f",
+          "zipDigest": "sha256:c8ada99c8dca81f8dc09946794bfbc57045d5a7b601701e727378a616367a5a6"
+        },
+        "v0.2.1": {
+          "releaseId": 474742274,
+          "name": "拍卖大亨估价助手 v0.2.1",
+          "bodyHash": "5cba9c5c403f1b38ac88d328adcd754a72da817b0e29231a29701c3cfde74e1c",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-09T05:53:22Z",
+          "updatedAt": "2026-12-09T05:53:22Z",
+          "tagCommit": "705d29541658b1098dbd96306d01e985e307dbd0",
+          "zipHash": "72bf6d21e39f007fc1069c8a219ec403f4084f7aa63b4cbea2878be26d96e0c1",
+          "zipDigest": "sha256:b7bc131d3fdc01dd5bb0a90ab23a4fb679ea27324890d1b47143a4b5ea155325"
+        },
+        "v0.2.0": {
+          "releaseId": 474652990,
+          "name": "拍卖大亨估价助手 v0.2.0",
+          "bodyHash": "262fb21a3ce80c37834ae9373d909980d4bfbf5eefa98bce501f73f6c4366371",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-09T03:46:14Z",
+          "updatedAt": "2026-12-09T03:46:14Z",
+          "tagCommit": "2c7fe3062a151951fd70e1fe4b1230b99211fa6f",
+          "zipHash": "86e729150da804b5c7b85f77e7ff3c6bb04a475138c4fe3039f2e5105f2c1e22",
+          "zipDigest": "sha256:b9d74fd1707ed32951f15a36a58bba5e86fbf4fec0eaeb851416adab843e4f35"
+        }
+      }
+    }
   },
   "auction_afk": {
     "repoId": 1490221848,
@@ -5939,7 +8205,30 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "37bb5f403fea2941753d5443a35e5b671d9f4708"
+    "readmeCommit": "37bb5f403fea2941753d5443a35e5b671d9f4708",
+    "observed": {
+      "repo": {
+        "fullName": "LS-plan/zzz-auction-afk",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.0.5": {
+          "releaseId": 475577665,
+          "name": "v1.0.5",
+          "bodyHash": "3e175bfbb989f778c5eb1a194d018f121ec0e77aee0de054d4d6054c35a7d24e",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": true,
+          "publishedAt": "2026-12-09T17:36:14Z",
+          "updatedAt": "2026-12-09T17:36:14Z",
+          "tagCommit": "37bb5f403fea2941753d5443a35e5b671d9f4708",
+          "zipHash": "211e3ac4f59610a3cf1a568305949587b8f554bb223b67fe51c6035c2ee35827",
+          "zipDigest": "sha256:3566a78577e2c4f10ec671179712c592ee482434c93d78824e19008dccf3da96"
+        }
+      }
+    }
   },
   "config_backup": {
     "repoId": 1490147401,
@@ -6016,7 +8305,43 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "e5704b04db051e8f3315688566c982061b2f7cde"
+    "readmeCommit": "e5704b04db051e8f3315688566c982061b2f7cde",
+    "observed": {
+      "repo": {
+        "fullName": "kinggod899/zzzod-plugin-config-backup",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.1.1": {
+          "releaseId": 476461876,
+          "name": "v0.1.1",
+          "bodyHash": "5685acfe4c87bc670cd02463dd37acab2d9349a94b5e3057c1f9d8f65444e797",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-10T09:56:21Z",
+          "updatedAt": "2026-12-10T09:56:21Z",
+          "tagCommit": "e5704b04db051e8f3315688566c982061b2f7cde",
+          "zipHash": "9b6b9923a48b937d81c885c8e4ecea7467f20f4836d2b589769cac2021200802",
+          "zipDigest": "sha256:857be3cdad825077d78ae6577135e6889b2f63e7e1f207153e255ca57311d30d"
+        },
+        "v0.1.0": {
+          "releaseId": 475480536,
+          "name": "v0.1.0",
+          "bodyHash": "6f81e5e34dad640e176213e313497f3b3a34d6ae3aad7e288a28a7dd9824eb28",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-09T16:24:14Z",
+          "updatedAt": "2026-12-09T16:24:14Z",
+          "tagCommit": "815a35a291f0aede935ff389ebbc6500e6df18c8",
+          "zipHash": "2a460db9725e6f592469f517ffa4b3b4eaecf0bf0f15ab9b909da5a623de812b",
+          "zipDigest": "sha256:fb47248ab1eddde1aff43804dd45360e3b1f85be4e18ce0400a5300e1ba49ec0"
+        }
+      }
+    }
   },
   "shiyu_plan": {
     "repoId": 1492705207,
@@ -6165,6 +8490,68 @@
       }
     },
     "rejected": {},
-    "readmeCommit": "eceb8d4ccceab3fb0635a1f80dedcbdcdf330baa"
+    "readmeCommit": "eceb8d4ccceab3fb0635a1f80dedcbdcdf330baa",
+    "observed": {
+      "repo": {
+        "fullName": "kinggod899/zzzod-plugin-shiyu-plan",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.1.3": {
+          "releaseId": 478285292,
+          "name": "v0.1.3",
+          "bodyHash": "67c7418256074e0fb1860354803bb7a215ab0f1d8e74e015d4ade6adbb0e5a39",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-11T14:04:25Z",
+          "updatedAt": "2026-12-11T14:04:25Z",
+          "tagCommit": "eceb8d4ccceab3fb0635a1f80dedcbdcdf330baa",
+          "zipHash": "02c0f251028f74a86a2444a01c8ed2a01c3a984aa20a24ecf16df35c1ce22c74",
+          "zipDigest": "sha256:e64485ad87070ba788df7816f860bdb7a74d28503a65e2dbbd1db7b51cc917f5"
+        },
+        "v0.1.2": {
+          "releaseId": 478283329,
+          "name": "v0.1.2",
+          "bodyHash": "bb362a9c1f0ee63afd6401099fd44360ea649a9ecc2788f357d0fa942b76ece3",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-11T14:02:45Z",
+          "updatedAt": "2026-12-11T14:02:45Z",
+          "tagCommit": "96f986e46ac9a889d6228c7a58de0cf33f4fbb08",
+          "zipHash": "b82f00cc08ccbfe0da97476cd5c17b0d910ff8f152156f8c5887e686626b041c",
+          "zipDigest": "sha256:dd75006b52c8622bad6af54756657c9a8d39b610db3b8b218b85ef9def9aab1e"
+        },
+        "v0.1.1": {
+          "releaseId": 478251439,
+          "name": "v0.1.1",
+          "bodyHash": "32ac3fc59329340518a46de8207a7aaca5f44572dce03e40b475ba6fbe901ae5",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-11T13:40:14Z",
+          "updatedAt": "2026-12-11T13:40:14Z",
+          "tagCommit": "7570a4ece9c8b58fee6a4bd3e5cf71cbb237265e",
+          "zipHash": "8103ed0ec7c13a0af5863105e77a1d432d5ccfd3dc304e7f03997203cad6607f",
+          "zipDigest": "sha256:75fc70d46c643cd4de3c9a637877265be969a1327c7ed61de878f1f6c41eaf0e"
+        },
+        "v0.1.0": {
+          "releaseId": 478238096,
+          "name": "v0.1.0",
+          "bodyHash": "5181fb26988b8c2d8e25cc07f4f40d46d0f5336974910c01f2ab67f4c22d9b78",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-11T13:32:08Z",
+          "updatedAt": "2026-12-11T13:32:08Z",
+          "tagCommit": "fefb4a6c1dcbd4b2b79c57ef1a7f31dbc2b1ffc1",
+          "zipHash": "19f29132c54ee89437392cb1d3bab239a79ecc0c14abf5683819cec9df3291dc",
+          "zipDigest": "sha256:914ddf42f52ae220637fddd45f885da912874647dc5a4c05b5253a24310633fd"
+        }
+      }
+    }
   }
 }
