@@ -6799,7 +6799,7 @@
   "affinity_helper": {
     "repoId": 1484555765,
     "repo": "kongmingxiao/zzz-affinity-helper",
-    "maxVersionCode": 4,
+    "maxVersionCode": 5,
     "releases": {
       "v0.1.0": {
         "version": "0.1.0",
@@ -6942,10 +6942,45 @@
           },
           "cover": "assets/cover.webp"
         }
+      },
+      "v0.1.4": {
+        "version": "0.1.4",
+        "versionCode": 5,
+        "commit": "577e28e5ebcf58738026f0aff516507766bfaa96",
+        "assetId": "RA_kwDOWHyF9c4z656c",
+        "assetName": "affinity_helper.zip",
+        "size": 343180,
+        "sha256": "96742007bd18011cd764739fde450a2ac219842ccb1f89320225f7d59eba0e0d",
+        "verifiedAt": "2026-12-12T17:32:49.913Z",
+        "hasAppSetting": true,
+        "cover": "affinity_helper-5.webp",
+        "manifest": {
+          "id": "affinity_helper",
+          "name": "好感度助手",
+          "summary": "自动跑好感度：好感度对话按规则表选选项，手机里自动邀约与密友同行；支持先查满好感跳过、指定角色与地区、头像认人。",
+          "version": "0.1.4",
+          "versionCode": 5,
+          "author": {
+            "name": "kongmingxiao",
+            "url": "https://github.com/kongmingxiao"
+          },
+          "homepage": "https://github.com/kongmingxiao/zzz-affinity-helper",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "0.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          },
+          "cover": "assets/cover.webp"
+        }
       }
     },
     "rejected": {},
-    "readmeCommit": "40457413cfc158ace0bf46814c1f3362a010d12a",
+    "readmeCommit": "577e28e5ebcf58738026f0aff516507766bfaa96",
     "revokedIssue": 114,
     "revokedNotified": [
       "v0.1.1"
@@ -6959,6 +6994,19 @@
         "private": false
       },
       "releases": {
+        "v0.1.4": {
+          "releaseId": 479679967,
+          "name": "v0.1.4",
+          "bodyHash": "e080dbccbc618d531c4a5aa5936cdf32f95463db642a914ad770d720c7261ac9",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-12T17:30:31Z",
+          "updatedAt": "2026-12-12T17:30:31Z",
+          "tagCommit": "577e28e5ebcf58738026f0aff516507766bfaa96",
+          "zipHash": "4267a5f15f27103d18c22882d2672c6b02e3f2a164f785e29e8de54d6fe251b8",
+          "zipDigest": "sha256:96742007bd18011cd764739fde450a2ac219842ccb1f89320225f7d59eba0e0d"
+        },
         "v0.1.3": {
           "releaseId": 474903423,
           "name": "好感度助手 v0.1.3",
