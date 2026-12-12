@@ -6996,13 +6996,13 @@
       "releases": {
         "v0.1.4": {
           "releaseId": 479679967,
-          "name": "v0.1.4",
-          "bodyHash": "e080dbccbc618d531c4a5aa5936cdf32f95463db642a914ad770d720c7261ac9",
+          "name": "好感度助手 v0.1.4",
+          "bodyHash": "ee8e3dfadb4d3c57ce96fbcc54f913f5a37dd29f4243253e7127ea10e66a473a",
           "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "prerelease": false,
           "immutable": false,
           "publishedAt": "2026-12-12T17:30:31Z",
-          "updatedAt": "2026-12-12T17:30:31Z",
+          "updatedAt": "2026-12-12T17:33:04Z",
           "tagCommit": "577e28e5ebcf58738026f0aff516507766bfaa96",
           "zipHash": "4267a5f15f27103d18c22882d2672c6b02e3f2a164f785e29e8de54d6fe251b8",
           "zipDigest": "sha256:96742007bd18011cd764739fde450a2ac219842ccb1f89320225f7d59eba0e0d"
