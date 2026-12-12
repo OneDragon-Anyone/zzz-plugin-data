@@ -1341,11 +1341,11 @@
           "releaseId": 435183617,
           "name": "v1.3.5",
           "bodyHash": "642d439fd916abe1363e0d364b2d051a2ee3a020b9837fa67a674e66fbedcb9f",
-          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "assetsHash": "12a9fe084f29f4c7231d2bd9f82b555ff8c13f4c9c59901e094a730e02c182b3",
           "prerelease": false,
           "immutable": false,
           "publishedAt": "2026-11-05T12:37:00Z",
-          "updatedAt": "2026-12-12T04:55:12Z",
+          "updatedAt": "2026-12-12T05:04:44Z",
           "tagCommit": "3e29492f4cf92b0bd6b69a29471b84accd75f670",
           "zipHash": "e96107b7a548a88f1844a9dc5c9c7950032f3d91f6dafae8a702e608a9274ffc",
           "zipDigest": "sha256:7de0a62682da29fe2f424119be25b068e4a4efe0f1f903e678e2527e8a911f62"
