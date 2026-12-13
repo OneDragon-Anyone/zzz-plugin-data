@@ -8554,7 +8554,7 @@
   "config_backup": {
     "repoId": 1490147401,
     "repo": "kinggod899/zzzod-plugin-config-backup",
-    "maxVersionCode": 2,
+    "maxVersionCode": 3,
     "releases": {
       "v0.1.0": {
         "version": "0.1.0",
@@ -8623,10 +8623,44 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v0.1.2": {
+        "version": "0.1.2",
+        "versionCode": 3,
+        "commit": "c3d039ccabe6c947e0e0a70d07853b57ab1ad345",
+        "assetId": "RA_kwDOWNHYSc40MBE3",
+        "assetName": "config_backup.zip",
+        "size": 107262,
+        "sha256": "490c2bd72ebf8184c2d1805f91ba9b3ad163e335aea47f00da1fe7725f65cc0e",
+        "verifiedAt": "2026-12-13T17:18:06.932Z",
+        "hasAppSetting": true,
+        "cover": "config_backup-3.webp",
+        "manifest": {
+          "id": "config_backup",
+          "name": "备份与恢复",
+          "summary": "读取一条龙配置、自定义脚本、已安装插件及插件数据并打包为 ZIP 备份与按需恢复，支持本地指定文件夹与坚果云/Alist/Nextcloud/NAS 等 WebDAV 服务端，支持按保留份数自动清理和一条龙开始/结束时自动备份。",
+          "version": "0.1.2",
+          "versionCode": 3,
+          "author": {
+            "name": "kinggod899",
+            "url": "https://github.com/kinggod899"
+          },
+          "homepage": "https://github.com/kinggod899/zzzod-plugin-config-backup",
+          "cover": "assets/cover.webp",
+          "risk": [
+            "filesystem",
+            "network"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
-    "readmeCommit": "e5704b04db051e8f3315688566c982061b2f7cde",
+    "readmeCommit": "c3d039ccabe6c947e0e0a70d07853b57ab1ad345",
     "observed": {
       "repo": {
         "fullName": "kinggod899/zzzod-plugin-config-backup",
@@ -8635,6 +8669,19 @@
         "private": false
       },
       "releases": {
+        "v0.1.2": {
+          "releaseId": 480630502,
+          "name": "v0.1.2",
+          "bodyHash": "6f0ca3a0db95f286165de28a53080ee81378fe072238e6a871b7551b2e4d5e2e",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-13T17:15:36Z",
+          "updatedAt": "2026-12-13T17:16:08Z",
+          "tagCommit": "c3d039ccabe6c947e0e0a70d07853b57ab1ad345",
+          "zipHash": "d83171f78be02dd092940934db1505f76bc194b0d47ba5eab898d4745aa53bfa",
+          "zipDigest": "sha256:490c2bd72ebf8184c2d1805f91ba9b3ad163e335aea47f00da1fe7725f65cc0e"
+        },
         "v0.1.1": {
           "releaseId": 476461876,
           "name": "v0.1.1",
