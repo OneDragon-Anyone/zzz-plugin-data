@@ -1,0 +1,18 @@
+{
+  "id": "snake_duel",
+  "repo": "kinggod899/zzzod-plugin-snake-duel",
+  "repoId": 1496543533,
+  "tags": [
+    "街机",
+    "小游戏",
+    "成就"
+  ],
+  "extraRisk": [],
+  "status": "listed",
+  "pinned": false,
+  "review": {
+    "issue": 139,
+    "pr": 140,
+    "submittedBy": "kinggod899"
+  }
+}
