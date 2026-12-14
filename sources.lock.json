@@ -9111,5 +9111,71 @@
         }
       }
     }
+  },
+  "bagel_helper": {
+    "repoId": 1495549227,
+    "repo": "mmxts/zzz-bagel-helper",
+    "maxVersionCode": 26,
+    "releases": {
+      "v0.2.12": {
+        "version": "0.2.12",
+        "versionCode": 26,
+        "commit": "5d00d2b6ed347786596f5ad0bd0fc48dfac1dce1",
+        "assetId": "RA_kwDOWSRFK840QhR3",
+        "assetName": "bagel_helper.zip",
+        "size": 45505,
+        "sha256": "476c04d6e4ee97a13e4127ecd17efc4f10c13b7030dfca111bf416a0bf74adf1",
+        "verifiedAt": "2026-12-14T11:33:52.820Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "bagel_helper",
+          "name": "贝果助手增强",
+          "summary": "手动跑贝果计划时的辅助：靠近高价值箱子自动开箱、按规则自动拾取与整理背包。",
+          "version": "0.2.12",
+          "versionCode": 26,
+          "author": {
+            "name": "mmxts",
+            "url": "https://github.com/mmxts"
+          },
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "0.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          },
+          "homepage": "https://github.com/mmxts/zzz-bagel-helper"
+        }
+      }
+    },
+    "rejected": {},
+    "observed": {
+      "repo": {
+        "fullName": "mmxts/zzz-bagel-helper",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.2.12": {
+          "releaseId": 480880522,
+          "name": "v0.2.12",
+          "bodyHash": "f5e9a6a81da9606feb5bc76b6cc0ce2a1313030a44204a844372dc279fa26f04",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-13T22:44:36Z",
+          "updatedAt": "2026-12-13T22:44:36Z",
+          "tagCommit": "5d00d2b6ed347786596f5ad0bd0fc48dfac1dce1",
+          "zipHash": "bc0c4e6b886c81960f2acb23f365ae6440a1bf77cd209658c8cfbb8df09e3fbc",
+          "zipDigest": "sha256:476c04d6e4ee97a13e4127ecd17efc4f10c13b7030dfca111bf416a0bf74adf1"
+        }
+      }
+    },
+    "readmeCommit": "5d00d2b6ed347786596f5ad0bd0fc48dfac1dce1"
   }
 }
