@@ -1,0 +1,17 @@
+{
+  "id": "bagel_helper",
+  "repo": "mmxts/zzz-bagel-helper",
+  "repoId": 1495549227,
+  "tags": [
+    "自动化",
+    "辅助"
+  ],
+  "extraRisk": [],
+  "status": "listed",
+  "pinned": false,
+  "review": {
+    "issue": 137,
+    "pr": 138,
+    "submittedBy": "mmxts"
+  }
+}
