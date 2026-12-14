@@ -8535,7 +8535,7 @@
   "auction_afk": {
     "repoId": 1490221848,
     "repo": "LS-plan/zzz-auction-afk",
-    "maxVersionCode": 10,
+    "maxVersionCode": 11,
     "releases": {
       "v1.0.5": {
         "version": "1.0.5",
@@ -8570,10 +8570,44 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v1.0.11": {
+        "version": "1.0.11",
+        "versionCode": 11,
+        "commit": "10f8c963706aa670dd013fd223efca2fa68a164b",
+        "assetId": "RA_kwDOWNL7GM40VNQZ",
+        "assetName": "auction_afk.zip",
+        "size": 60567,
+        "sha256": "b5a5d143d74605ebb9e61d0db1757cc225835c72187cae6fd74c27e4120c4cba",
+        "verifiedAt": "2026-12-14T05:25:00.439Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "auction_afk",
+          "name": "拍卖大亨挂机助手",
+          "summary": "绝区零拍卖大亨全自动游玩与挂机插件：适配 zzz-auction-predictor v1.0.11 双向采信闭环（committed 门控、已结束/领先卡位过滤、低价探盘、收尾窗时机出价、单一放弃线与结算高可靠回传），亦支持大众场20万跟拍、纯挂机分红与富豪场妮可压分。",
+          "version": "1.0.11",
+          "versionCode": 11,
+          "author": {
+            "name": "LS-plan",
+            "url": "https://github.com/LS-plan"
+          },
+          "homepage": "https://github.com/LS-plan/zzz-auction-afk",
+          "risk": [
+            "automation",
+            "ocr",
+            "network"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
-    "readmeCommit": "37bb5f403fea2941753d5443a35e5b671d9f4708",
+    "readmeCommit": "10f8c963706aa670dd013fd223efca2fa68a164b",
     "observed": {
       "repo": {
         "fullName": "LS-plan/zzz-auction-afk",
@@ -8582,6 +8616,19 @@
         "private": false
       },
       "releases": {
+        "v1.0.11": {
+          "releaseId": 481146013,
+          "name": "ZZZ 拍卖大亨自动挂机插件 v1.0.11",
+          "bodyHash": "d7bcaddde3390445ba7604d110586dcdf90fe0f7cbba54b68b01a5c31fcc715d",
+          "assetsHash": "1cda93de7f400557b7dc0e544ad6d5823ed8c1d538b36be2e9ebf860a7b658ba",
+          "prerelease": false,
+          "immutable": true,
+          "publishedAt": "2026-12-14T05:23:06Z",
+          "updatedAt": "2026-12-14T05:23:06Z",
+          "tagCommit": "10f8c963706aa670dd013fd223efca2fa68a164b",
+          "zipHash": "103bb383c46a38fd51cac069368b45073a9edf8c8e6cc933979a0c98e3ad41fe",
+          "zipDigest": "sha256:b5a5d143d74605ebb9e61d0db1757cc225835c72187cae6fd74c27e4120c4cba"
+        },
         "v1.0.5": {
           "releaseId": 475577665,
           "name": "v1.0.5",
