@@ -9177,5 +9177,71 @@
       }
     },
     "readmeCommit": "5d00d2b6ed347786596f5ad0bd0fc48dfac1dce1"
+  },
+  "snake_duel": {
+    "repoId": 1496543533,
+    "repo": "kinggod899/zzzod-plugin-snake-duel",
+    "maxVersionCode": 1,
+    "releases": {
+      "v0.1.0": {
+        "version": "0.1.0",
+        "versionCode": 1,
+        "commit": "54b4280752e5b4d1c8bbebbedd2b44257ec8c27e",
+        "assetId": "RA_kwDOWTNxLc40edVu",
+        "assetName": "snake_duel.zip",
+        "size": 45152,
+        "sha256": "6a56e979c4dd2bec786c97fb7ccda140a7cd12edd4cb6f0c299f4cbae1c2cc05",
+        "verifiedAt": "2026-12-14T16:46:34.673Z",
+        "hasAppSetting": true,
+        "cover": "snake_duel-1.webp",
+        "manifest": {
+          "id": "snake_duel",
+          "name": "蛇对蛇试玩",
+          "summary": "配置好次数在蛇对蛇界面开始挑战，虽然策略很多，但效果很一般，挂个几百局应该能拿一抽吧",
+          "version": "0.1.0",
+          "versionCode": 1,
+          "author": {
+            "name": "kinggod899",
+            "url": "https://github.com/kinggod899"
+          },
+          "homepage": "https://github.com/kinggod899/zzzod-plugin-snake-duel",
+          "cover": "assets/cover.webp",
+          "risk": [
+            "automation",
+            "ocr"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      }
+    },
+    "rejected": {},
+    "observed": {
+      "repo": {
+        "fullName": "kinggod899/zzzod-plugin-snake-duel",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.1.0": {
+          "releaseId": 481883768,
+          "name": "v0.1.0",
+          "bodyHash": "89e263ff2ab4582f5a04aa9f6e6fe48ac5d3f60416f5a29a5a404fb577771c26",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-14T15:41:53Z",
+          "updatedAt": "2026-12-14T15:41:53Z",
+          "tagCommit": "54b4280752e5b4d1c8bbebbedd2b44257ec8c27e",
+          "zipHash": "f32829921ebf6c9bf0254799931e6e7d23286b6b505448e34f298343b4b14040",
+          "zipDigest": "sha256:6a56e979c4dd2bec786c97fb7ccda140a7cd12edd4cb6f0c299f4cbae1c2cc05"
+        }
+      }
+    },
+    "readmeCommit": "54b4280752e5b4d1c8bbebbedd2b44257ec8c27e"
   }
 }
