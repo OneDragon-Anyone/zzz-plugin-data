@@ -8663,6 +8663,19 @@
         "private": false
       },
       "releases": {
+        "v1.0.12": {
+          "releaseId": 482826727,
+          "name": "v1.0.12",
+          "bodyHash": "e2388daa0c9203d4d2c7b8fe8b74398a3dddec810281f6bb8180d6588f81a037",
+          "assetsHash": "251d37310a11d29b9c1306f2681703e4381a6eb800eabd2a01e49a0b8b1fd889",
+          "prerelease": false,
+          "immutable": true,
+          "publishedAt": "2026-12-15T07:28:22Z",
+          "updatedAt": "2026-12-15T07:28:22Z",
+          "tagCommit": "e035d6e7146cc7b5e6f6aa9914f827389d8f8830",
+          "zipHash": "",
+          "zipDigest": ""
+        },
         "v1.0.11": {
           "releaseId": 481146013,
           "name": "ZZZ 拍卖大亨自动挂机插件 v1.0.11",
