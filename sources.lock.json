@@ -7100,7 +7100,7 @@
   "auction_tycoon": {
     "repoId": 1484474717,
     "repo": "yyRobin1134/auction-tycoon",
-    "maxVersionCode": 57,
+    "maxVersionCode": 64,
     "releases": {
       "v0.6.1": {
         "version": "0.6.1",
@@ -7685,10 +7685,44 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v1.2.54": {
+        "version": "1.2.54",
+        "versionCode": 64,
+        "commit": "1912e5355f020039300543d99136e03644b72b96",
+        "assetId": "RA_kwDOWHtJXc40mtWQ",
+        "assetName": "auction_tycoon.zip",
+        "size": 6258325,
+        "sha256": "3e7e7964da5275279322021bf31d2a618d0b180778609adae6ee0166452999f7",
+        "verifiedAt": "2026-12-15T00:55:54.165Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "auction_tycoon",
+          "name": "拍卖大亨",
+          "version": "1.2.54",
+          "versionCode": 64,
+          "summary": "富豪场盘面估价、线索价值与竞得概率分析、可选终拍补价及结算对账。",
+          "author": {
+            "name": "yyRobin1134",
+            "url": "https://github.com/yyRobin1134"
+          },
+          "homepage": "https://github.com/yyRobin1134/auction-tycoon",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
-    "readmeCommit": "2bc15860076f163281c4a787ce8a6347327fcb41",
+    "readmeCommit": "1912e5355f020039300543d99136e03644b72b96",
     "observed": {
       "repo": {
         "fullName": "yyRobin1134/auction-tycoon",
@@ -7697,6 +7731,19 @@
         "private": false
       },
       "releases": {
+        "v1.2.54": {
+          "releaseId": 482511715,
+          "name": "v1.2.54",
+          "bodyHash": "bb26b9a35e4e1984598adacb771fb336ff1e45aadd24c0140fe73aca44b4ba20",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-15T00:53:45Z",
+          "updatedAt": "2026-12-15T00:53:45Z",
+          "tagCommit": "1912e5355f020039300543d99136e03644b72b96",
+          "zipHash": "2e188a563b1b1094063e4c08b3240b8f3771bcf4713021920e188a3d5639cec3",
+          "zipDigest": "sha256:3e7e7964da5275279322021bf31d2a618d0b180778609adae6ee0166452999f7"
+        },
         "v1.2.47": {
           "releaseId": 480949211,
           "name": "v1.2.47",
