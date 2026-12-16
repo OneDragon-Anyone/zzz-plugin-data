@@ -6119,7 +6119,7 @@
   "hollow_login_guard": {
     "repoId": 1470613011,
     "repo": "kinggod899/zzzod-plugin-hollow-login-guard",
-    "maxVersionCode": 3,
+    "maxVersionCode": 4,
     "releases": {
       "v1.0.0": {
         "version": "1.0.0",
@@ -6218,10 +6218,43 @@
           },
           "cover": "assets/cover.webp"
         }
+      },
+      "v1.0.3": {
+        "version": "1.0.3",
+        "versionCode": 4,
+        "commit": "b0741d0e1905fdfe87680a94644ecdb136b1a442",
+        "assetId": "RA_kwDOV6fGE841HaR-",
+        "assetName": "hollow_login_guard.zip",
+        "size": 88416,
+        "sha256": "c91b0d23b1ca399aa546bc7f53dd20b86980c1db5ea4ad1b514f9cbfce4095ce",
+        "verifiedAt": "2026-12-16T15:38:01.314Z",
+        "hasAppSetting": false,
+        "cover": "hollow_login_guard-4.webp",
+        "manifest": {
+          "id": "hollow_login_guard",
+          "name": "防登录卡死贝果小助手",
+          "summary": "登录后若角色还在贝果等空洞玩法局内，自动退出玩法回到大世界，避免一条龙卡在登录阶段直到超时。插件会接管主程序的登录节点（运行时打补丁，不改动任何文件）。",
+          "version": "1.0.3",
+          "versionCode": 4,
+          "author": {
+            "name": "kinggod899",
+            "url": "https://github.com/kinggod899"
+          },
+          "homepage": "https://github.com/kinggod899/zzzod-plugin-hollow-login-guard",
+          "risk": [
+            "automation"
+          ],
+          "compatibility": {
+            "minAppVersion": "0.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          },
+          "cover": "assets/cover.webp"
+        }
       }
     },
     "rejected": {},
-    "readmeCommit": "bb474cf19d00b28e48b9757e5ca4ad9dadd67856",
+    "readmeCommit": "b0741d0e1905fdfe87680a94644ecdb136b1a442",
     "observed": {
       "repo": {
         "fullName": "kinggod899/zzzod-plugin-hollow-login-guard",
@@ -6230,6 +6263,19 @@
         "private": false
       },
       "releases": {
+        "v1.0.3": {
+          "releaseId": 485034759,
+          "name": "v1.0.3",
+          "bodyHash": "8f24a612ef175e0d25e7ea74e53db81d40e61219f0fb0c6dbdc6054b6afa5334",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-16T15:35:22Z",
+          "updatedAt": "2026-12-16T15:35:56Z",
+          "tagCommit": "b0741d0e1905fdfe87680a94644ecdb136b1a442",
+          "zipHash": "e2b1c5a5d9b1b483f2cb55102288f75cf277008f8a3f629e516f13decd2ed30e",
+          "zipDigest": "sha256:c91b0d23b1ca399aa546bc7f53dd20b86980c1db5ea4ad1b514f9cbfce4095ce"
+        },
         "v1.0.2": {
           "releaseId": 460207716,
           "name": "v1.0.2",
