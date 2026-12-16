@@ -8663,6 +8663,19 @@
         "private": false
       },
       "releases": {
+        "v1.0.13": {
+          "releaseId": 484110198,
+          "name": "v1.0.13",
+          "bodyHash": "7528bb264c624fd1e5f82e83e5e4a0583871d2bd0937f4cd7c74edfce8b4880f",
+          "assetsHash": "75a31787c27d7abf26830cb3b64d838ae83d6fbcd16ef3e4121c16a9eefa885d",
+          "prerelease": false,
+          "immutable": true,
+          "publishedAt": "2026-12-16T01:07:30Z",
+          "updatedAt": "2026-12-16T01:07:30Z",
+          "tagCommit": "bf1df8b3933fa08fa6a7636cbfe5cf32bf99ed5d",
+          "zipHash": "",
+          "zipDigest": ""
+        },
         "v1.0.12": {
           "releaseId": 482826727,
           "name": "v1.0.12",
