@@ -9505,5 +9505,216 @@
       }
     },
     "readmeCommit": "54b4280752e5b4d1c8bbebbedd2b44257ec8c27e"
+  },
+  "zzz_damage_meter": {
+    "repoId": 1497649061,
+    "repo": "libingyou527-sketch/zzz_damage_meter",
+    "maxVersionCode": 5,
+    "releases": {
+      "v0.2.0": {
+        "version": "0.2.0",
+        "versionCode": 2,
+        "commit": "b0f2c864b5e4d01dfb3db09e4d1cfc925e34546a",
+        "assetId": "RA_kwDOWURPpc40-00V",
+        "assetName": "zzz_damage_meter.zip",
+        "size": 51276,
+        "sha256": "0111d4af9ef4d0a7ea5a65735d220d0f795df0a8949debdb2076a52d28b6a8a7",
+        "verifiedAt": "2026-12-18T07:52:37.042Z",
+        "hasAppSetting": true,
+        "cover": "zzz_damage_meter-2.webp",
+        "manifest": {
+          "id": "zzz_damage_meter",
+          "name": "战斗伤害统计",
+          "summary": "自动或手动战斗时，用 OCR 统计伤害：按角色汇总，右侧战斗日志显示每个动作对应的伤害，并提供实时悬浮窗与 Markdown/JSON 报告。",
+          "version": "0.2.0",
+          "versionCode": 2,
+          "author": {
+            "name": "libingyou527-sketch",
+            "url": "https://github.com/libingyou527-sketch"
+          },
+          "homepage": "https://github.com/libingyou527-sketch/zzz_damage_meter",
+          "cover": "assets/cover.webp",
+          "risk": [
+            "ocr",
+            "automation",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      },
+      "v0.3.0": {
+        "version": "0.3.0",
+        "versionCode": 3,
+        "commit": "4fcfa839769c30e3e28686572d2d66264b51fc70",
+        "assetId": "RA_kwDOWURPpc41FRZr",
+        "assetName": "zzz_damage_meter.zip",
+        "size": 66169,
+        "sha256": "8e26753f29ccf5b5ac48799828f709ac3f875c90e17eb439d7cb91283b0c7f2a",
+        "verifiedAt": "2026-12-18T07:52:37.042Z",
+        "hasAppSetting": true,
+        "cover": "zzz_damage_meter-3.webp",
+        "manifest": {
+          "id": "zzz_damage_meter",
+          "name": "战斗伤害统计",
+          "summary": "自动或手动战斗时，用 OCR 统计伤害：按角色汇总，右侧战斗日志显示每个动作对应的伤害，并提供实时悬浮窗与 Markdown/JSON 报告；内置角色伤害期望表，用于校验并拆分被读成单个数字的多段跳字。",
+          "version": "0.3.0",
+          "versionCode": 3,
+          "author": {
+            "name": "libingyou527-sketch",
+            "url": "https://github.com/libingyou527-sketch"
+          },
+          "homepage": "https://github.com/libingyou527-sketch/zzz_damage_meter",
+          "cover": "assets/cover.webp",
+          "risk": [
+            "ocr",
+            "automation",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      },
+      "v0.4.0": {
+        "version": "0.4.0",
+        "versionCode": 4,
+        "commit": "dd2e39307860eb4e04241e82bfb0bf4d8e5edf71",
+        "assetId": "RA_kwDOWURPpc41F5T8",
+        "assetName": "zzz_damage_meter.zip",
+        "size": 70441,
+        "sha256": "ad8d8cd2a96dfbfea875b5ee5aa8318a39ac6bceb714fe95e50b65e4d651d29e",
+        "verifiedAt": "2026-12-18T07:52:37.042Z",
+        "hasAppSetting": true,
+        "cover": "zzz_damage_meter-4.webp",
+        "manifest": {
+          "id": "zzz_damage_meter",
+          "name": "战斗伤害统计",
+          "summary": "自动或手动战斗时，用 OCR 统计伤害：按角色汇总，右侧战斗日志显示每个动作对应的伤害，并提供实时悬浮窗与 Markdown/JSON 报告；内置角色伤害期望表，按战斗内已确认跳字自动校准倍率，用于校验并拆分被读成单个数字的多段跳字。",
+          "version": "0.4.0",
+          "versionCode": 4,
+          "author": {
+            "name": "libingyou527-sketch",
+            "url": "https://github.com/libingyou527-sketch"
+          },
+          "homepage": "https://github.com/libingyou527-sketch/zzz_damage_meter",
+          "cover": "assets/cover.webp",
+          "risk": [
+            "ocr",
+            "automation",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      },
+      "v0.5.0": {
+        "version": "0.5.0",
+        "versionCode": 5,
+        "commit": "6795479cad43d8a6a0fdb83f39780fd4011dde97",
+        "assetId": "RA_kwDOWURPpc41GMnx",
+        "assetName": "zzz_damage_meter.zip",
+        "size": 76622,
+        "sha256": "ad9c43b143866da44e321cf212a999c2e4af101665fe4fc306e3f98886c0bc9f",
+        "verifiedAt": "2026-12-18T07:52:37.042Z",
+        "hasAppSetting": true,
+        "cover": "zzz_damage_meter-5.webp",
+        "manifest": {
+          "id": "zzz_damage_meter",
+          "name": "战斗伤害统计",
+          "summary": "自动或手动战斗时，用 OCR 统计伤害：按角色汇总，右侧战斗日志显示每个动作对应的伤害，并提供实时悬浮窗与 Markdown/JSON 报告；内置角色伤害期望表，按战斗内已确认跳字自动校准倍率，用于校验并拆分被读成单个数字的多段跳字；支持只在本插件内运行的无模型形态学分离复核与候选 ROI 补识别。",
+          "version": "0.5.0",
+          "versionCode": 5,
+          "author": {
+            "name": "libingyou527-sketch",
+            "url": "https://github.com/libingyou527-sketch"
+          },
+          "homepage": "https://github.com/libingyou527-sketch/zzz_damage_meter",
+          "cover": "assets/cover.webp",
+          "risk": [
+            "ocr",
+            "automation",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      }
+    },
+    "rejected": {},
+    "observed": {
+      "repo": {
+        "fullName": "libingyou527-sketch/zzz_damage_meter",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.5.0": {
+          "releaseId": 484921624,
+          "name": "v0.5.0",
+          "bodyHash": "f560d7d74fc28cbc44aaa42640842a82b79eb12bda5ad50404a2ff8be8c7ea3f",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-16T14:20:44Z",
+          "updatedAt": "2026-12-16T14:20:44Z",
+          "tagCommit": "6795479cad43d8a6a0fdb83f39780fd4011dde97",
+          "zipHash": "05aa339bbef5f3135c5f541074c8b67161a11e7dc995fcb2d835120a111d487f",
+          "zipDigest": "sha256:ad9c43b143866da44e321cf212a999c2e4af101665fe4fc306e3f98886c0bc9f"
+        },
+        "v0.4.0": {
+          "releaseId": 484892667,
+          "name": "v0.4.0",
+          "bodyHash": "88cd41f6c552919211970bb21af0b641771b45ba5133fedc23f04025c077cbc1",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-16T14:01:09Z",
+          "updatedAt": "2026-12-16T14:01:09Z",
+          "tagCommit": "dd2e39307860eb4e04241e82bfb0bf4d8e5edf71",
+          "zipHash": "e5a578ce0c82d1ae7694ff3938d26e2a5429184b89d9d39711647071a7c27efe",
+          "zipDigest": "sha256:ad8d8cd2a96dfbfea875b5ee5aa8318a39ac6bceb714fe95e50b65e4d651d29e"
+        },
+        "v0.3.0": {
+          "releaseId": 484833629,
+          "name": "v0.3.0",
+          "bodyHash": "ab948d55de1296d2b9b8187fba56d454d5d070e57e64ccc509e98debd4ff7855",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-16T13:19:48Z",
+          "updatedAt": "2026-12-16T13:19:48Z",
+          "tagCommit": "4fcfa839769c30e3e28686572d2d66264b51fc70",
+          "zipHash": "70adce005d22e1a90010a6d7ed71ebc7aff9ee2e935738a38e13ec57e715e3fc",
+          "zipDigest": "sha256:8e26753f29ccf5b5ac48799828f709ac3f875c90e17eb439d7cb91283b0c7f2a"
+        },
+        "v0.2.0": {
+          "releaseId": 484320532,
+          "name": "v0.2.0",
+          "bodyHash": "f3ac29ce570b5a6b6653d438ef6cc89b00895784a69901e5661524e23a0a98dd",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-16T05:42:52Z",
+          "updatedAt": "2026-12-16T05:42:52Z",
+          "tagCommit": "b0f2c864b5e4d01dfb3db09e4d1cfc925e34546a",
+          "zipHash": "0faa2b29fe84566011a867ecb358b0300b7ad44922d5579e3ac94643ea27e0d0",
+          "zipDigest": "sha256:0111d4af9ef4d0a7ea5a65735d220d0f795df0a8949debdb2076a52d28b6a8a7"
+        }
+      }
+    },
+    "readmeCommit": "6795479cad43d8a6a0fdb83f39780fd4011dde97"
   }
 }

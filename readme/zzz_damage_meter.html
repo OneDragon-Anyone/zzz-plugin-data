@@ -1,0 +1,483 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">战斗伤害统计（zzz_damage_meter）</h1><a id="user-content-战斗伤害统计zzz_damage_meter" class="anchor" aria-label="Permalink: 战斗伤害统计（zzz_damage_meter）" href="#战斗伤害统计zzz_damage_meter"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">《绝区零一条龙》（ZZZ-OD）第三方插件：在自动战斗或手动战斗时，用 OCR 读取战斗画面里的伤害数字，并结合战斗操作日志生成实时伤害总结。</p>
+<blockquote>
+<p dir="auto">本仓库是 ZZZ-OD 第三方插件仓库，插件包位于 <code>zzz_damage_meter/</code>。
+插件商店上架后可直接在 ZZZ-OD 插件管理中安装/更新，也可从本仓库 Releases 下载
+<code>zzz_damage_meter.zip</code> 后通过「导入 ZIP」安装。</p>
+</blockquote>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">功能</h2><a id="user-content-功能" class="anchor" aria-label="Permalink: 功能" href="#功能"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>两种战斗模式</strong>
+<ul dir="auto">
+<li><strong>自动战斗</strong>：由插件启动自动战斗（复用主程序战斗助手配置），读取自动战斗动作日志。</li>
+<li><strong>手动战斗</strong>：插件不发送任何游戏操作，只读取主程序监听到的键鼠按键。</li>
+</ul>
+</li>
+<li><strong>实时伤害统计</strong>：OCR 识别战斗画面中的伤害数字，按时间回看最近一次操作进行归因。</li>
+<li><strong>显示内容</strong>
+<ul dir="auto">
+<li>左侧按角色汇总总伤害与占比。</li>
+<li>右侧战斗日志按时间列出动作及其对应的归因伤害。</li>
+<li>悬浮窗和 Markdown 只显示这两块；不再单独显示按招式、按动作模板、逐次伤害时间线。</li>
+<li>JSON 报告仍保留完整动作列表和逐次 OCR 识别明细，方便排查。</li>
+</ul>
+</li>
+<li><strong>多段伤害识别优化</strong>
+<ul dir="auto">
+<li>同一 OCR 文本中用空格分隔的多个数字会拆开分别统计，不再拼成一个超大数字。</li>
+<li>同一帧里不同位置、甚至数值相同的多个跳字都会分别保留；只有跨帧重复的同数值、近位置读数才按同一跳字去重。</li>
+<li>超过「最大伤害数字」的单次读数会被丢弃并计数，防止多段跳字粘连导致总伤害异常。</li>
+<li>可选的「高饱和数字」OCR 策略，适合橙黄色跳字重叠严重的画面；默认只跑原始画面。</li>
+<li>默认 OCR 间隔调整为 0.3 秒，更容易抓到连续跳出的多段数字。</li>
+</ul>
+</li>
+<li><strong>按角色自动校准伤害期望</strong>
+<ul dir="auto">
+<li>内置 64 名角色的逐次伤害期望表（由 zzz 工具的数据和默认等级 60 配装计算得出）。</li>
+<li>运行时用 tracker 确认过的单次跳字，按角色估计一个统一倍率；倍率使用滑动窗口更新。</li>
+<li>校准置信前，静态期望只用于拆分、不丢弃数字；置信后按缩放后的期望表校验，未匹配数字再按设置处理。</li>
+<li>校准是否启用、容差和未匹配策略都可以在设置里调整。</li>
+</ul>
+</li>
+<li><strong>无模型形态学分离复核</strong>
+<ul dir="auto">
+<li>仅在本插件识别伤害数字时处理，不调用额外模型，也不改主程序其他功能的 OCR。</li>
+<li>用高亮/高饱和颜色掩码生成候选数字框，按垂直位置和水平间距聚合数字组件。</li>
+<li>用候选框 IoU 和部件数量复核已有 OCR 读数并加分；对完全未被本帧 OCR 读到的候选，
+裁剪 ROI 做放大、自适应二值化和形态学分离后，再用现有 OCR 引擎补识别。</li>
+</ul>
+</li>
+<li><strong>实时悬浮窗</strong>：跟随游戏窗口、点击穿透、防截图（避免悬浮窗中的数字被再次 OCR）。</li>
+<li><strong>报告</strong>：结束时自动写入 Markdown 和 JSON 报告。</li>
+<li><strong>调试</strong>：可保存 OCR 截图与识别明细，便于按实际画面调整参数。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">运行要求</h2><a id="user-content-运行要求" class="anchor" aria-label="Permalink: 运行要求" href="#运行要求"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>ZZZ-OD 主程序 2.0.0 及以上（插件包元数据里声明 <code>minAppVersion: 2.0.0</code>）。</li>
+<li>插件仅使用主程序已有依赖，不需要额外安装 Python 包。</li>
+<li>支持 Windows；悬浮窗依赖主程序已有的 PySide6 与 Win32 工具。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">使用方式</h2><a id="user-content-使用方式" class="anchor" aria-label="Permalink: 使用方式" href="#使用方式"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ol dir="auto">
+<li>
+<p dir="auto">在 ZZZ-OD 的插件管理/插件商店中安装或更新 <strong>战斗伤害统计</strong>：</p>
+<ul dir="auto">
+<li>商店上架后可直接搜索安装；</li>
+<li>也可以从本仓库 Releases 下载 <code>zzz_damage_meter.zip</code>，用插件管理的「导入 ZIP」安装；</li>
+<li>安装或更新后如果提示需要重启，请完全重启 ZZZ-OD。</li>
+</ul>
+</li>
+<li>
+<p dir="auto">打开该应用的设置页（独立应用卡片上的齿轮按钮）：</p>
+<ul dir="auto">
+<li><strong>战斗模式</strong>：自动战斗 / 手动战斗。</li>
+<li>自动战斗模式下选择自动战斗策略（默认跟随全局战斗助手配置）。</li>
+<li><strong>伤害期望自动校准</strong>：默认开启，容差 20%，未匹配期望的数字默认丢弃；
+校准需要积累足够的已确认跳字，日志会提示校准倍率。校准置信前只会拆分不会丢弃；
+如果结果异常，可以关闭该功能、调大容差或把未匹配策略改为保留。</li>
+<li><strong>无模型形态学分离复核</strong>：默认开启。它只影响本插件的伤害数字识别，
+用候选 ROI 的形态学处理和 IoU 复核补充 OCR 置信度；CPU 紧张时可以关闭。</li>
+<li>建议先在游戏设置 → 战斗伤害显示/伤害跳字合并中把显示方式改成<strong>伤害数字整合/合并显示</strong>；
+本插件里的「最大伤害数字」等 OCR 选项按需调整。</li>
+</ul>
+</li>
+<li>
+<p dir="auto"><strong>先进入需要统计的战斗画面</strong>，再从「应用运行」的独立应用入口运行 <strong>战斗伤害统计</strong>。</p>
+<ul dir="auto">
+<li>插件不会自动进入副本或开始战斗；它会等待画面出现战斗按钮后才开始统计。</li>
+<li>自动战斗模式：插件会立即启动自动战斗并开始驱动。</li>
+<li>手动战斗模式：插件只做识别，你自己操作游戏。</li>
+</ul>
+</li>
+<li>
+<p dir="auto">战斗过程中查看悬浮窗；结束后应用会在持续一段时间没有战斗画面时自动结束
+（默认 20 秒，可调，设为 0 表示不自动结束），也可以手动停止应用。</p>
+</li>
+<li>
+<p dir="auto">报告位于插件数据目录：</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="plugin_data/zzz_damage_meter/reports/damage_summary_YYYYMMDD_HHMMSS.md
+plugin_data/zzz_damage_meter/reports/damage_summary_YYYYMMDD_HHMMSS.json
+plugin_data/zzz_damage_meter/reports/latest.md
+plugin_data/zzz_damage_meter/reports/latest.json"><pre lang="text" class="notranslate"><code>plugin_data/zzz_damage_meter/reports/damage_summary_YYYYMMDD_HHMMSS.md
+plugin_data/zzz_damage_meter/reports/damage_summary_YYYYMMDD_HHMMSS.json
+plugin_data/zzz_damage_meter/reports/latest.md
+plugin_data/zzz_damage_meter/reports/latest.json
+</code></pre></div>
+<p dir="auto">在打包版中 <code>plugin_data/</code> 位于 <code>plugins/</code> 同级目录。</p>
+</li>
+</ol>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">统计与归因规则</h2><a id="user-content-统计与归因规则" class="anchor" aria-label="Permalink: 统计与归因规则" href="#统计与归因规则"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto">每识别到一个伤害跳字，记录截图时间戳，并回看操作日志：</p>
+<ul dir="auto">
+<li>普通攻击 / 特殊攻击 / 终结技 / 连携技：归因时间窗口为 <code>attribution_window_sec</code>（默认 3 秒）。</li>
+<li>切换角色 / 闪避等非攻击操作：窗口最多 0.8 秒，避免把很久之后的持续伤害归到切换上。</li>
+<li>找不到操作：仍计入总伤害，但归入「未归因」。</li>
+</ul>
+</li>
+<li>
+<p dir="auto"><strong>角色</strong>优先取按出这次操作的角色（自动战斗来自动作事件中的前台角色，手动来自按键时的前台角色）；
+操作角色缺失时才回退到 OCR 截图时的前台角色。</p>
+</li>
+<li>
+<p dir="auto">右侧战斗日志和 Markdown 中只列出归因到了伤害的动作；没有造成伤害的操作仍记录在 JSON 的
+<code>actions</code> 中。动作模板名也保留在 JSON 里（自动模式读取自动战斗配置时得到）。</p>
+</li>
+<li>
+<p dir="auto">同一个数字跨帧重复出现时只计一次：数值相同且位置靠近（默认 1 秒内、140 像素内）视为同一个跳字。
+同一帧里位置不同的多个数值（哪怕数值完全相同）会分别计入；不同数值即使大小接近、数字串互相包含，
+也不会被合并——同一次攻击的多段跳字经常出现相似数值。</p>
+</li>
+<li>
+<p dir="auto">一次 OCR 结果超过 <code>max_damage_value</code>（默认 999,999,999）时直接丢弃；这通常意味着多段跳字被
+粘连成了一个超长数字。若你的角色单击伤害确实更高，可在设置里调高该上限。</p>
+</li>
+<li>
+<p dir="auto"><strong>伤害期望自动校准</strong>：内置期望表按角色列出多个可能的单次伤害值，来源是 zzz 工具的
+默认等级 60 配装（基准敌人为法布提）。</p>
+<ul dir="auto">
+<li>插件通过一个独立的 tracker 收集跨帧确认过的单次跳字，按角色保留最近一段样本。</li>
+<li>在这些样本中寻找一个统一倍率 <code>k</code>，使尽可能多的读数接近 <code>k × 期望值</code>；样本数、
+匹配数和不同数值的数量都达到阈值后才会启用该倍率。时间窗口滑动更新。</li>
+<li>校准<strong>尚未置信</strong>时，静态期望表只用于拆分，不丢弃无法匹配的数字；<strong>校准置信后</strong>，
+使用 <code>k × 期望表</code> 校验，并按「未匹配期望的数字」设置决定丢弃或保留。</li>
+<li>当前按角色估计统一倍率，不单独区分暴击/不暴击；OCR 的 <code>!!</code> 暴击标记并不完整。</li>
+</ul>
+<p dir="auto">期望值只是静态参考，不是游戏内实测数据；实际配装、敌人抗性、队伍增益、增益窗口变化等
+都可能让倍率发生变化或让校准不生效。校准失效时回退到静态期望（只拆不丢）。</p>
+</li>
+<li>
+<p dir="auto"><strong>无模型形态学分离复核</strong>：仅用于本插件的伤害数字识别，默认开启。</p>
+<ul dir="auto">
+<li>候选框来自亮色/高饱和数字的颜色掩码，经形态学开闭后按垂直位置和水平间距聚合数字组件。</li>
+<li>已有 OCR token 与候选框做 IoU、部件数量匹配，置信度最高加 0.12；临界低置信读数可能因此通过过滤，
+也会影响同帧重复框的取舍。</li>
+<li>候选框如果与本帧任何 OCR 文本框显著重叠，就不再补识别；否则最多选 2 个高分候选，
+裁剪 ROI 后放大、自适应二值化、形态学分离，再由现有 OCR 引擎识别一次。</li>
+<li>这套处理只在本插件运行时执行，不改主程序 OCR，也不影响其他功能。</li>
+</ul>
+</li>
+<li>
+<p dir="auto"><strong>强烈建议在游戏设置中开启 2.5 新增的“伤害数字整合/合并显示”</strong>。默认显示下，一次攻击的多段跳字
+会重叠在一起，任何 OCR 都很难可靠地逐个拆开；整合显示会按招式/属性合并跳字，识别准确率会明显提高。</p>
+</li>
+<li>
+<p dir="auto">如果游戏里的合并效果是“同一位置数字原地累加”，请把「伤害数字显示模式」改成
+<strong>合并累积</strong>，此时同位置数字变大只补差额。</p>
+</li>
+<li>
+<p dir="auto">所有数值都是 OCR 估算，不等同于游戏内「战斗数据」的官方统计。</p>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">设置项</h2><a id="user-content-设置项" class="anchor" aria-label="Permalink: 设置项" href="#设置项"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">设置页可见项：</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认值</th>
+<th>对应配置键</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>战斗模式</td>
+<td>自动战斗</td>
+<td><code>battle_mode</code></td>
+</tr>
+<tr>
+<td>自动战斗策略</td>
+<td>跟随全局</td>
+<td><code>auto_battle_config</code></td>
+</tr>
+<tr>
+<td>OCR 策略</td>
+<td>原始画面</td>
+<td><code>ocr_strategy</code></td>
+</tr>
+<tr>
+<td>无模型形态学分离复核</td>
+<td>开</td>
+<td><code>cv_separation_enabled</code></td>
+</tr>
+<tr>
+<td>伤害数字显示模式</td>
+<td>普通跳字</td>
+<td><code>damage_number_mode</code></td>
+</tr>
+<tr>
+<td>伤害归因时间窗口</td>
+<td>3.0 秒</td>
+<td><code>attribution_window_sec</code></td>
+</tr>
+<tr>
+<td>OCR 识别间隔</td>
+<td>0.3 秒</td>
+<td><code>ocr_interval_sec</code></td>
+</tr>
+<tr>
+<td>最小伤害数字</td>
+<td>100</td>
+<td><code>min_damage_value</code></td>
+</tr>
+<tr>
+<td>最大伤害数字</td>
+<td>999,999,999</td>
+<td><code>max_damage_value</code></td>
+</tr>
+<tr>
+<td>按期望自动校准并校验伤害数字</td>
+<td>开</td>
+<td><code>expected_damage_enabled</code></td>
+</tr>
+<tr>
+<td>期望伤害容差（%）</td>
+<td>20</td>
+<td><code>expected_damage_tolerance_percent</code></td>
+</tr>
+<tr>
+<td>未匹配期望的数字</td>
+<td>丢弃</td>
+<td><code>expected_damage_unmatched</code></td>
+</tr>
+<tr>
+<td>无战斗画面后自动结束</td>
+<td>20 秒</td>
+<td><code>auto_stop_after_battle_sec</code></td>
+</tr>
+<tr>
+<td>实时悬浮窗</td>
+<td>开</td>
+<td><code>overlay_enabled</code></td>
+</tr>
+<tr>
+<td>悬浮窗不透明度</td>
+<td>85</td>
+<td><code>overlay_opacity</code></td>
+</tr>
+<tr>
+<td>悬浮窗 X / Y 偏移</td>
+<td>16 / 110</td>
+<td><code>overlay_x</code> / <code>overlay_y</code></td>
+</tr>
+<tr>
+<td>保存 OCR 调试图</td>
+<td>关</td>
+<td><code>debug_save_frames</code></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">还有三个未在设置页暴露的进阶配置，可以直接编辑应用配置 YAML
+（通常为 <code>config/&lt;实例&gt;/&lt;应用组&gt;/zzz_damage_meter.yml</code>）：</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>配置键</th>
+<th>默认值</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ocr_min_confidence</code></td>
+<td>0.5</td>
+<td>OCR 置信度下限</td>
+</tr>
+<tr>
+<td><code>dedupe_seconds</code></td>
+<td>1.0</td>
+<td>跳字去重存活时间</td>
+</tr>
+<tr>
+<td><code>dedupe_distance_px</code></td>
+<td>140</td>
+<td>跳字去重最大移动距离</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">伤害数字识别区域在插件自带的画面配置
+<code>zzz_damage_meter/screen_info/zzz_damage_meter_battle.yml</code> 中，区域名为「伤害数字区域」。
+如果战斗 UI 改动导致需要调整区域，可修改该 YAML 后刷新/重启主程序。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">OCR 调参建议</h2><a id="user-content-ocr-调参建议" class="anchor" aria-label="Permalink: OCR 调参建议" href="#ocr-调参建议"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>最重要的一条：在游戏里开启伤害数字整合/合并显示</strong>（游戏设置 → 战斗伤害显示/伤害跳字合并）。
+它直接减少同一次攻击同时出现的跳字数量，比任何 OCR 参数都有效。</li>
+<li>默认只 OCR 原始画面。若橙黄色多段跳字重叠严重，可以把 <strong>OCR 策略</strong>改成
+「原始画面 + 高饱和数字」；该掩码会丢掉部分白色/淡色数字，所以是补充策略，不是单用策略。
+也可以尝试「原始画面 + 高亮文字」，但代价是 OCR 耗时翻倍。</li>
+<li>默认 OCR 间隔 0.3 秒。若电脑性能紧张或自动战斗变卡，可以调回 0.5 秒；
+若一次攻击的多段跳字仍然漏得很多，可以再调小（下限 0.2 秒）。</li>
+<li>「最大伤害数字」用于丢弃明显是多段数字粘连成的超长 OCR 结果。默认 999,999,999；
+如果日志提示丢弃数量很多，优先检查游戏是否打开了伤害数字整合/合并显示。</li>
+<li>日志里出现「伤害期望校准：角色 倍率=…」表示该角色的倍率已经达到置信阈值并开始生效；
+校准需要积累足够的确认跳字，刚开始战斗时不会立即生效。若一直看不到校准，或战斗结束的
+「期望校验统计」显示大量丢弃，先确认 OCR 是否识别到足够多的干净单次跳字，再核对 zzz 工具
+里的配装/敌人与实战是否一致，或调大「期望伤害容差」、把未匹配策略改为「保留」。</li>
+<li>默认会跳过与战斗按钮、角色头像、连携头像、首领头像等 HUD 区域重叠的识别框；
+最小识别数默认为 100，避免把小型界面数字算入伤害。</li>
+<li>如果识别结果不理想，开启 <strong>保存 OCR 调试图</strong> 后打一场，把
+<code>plugin_data/zzz_damage_meter/debug_ocr/</code> 里的图和 JSON 拿出来查看：
+JSON 会记录每次 OCR 策略的原始文字、拆出的数字片段、置信度、位置、每个片段被过滤的原因，
+被丢弃的超限数字数量，以及期望校验使用的角色、容差、逐条处理结果
+（matched / split / dropped / kept）、统计、自动校准的样本数/匹配数/倍率候选和置信状态，
+以及无模型候选框、IoU、部件匹配、置信度加分和 ROI 补识别结果。</li>
+<li>悬浮窗默认开启防截图（<code>WDA_EXCLUDEFROMCAPTURE</code>）。如果 OCR 仍然读到自己悬浮窗的数字，
+可以关闭悬浮窗，或把悬浮窗移到不覆盖伤害区域的位置。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">已知限制</h2><a id="user-content-已知限制" class="anchor" aria-label="Permalink: 已知限制" href="#已知限制"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>多段跳字重叠仍是主要误差来源</strong>：实机已经能运行，但游戏默认显示下，同一次攻击的多段跳字会互相遮挡，
+OCR 无法保证逐个拆开。插件会拆分空格分隔的数字、保留同帧多个数值、丢弃超过上限的超长读数，
+并可通过「最大伤害数字」和 OCR 策略调参；最可靠的办法仍是开启游戏内的伤害数字整合/合并显示。</li>
+<li><strong>无模型复核不是第二套识别模型</strong>：候选框依赖亮色/高饱和颜色掩码，低对比度或与背景颜色相近的数字可能
+没有候选框；形态学参数、候选框聚合阈值和置信度加分目前都是启发式的，实机字体/特效可能需要继续调参。
+候选补识别只针对本帧未被 OCR 文本框显著覆盖的候选，且每帧最多 2 个；它不会修正已经读到但数字内容
+识别错误的结果。置信度加分最多 0.12，因此少数临界分数会因复核而通过过滤。</li>
+<li><strong>期望校准是启发式的</strong>：需要某个角色最近窗口内足够多、且能匹配到多个期望值的已确认单次跳字。
+OCR 粘连/误读、动作归因错误、同时存在多个动态增益状态，都可能让校准不生效或倍率不准确。
+当前按角色估计一个统一倍率，不单独处理暴击/不暴击倍率（OCR 暴击标记并不完整），也不模拟
+实时动态状态。倍率达到置信阈值前只拆不丢；达到后未匹配数字按设置处理。结果异常时，
+可以关闭期望功能、调大容差，或把「未匹配期望的数字」改为「保留」。</li>
+<li><strong>期望表本身的局限</strong>：内置期望表是离线计算出的默认等级 60 配装参考值，未包含队伍增益、
+驱动盘四件套条件、影画/音擎精炼等所有实战因素，也固定使用基准敌人法布提。校准只能修正
+一个统一倍率，不能补全期望表里缺失的机制；需要更准确时仍应先完善 zzz 工具里的配装与计算。</li>
+<li>手动战斗模式只监听键盘/鼠标，不支持手柄；按键映射读取主程序的游戏键位设置。
+连携技与终结技共用按键时，会通过连携条检测来区分，连携条识别不到时可能按终结技/特殊攻击归类。</li>
+<li>动作模板名会记录在 JSON 的 <code>actions[].templates</code> 中，但不再单独显示；自动模式需要自动战斗配置
+存在未合并源文件（<code>.yml</code> 或 <code>.sample.yml</code>）才能得到模板名，只有 <code>.merged.yml</code> 时模板名为空。
+为保留模板名，插件只在自身加载自动战斗配置的瞬间切到未合并源文件，加载完成后立刻恢复原配置，不写盘。</li>
+<li>归因是启发式的：持续伤害、异常伤害、延迟爆炸等可能归到最近的攻击、被归为「未归因」，
+或归到错误的操作；可调整归因时间窗口观察效果。</li>
+<li>数值可能是 OCR 误读（例如把 0 识成 O、把 1 识成 l），或者把相邻跳字读成一个数。插件会做常见错字修正、
+空格拆分、同数值去重和上限过滤，但无法保证 100% 正确。OCR 读数的轻微变化也可能造成同一跳字被
+多计一次；若两个数值完全相同的新跳字在相邻帧、同一位置附近先后出现，跨帧去重规则仍可能把后一个合并掉。
+如果总数异常，优先核对是否开启了伤害数字整合/合并显示。</li>
+<li>右侧战斗日志按每次动作事件记录；自动战斗按住按键时，配置可能连续触发多个同名动作，日志中会出现
+多条相同招式的记录（每条只显示归因到它的伤害）。需要完整操作记录时查看 JSON。</li>
+<li>悬浮窗只在游戏窗口处于激活状态时显示（与主程序自带 Overlay 的行为一致）；
+后台模式自动战斗时如果游戏窗口不在前台，悬浮窗不会显示，但统计与报告不受影响。</li>
+<li>每次运行应用统计一场战斗；需要连续打多场时，可将自动结束设为 0 或每场重新运行应用，
+报告会按时间戳分别保存。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">目录结构</h2><a id="user-content-目录结构" class="anchor" aria-label="Permalink: 目录结构" href="#目录结构"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="zzz-OD-plugin/
+├── README.md
+├── pyproject.toml                     # 仅用于 ruff 配置
+├── tests/                             # 不依赖主程序的单元测试
+│   ├── test_domain.py
+│   ├── test_expected_damage.py
+│   ├── test_expected_calibration.py
+│   ├── test_cv_route.py
+│   └── test_report.py
+└── zzz_damage_meter/                  # 插件包（插件根 = 仓库子目录）
+    ├── plugin.json
+    ├── __init__.py
+    ├── const.py
+    ├── factory.py
+    ├── app.py                         # ZApplication：初始化 -&gt; 战斗循环
+    ├── config.py
+    ├── app_setting.py                 # 设置提供者（INTERFACE）
+    ├── setting_interface.py
+    ├── screen_info/
+    │   └── zzz_damage_meter_battle.yml
+    ├── expected_damage.json           # 内置角色期望伤害表
+    ├── expected_damage.py             # 按期望校验/拆分 OCR 数字
+    ├── expected_calibration.py        # 按角色自动校准期望倍率
+    ├── cv_damage.py                   # 无模型候选 ROI / 形态学预处理
+    ├── domain.py                      # 纯逻辑：解析、去重、归因、统计
+    ├── battle_log.py                  # 自动战斗动作旁路 + 手动键鼠操作源
+    ├── ocr_source.py                  # 伤害区域 OCR + 过滤
+    ├── monitor.py                     # OCR 线程 / 统计 / 报告调度
+    ├── report.py                      # Markdown / JSON 报告
+    ├── overlay_bridge.py              # 工作线程 -&gt; 主线程窗口桥
+    ├── overlay_window.py              # 实时悬浮窗
+    └── assets/cover.webp"><pre lang="text" class="notranslate"><code>zzz-OD-plugin/
+├── README.md
+├── pyproject.toml                     # 仅用于 ruff 配置
+├── tests/                             # 不依赖主程序的单元测试
+│   ├── test_domain.py
+│   ├── test_expected_damage.py
+│   ├── test_expected_calibration.py
+│   ├── test_cv_route.py
+│   └── test_report.py
+└── zzz_damage_meter/                  # 插件包（插件根 = 仓库子目录）
+    ├── plugin.json
+    ├── __init__.py
+    ├── const.py
+    ├── factory.py
+    ├── app.py                         # ZApplication：初始化 -&gt; 战斗循环
+    ├── config.py
+    ├── app_setting.py                 # 设置提供者（INTERFACE）
+    ├── setting_interface.py
+    ├── screen_info/
+    │   └── zzz_damage_meter_battle.yml
+    ├── expected_damage.json           # 内置角色期望伤害表
+    ├── expected_damage.py             # 按期望校验/拆分 OCR 数字
+    ├── expected_calibration.py        # 按角色自动校准期望倍率
+    ├── cv_damage.py                   # 无模型候选 ROI / 形态学预处理
+    ├── domain.py                      # 纯逻辑：解析、去重、归因、统计
+    ├── battle_log.py                  # 自动战斗动作旁路 + 手动键鼠操作源
+    ├── ocr_source.py                  # 伤害区域 OCR + 过滤
+    ├── monitor.py                     # OCR 线程 / 统计 / 报告调度
+    ├── report.py                      # Markdown / JSON 报告
+    ├── overlay_bridge.py              # 工作线程 -&gt; 主线程窗口桥
+    ├── overlay_window.py              # 实时悬浮窗
+    └── assets/cover.webp
+</code></pre></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">开发与测试</h2><a id="user-content-开发与测试" class="anchor" aria-label="Permalink: 开发与测试" href="#开发与测试"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-powershell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="# 纯逻辑单元测试（只需要标准库）
+python -m unittest discover -s tests -t . -v
+
+# 使用仓库内的 ruff 配置检查
+ruff check ."><pre><span class="pl-c"><span class="pl-c">#</span> 纯逻辑单元测试（只需要标准库）</span>
+python <span class="pl-k">-</span>m unittest discover <span class="pl-k">-</span>s tests <span class="pl-k">-</span>t <span class="pl-k">.</span> <span class="pl-k">-</span>v
+
+<span class="pl-c"><span class="pl-c">#</span> 使用仓库内的 ruff 配置检查</span>
+ruff check .</pre></div>
+<p dir="auto">仓库还包含 <code>tests/test_cv_route.py</code>；环境里有 <code>cv2</code> / <code>numpy</code> 时会运行，否则自动跳过。</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">本地开发</h3><a id="user-content-本地开发" class="anchor" aria-label="Permalink: 本地开发" href="#本地开发"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">将本仓库放在（或通过 Windows junction 链接到）ZZZ-OD 的 <code>plugins/.dev/</code> 下即可作为开发版加载；
+仓库布局下仓库目录名不限，但插件包目录名必须保持 <code>zzz_damage_meter</code>。例如：</p>
+<div class="highlight highlight-source-powershell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="New-Item -ItemType Junction `
+  -Path &quot;&lt;ZZZ-OD 安装目录&gt;\plugins\.dev\&lt;仓库目录名&gt;&quot; `
+  -Target &quot;&lt;本仓库目录&gt;&quot;"><pre><span class="pl-c1">New-Item</span> <span class="pl-k">-</span>ItemType Junction <span class="pl-k">`</span>
+  <span class="pl-k">-</span>Path <span class="pl-s"><span class="pl-pds">"</span>&lt;ZZZ-OD 安装目录&gt;\plugins\.dev\&lt;仓库目录名&gt;<span class="pl-pds">"</span></span> <span class="pl-k">`</span>
+  <span class="pl-k">-</span>Target <span class="pl-s"><span class="pl-pds">"</span>&lt;本仓库目录&gt;<span class="pl-pds">"</span></span></pre></div>
+<p dir="auto">主程序通过插件目录扫描发现应用；修改插件代码后建议完全重启主程序，确保新模块被重新加载。</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">与主程序的接口</h3><a id="user-content-与主程序的接口" class="anchor" aria-label="Permalink: 与主程序的接口" href="#与主程序的接口"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>自动战斗动作：在 <code>factory.py</code> 加载时幂等安装轻量旁路，监听
+<code>AutoBattleContext._emit_debug_action</code>，不改变原有 overlay 日志与自动战斗行为。</li>
+<li>动作模板名：加载自动战斗源配置时，把 <code>operation_template</code> 名沿
+<code>OperationDef -&gt; AtomicOp</code> 传递，动作日志里随事件一起带出。</li>
+<li>手动操作：监听主程序已有的 <code>ContextKeyboardEventEnum.PRESS</code> 全局键鼠事件，
+按 <code>game_config.get_action_keys('keyboard')</code> 映射；同时用连携条 CV 检测区分连携技。</li>
+<li>画面识别：通过 <code>ZzzDamageMeterApp</code> 的战斗画面节点返回是否处于战斗状态；
+自动模式复用 <code>AutoBattleContext.check_battle_state</code>，手动模式只做无副作用的战斗按钮/角色/连携条识别。</li>
+<li>数据目录：全部写入 <code>ctx.get_plugin_data_dir(APP_ID)</code>，不写入插件目录或 <code>config/</code>。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">版本</h2><a id="user-content-版本" class="anchor" aria-label="Permalink: 版本" href="#版本"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><code>0.5.0</code>：新增伤害数字的无模型形态学分离复核：高亮/高饱和候选框、IoU 与部件数复核加分，
+以及对漏检候选 ROI 的放大、自适应二值化、形态学分离和补 OCR；可用 <code>cv_separation_enabled</code> 关闭。</li>
+<li><code>0.4.0</code>：新增按角色自动校准伤害期望倍率（基于确认跳字的滑动窗口）；校准置信前只做拆分、
+不丢弃数字，置信后使用缩放后的期望表校验；补充校准单元测试和调试信息。</li>
+<li><code>0.3.0</code>：内置角色伤害期望表（由 zzz 工具的数据/伤害计算器生成），用于校验 OCR 读数并拆分
+被读成单个数字的多段跳字；新增期望校验开关、容差和未匹配数字处理策略。</li>
+<li><code>0.2.0</code>：优化多段伤害识别（空格拆分、同帧多数值保留、最大伤害上限、可选高饱和数字掩码），
+默认 OCR 间隔改为 0.3 秒；悬浮窗和 Markdown 改为「按角色 + 战斗日志（动作 → 伤害）」两栏显示。</li>
+<li><code>0.1.0</code>：首个开发版（2026-12-16）。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">发布</h2><a id="user-content-发布" class="anchor" aria-label="Permalink: 发布" href="#发布"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>版本信息在 <code>zzz_damage_meter/plugin.json</code> 中维护：<code>version</code> 使用 <code>X.Y.Z</code>，GitHub tag 必须是对应的
+<code>vX.Y.Z</code>；每次发布都要递增整数 <code>versionCode</code>。</li>
+<li>推送 <code>v*</code> tag 会触发 <code>.github/workflows/release.yml</code>，调用官方 <code>plugin-tools</code> 校验仓库、打包并创建
+带 <code>zzz_damage_meter.zip</code> 附件的 GitHub Release。不要手动上传或替换 Release 附件。</li>
+<li>首次使用需要在仓库启用 Actions，并在 <code>Settings → Actions → General → Workflow permissions</code>
+允许工作流写权限。</li>
+<li>首次上架：在插件市场的「提交插件」页面粘贴本仓库地址，预览通过后按页面提示创建收录申请；
+之后推送新的 Release 会自动同步，无需再次提交。</li>
+</ul>
+</article></div>
