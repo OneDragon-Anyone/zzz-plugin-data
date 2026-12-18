@@ -1564,7 +1564,7 @@
   "bagel": {
     "repoId": 1440859224,
     "repo": "Cora093/zzz-bagel-plugin",
-    "maxVersionCode": 23,
+    "maxVersionCode": 24,
     "releases": {
       "v0.1.0": {
         "version": "0.1.0",
@@ -2407,6 +2407,41 @@
           },
           "cover": "assets/cover.webp"
         }
+      },
+      "v1.2.0": {
+        "version": "1.2.0",
+        "versionCode": 24,
+        "commit": "bce1eee0715c00934cf7319841c1fc71a107e93f",
+        "assetId": "RA_kwDOVeHEWM41nW5X",
+        "assetName": "bagel.zip",
+        "size": 1050493,
+        "sha256": "545a0e317423986d8a9aac1f7cd791df1bbbacd3fc279e2a0723f70d487d9dc1",
+        "verifiedAt": "2026-12-18T05:26:18.205Z",
+        "hasAppSetting": true,
+        "cover": "bagel-24.webp",
+        "manifest": {
+          "id": "bagel",
+          "name": "贝果计划",
+          "summary": "自动进入贝果计划，按路线开箱，把安全箱里的物品带回仓库，再按设置出售。",
+          "version": "1.2.0",
+          "versionCode": 24,
+          "author": {
+            "name": "Cora093、kawayiYokami、PoorKid1112、ShadowLemoon、zephyr-bell、kinggod899、RRRR623、wusaqi、Ada、soupedog、A-nony-mous",
+            "url": "https://github.com/Cora093"
+          },
+          "homepage": "https://github.com/Cora093/zzz-bagel-plugin",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "0.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          },
+          "cover": "assets/cover.webp"
+        }
       }
     },
     "rejected": {},
@@ -2422,7 +2457,7 @@
       "1:20827b979b38d41de94d9c27fe42ea5e7d08ddb69f4bcc44af5ccd555a756758",
       "1:8ef11a40b85192753d297e21acfd1000d32354754ae2b6f1042a9ddb6b5e20de"
     ],
-    "readmeCommit": "195f80e082a7cbd22794d99eac7a629cf6e3b02b",
+    "readmeCommit": "bce1eee0715c00934cf7319841c1fc71a107e93f",
     "observed": {
       "repo": {
         "fullName": "Cora093/zzz-bagel-plugin",
@@ -2431,6 +2466,19 @@
         "private": false
       },
       "releases": {
+        "v1.2.0": {
+          "releaseId": 487430986,
+          "name": "v1.2.0",
+          "bodyHash": "6200a7e7501a82c2156bd5f9d69837249cab791d669d10b94c2dd207cefb05e3",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-18T05:23:55Z",
+          "updatedAt": "2026-12-18T05:24:12Z",
+          "tagCommit": "bce1eee0715c00934cf7319841c1fc71a107e93f",
+          "zipHash": "a35bcb9dcb8b99e5de1d632a40823ddd91a39ceb0b16d18a2583db99a7b63215",
+          "zipDigest": "sha256:545a0e317423986d8a9aac1f7cd791df1bbbacd3fc279e2a0723f70d487d9dc1"
+        },
         "v1.1.2": {
           "releaseId": 484708275,
           "name": "v1.1.2",
