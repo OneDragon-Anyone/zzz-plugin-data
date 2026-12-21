@@ -9990,5 +9990,71 @@
       }
     },
     "readmeCommit": "63d7a9f0ac36a836f15fb57f1eb9c5e63288c1a4"
+  },
+  "desktop_session": {
+    "repoId": 1501786885,
+    "repo": "Ming070707/zzzod-plugin-desktop-session",
+    "maxVersionCode": 1,
+    "releases": {
+      "v0.1.0": {
+        "version": "0.1.0",
+        "versionCode": 1,
+        "commit": "612e4e274f5a3633a2554a9858f3b03e187056e7",
+        "assetId": "RA_kwDOWYNzBc41qOIY",
+        "assetName": "desktop_session.zip",
+        "size": 12626,
+        "sha256": "cdad727493fcdb4ce58941c71f6854e2542ddd2bae1f17f0c25ea4427dba2238",
+        "verifiedAt": "2026-12-21T17:37:53.437Z",
+        "hasAppSetting": false,
+        "cover": "",
+        "manifest": {
+          "id": "desktop_session",
+          "name": "桌面分身",
+          "summary": "在主界面侧栏启动本机 Windows 子会话，登录后自动打开一条龙。最小化时保持远程桌面控件运行，支持从托盘返回。需要管理员权限及支持子会话的 Windows。",
+          "version": "0.1.0",
+          "versionCode": 1,
+          "author": {
+            "name": "Ming070707",
+            "url": "https://github.com/Ming070707"
+          },
+          "homepage": "https://github.com/Ming070707/zzzod-plugin-desktop-session",
+          "risk": [
+            "process",
+            "filesystem",
+            "network"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      }
+    },
+    "rejected": {},
+    "observed": {
+      "repo": {
+        "fullName": "Ming070707/zzzod-plugin-desktop-session",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.1.0": {
+          "releaseId": 487631430,
+          "name": "v0.1.0",
+          "bodyHash": "450137ffb65e5079718943710200105a1d865850f24e6bbf8c9c9d7ef6737235",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-18T09:05:25Z",
+          "updatedAt": "2026-12-18T09:05:25Z",
+          "tagCommit": "612e4e274f5a3633a2554a9858f3b03e187056e7",
+          "zipHash": "7938a57076ccf63c3c5fb24e8376e88c7d15acc946d34f28bfba10937b2b9bdd",
+          "zipDigest": "sha256:cdad727493fcdb4ce58941c71f6854e2542ddd2bae1f17f0c25ea4427dba2238"
+        }
+      }
+    },
+    "readmeCommit": "612e4e274f5a3633a2554a9858f3b03e187056e7"
   }
 }
