@@ -9,7 +9,7 @@
   ],
   "extraRisk": [],
   "status": "listed",
-  "pinned": true,
+  "pinned": false,
   "review": {
     "issue": 58,
     "pr": 59,
