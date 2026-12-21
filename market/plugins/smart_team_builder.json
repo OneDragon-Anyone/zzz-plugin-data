@@ -1,0 +1,18 @@
+{
+  "id": "smart_team_builder",
+  "repo": "wr516516/zzzod-plugin-smart-team-builder",
+  "repoId": 1503914992,
+  "tags": [
+    "配队",
+    "养成",
+    "预备编队"
+  ],
+  "extraRisk": [],
+  "status": "listed",
+  "pinned": false,
+  "review": {
+    "issue": 150,
+    "pr": 151,
+    "submittedBy": "wr516516"
+  }
+}
