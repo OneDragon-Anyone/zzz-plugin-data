@@ -1,0 +1,473 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">拍卖大亨 · ZZZ 算法版</h1><a id="user-content-拍卖大亨--zzz-算法版" class="anchor" aria-label="Permalink: 拍卖大亨 · ZZZ 算法版" href="#拍卖大亨--zzz-算法版"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">绝区零一条龙（OneDragon）的拍卖大亨插件衍生版：沿用原插件的盘面识别、OCR、线索读取与自动化流程，把<strong>估值、终拍限价、抢拍判定、线索信息价值</strong>全部换成 <a href="https://github.com/YuFeng049/zzz-auction-advisor">ZZZAuctionAdvisor</a> 的引擎来计算。</p>
+<p dir="auto">原插件：<a href="https://github.com/yyRobin1134/auction-tycoon">auction-tycoon</a> by yyRobin1134（GPL-3.0）</p>
+<p dir="auto">本分支不重写自动化，只替换算法决策层。关闭「ZZZ 算法模式」开关即可回到原插件行为。</p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">借用与致谢</h2><a id="user-content-借用与致谢" class="anchor" aria-label="Permalink: 借用与致谢" href="#借用与致谢"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">本项目是上述两个项目的组合产物，算法与自动化分别归原作者所有：</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">1. ZZZAuctionAdvisor — 算法来源</h3><a id="user-content-1-zzzauctionadvisor--算法来源" class="anchor" aria-label="Permalink: 1. ZZZAuctionAdvisor — 算法来源" href="#1-zzzauctionadvisor--算法来源"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>仓库：<a href="https://github.com/YuFeng049/zzz-auction-advisor">https://github.com/YuFeng049/zzz-auction-advisor</a></li>
+<li>本项目使用其 <strong>1.4.2</strong> 版引擎，负责：
+<ul dir="auto">
+<li>整盒价值估计（<code>ev_total</code>）、保守分位（<code>p15</code>）、较高分位（<code>p85</code>）</li>
+<li>终拍出价上限（<code>max_bid</code> / <code>raw_cap</code>，已扣除入场费、本局投入与风险余量）</li>
+<li>线索信息价值评分与线索竞拍上限（<code>score_clue</code> / <code>clue_max_bid</code>）</li>
+<li>提前竞拍判定（<code>rush_advice</code>）</li>
+<li>场次推断（<code>infer_tier_from_state</code>）</li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">2. auction-tycoon — 自动化基础</h3><a id="user-content-2-auction-tycoon--自动化基础" class="anchor" aria-label="Permalink: 2. auction-tycoon — 自动化基础" href="#2-auction-tycoon--自动化基础"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>仓库：<a href="https://github.com/yyRobin1134/auction-tycoon">https://github.com/yyRobin1134/auction-tycoon</a></li>
+<li>本项目基于其 <strong>1.2.56</strong> 版，保留了：
+<ul dir="auto">
+<li>盘面轮廓识别、虚线藏品推断、图鉴匹配</li>
+<li>线索面板读取与 OCR 精度记录</li>
+<li>会话状态机、结算对账、对局记录与复盘</li>
+<li>悬浮窗框架、抢拍与终拍的点击时序</li>
+</ul>
+</li>
+<li>许可证：GPL-3.0（本分支沿用）</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">功能</h2><a id="user-content-功能" class="anchor" aria-label="Permalink: 功能" href="#功能"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>环节</th>
+<th>使用的算法</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>估价</td>
+<td>ZZZ <code>evaluate_board</code></td>
+<td>显示保守 / 预测 / 较高三档，附带 ZZZ 的推理明细</td>
+</tr>
+<tr>
+<td>终拍限价</td>
+<td>ZZZ <code>max_bid</code></td>
+<td>只再受余额与手工上限约束，不再叠加原插件的扣减</td>
+</tr>
+<tr>
+<td>抢拍判定</td>
+<td>ZZZ <code>rush_advice</code></td>
+<td>抢拍费并入投入后交给引擎判断</td>
+</tr>
+<tr>
+<td>线索购买 / 竞拍</td>
+<td>ZZZ <code>score_clue</code> + <code>clue_max_bid</code></td>
+<td>每张卡的信息价值、竞拍上限由 ZZZ 给出</td>
+</tr>
+<tr>
+<td>场次识别</td>
+<td>ZZZ <code>infer_tier_from_state</code></td>
+<td>自动识别富豪场 / 新贵场并切换出价阶梯</td>
+</tr>
+<tr>
+<td>悬浮窗</td>
+<td>ZZZ <code>advise</code></td>
+<td>显示 ZZZ 原始建议、估价区间、线索推荐、场次与上限</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">场次自动识别</h3><a id="user-content-场次自动识别" class="anchor" aria-label="Permalink: 场次自动识别" href="#场次自动识别"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">按 ZZZ 的规则，从画面客观数值判断场次，无需配置：</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>信号</th>
+<th>判定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>大厅文字「富豪场」/「新贵场」</td>
+<td>按文字</td>
+</tr>
+<tr>
+<td>线索商店单价 ≥ 5,500</td>
+<td>富豪场</td>
+</tr>
+<tr>
+<td>线索商店单价全部落在 1,500–4,500</td>
+<td>新贵场</td>
+</tr>
+<tr>
+<td>终拍加价按钮 <code>+500,000</code></td>
+<td>富豪场</td>
+</tr>
+<tr>
+<td>终拍加价按钮 <code>+250,000</code></td>
+<td>新贵场</td>
+</tr>
+<tr>
+<td>出价出现非 25 万整数倍</td>
+<td>富豪场</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">识别后出价参数随之切换：</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>参数</th>
+<th>富豪场</th>
+<th>新贵场</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入场费</td>
+<td>100,000</td>
+<td>50,000</td>
+</tr>
+<tr>
+<td>起拍价</td>
+<td>600,000</td>
+<td>250,000</td>
+</tr>
+<tr>
+<td>加价步长</td>
+<td>500,000</td>
+<td>250,000</td>
+</tr>
+<tr>
+<td>抢拍费（第 2/3/4 回合）</td>
+<td>30 万 / 20 万 / 10 万</td>
+<td>15 万 / 10 万 / 5 万</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">线索单价只在<strong>购买阶段</strong>参与判断，竞拍阶段的数字是下一口报价，不用于推断场次。</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">风险档位</h3><a id="user-content-风险档位" class="anchor" aria-label="Permalink: 风险档位" href="#风险档位"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">只影响出价上限，不改变对盲盒价值的判断。同一盘面实测：</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>档位</th>
+<th>估价</th>
+<th>终拍上限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>保守 <code>conservative</code></td>
+<td>7,564,990</td>
+<td>4,100,000</td>
+</tr>
+<tr>
+<td>平衡 <code>balanced_agg</code></td>
+<td>7,564,990</td>
+<td>4,600,000</td>
+</tr>
+<tr>
+<td>激进 <code>aggressive</code></td>
+<td>7,564,990</td>
+<td>5,600,000</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">（同一盘面实测；<code>p15</code> 均为 4,850,000，<code>p85</code> 均为 9,750,000。）</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">悬浮窗</h3><a id="user-content-悬浮窗" class="anchor" aria-label="Permalink: 悬浮窗" href="#悬浮窗"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">游戏左上角的置顶面板，防截图（<code>WDA_EXCLUDEFROMCAPTURE</code>），随游戏窗口移动，切到后台或本局结束时隐藏。</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="⚠️ 早开盘(仅明42%) 可跟到 60万 (上限 560万)      ← ZZZ 原始建议
+估价 756.5万  保守 485.0万 ~ 975.0万              ← ZZZ 估值
+建议选第 1 条                                      ← ZZZ 线索推荐
+富豪场 · 上限 560.0万                              ← 场次与上限
+[富豪场] 估 756万 | 上限 560万 | 揭示 42% | ...    ← ZZZ 推理明细
+✓ #1 所有Z级藏品的总数量为？件 上限 13.3万          ← 每张线索的评分与上限"><pre class="notranslate"><code>⚠️ 早开盘(仅明42%) 可跟到 60万 (上限 560万)      ← ZZZ 原始建议
+估价 756.5万  保守 485.0万 ~ 975.0万              ← ZZZ 估值
+建议选第 1 条                                      ← ZZZ 线索推荐
+富豪场 · 上限 560.0万                              ← 场次与上限
+[富豪场] 估 756万 | 上限 560万 | 揭示 42% | ...    ← ZZZ 推理明细
+✓ #1 所有Z级藏品的总数量为？件 上限 13.3万          ← 每张线索的评分与上限
+</code></pre></div>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">安装</h2><a id="user-content-安装" class="anchor" aria-label="Permalink: 安装" href="#安装"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">前置条件</h3><a id="user-content-前置条件" class="anchor" aria-label="Permalink: 前置条件" href="#前置条件"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>一条龙 2.6.1 或更新版本</li>
+<li>游戏简体中文，客户区 1920×1080</li>
+<li>Windows 10 2004（build 19041）或更新版本（悬浮窗防截图需要）</li>
+<li>无需单独安装 Python 3.12：发布包内置运行时，首次使用会自动解压</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">步骤 1：安装插件</h3><a id="user-content-步骤-1安装插件" class="anchor" aria-label="Permalink: 步骤 1：安装插件" href="#步骤-1安装插件"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">在 <a href="https://github.com/sr420r/auction-tycoon-zzz/releases/latest">Releases</a> 下载 <code>auction_tycoon_zzz.zip</code>，在一条龙的「插件 → 插件管理 → 导入 ZIP」中安装。</p>
+<p dir="auto">发布包是标准的 OneDragon 插件包：ZIP 顶层为 <code>auction_tycoon_zzz/</code>，内含 <code>plugin.json</code>、<code>factory.py</code>、<code>const.py</code> 等全部文件，以及 <code>zzz_engine/</code> 下的引擎数据文件和 Python 3.12 运行时压缩包。</p>
+<p dir="auto">源码仓库根目录只有一个插件包 <code>auction_tycoon_zzz/</code>；根目录的 <code>README.md</code>、<code>LICENSE</code>、<code>.github/workflows/</code> 是仓库配套文件，不会进入发布包。</p>
+<p dir="auto">启动一条龙后，在「应用运行」里应能看到「拍卖大亨·ZZZ算法版」。</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">步骤 2：确认引擎文件（已随包附带）</h3><a id="user-content-步骤-2确认引擎文件已随包附带" class="anchor" aria-label="Permalink: 步骤 2：确认引擎文件（已随包附带）" href="#步骤-2确认引擎文件已随包附带"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><code>auction_tycoon_zzz/zzz_engine/</code> 下随包附带 ZZZAuctionAdvisor 1.4.2 的引擎文件，以及两个 Python 3.12 运行时压缩包：</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>文件</th>
+<th>大小</th>
+<th>SHA256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>auction_capture_bootstrap.dat</code></td>
+<td>599,635 B</td>
+<td><code>aad7545ab114c14b8387a2de3342fc5b42f8569a43a16a536396773af82947ff</code></td>
+</tr>
+<tr>
+<td><code>strategy.dat</code></td>
+<td>179,332 B</td>
+<td><code>4bf53ca2cfba3b74335587874ada218c670d573ab0e7e40f0cf0ed336a678120</code></td>
+</tr>
+<tr>
+<td><code>tier_rules.dat</code></td>
+<td>8,345 B</td>
+<td><code>fb835656d8e08934c6781586e5c741d49cb81cf4b3e47ad0697fb28780d6da8e</code></td>
+</tr>
+<tr>
+<td><code>packed_assets.dat</code></td>
+<td>1,708,737 B</td>
+<td><code>b64565488340962e8013248afc75a1fdf0cb140d7b696c3f2d2dd7b715a0f612</code></td>
+</tr>
+<tr>
+<td><code>build_config.dat</code></td>
+<td>174 B</td>
+<td><code>a8f1cdfe799797178b9c2ea89e3b7fa8d4e1d8839ddb79268318fe8bbfc780e0</code></td>
+</tr>
+<tr>
+<td><code>python312_part1.zip</code></td>
+<td>6.03 MB</td>
+<td>运行时（解释器与 DLLs），<code>ad97eb3f87c74a2a26ca401529c87c905874813bee1136ebf90273c5e4953c28</code></td>
+</tr>
+<tr>
+<td><code>python312_part2.zip</code></td>
+<td>2.55 MB</td>
+<td>运行时（标准库 Lib），<code>759e8e788b0126dd33f487304b4775c4fafc40c2c31639f22b4b1f5fef7cb8eb</code></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">引擎文件是 ZZZAuctionAdvisor 1.4.2 的 Python 3.12 编译产物，带标准 <code>.pyc</code> 文件头；扩展名用 <code>.dat</code> 是为了不把编译缓存打进插件包。<code>zzz_worker.py</code> 用 Python 自带的无源码加载器（<code>importlib.machinery.SourcelessFileLoader</code>）导入它们，等价于 <code>import</code> 一个已编译模块，插件源码里没有反序列化或动态执行。查找顺序为 <code>.dat</code>、<code>.pyc</code>、<code>.bin</code>。</p>
+<p dir="auto">运行时拆成两个压缩包是为了让插件包里的每个条目都保持在插件市场 8 MB 的单条目扫描上限以内；首次调用时由 <code>zzz_engine_client.py</code> 依次解压到 <code>zzz_engine/python312/</code>，解压完成后写 <code>.runtime_ready</code> 标记，中断后会自动重做。</p>
+<p dir="auto">缺少引擎文件时插件不会崩溃：会记录一次告警并回退到原拍卖大亨算法。</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">关于 Python 3.12</h3><a id="user-content-关于-python-312" class="anchor" aria-label="Permalink: 关于 Python 3.12" href="#关于-python-312"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">一条龙运行在 Python 3.11 上，无法直接加载 3.12 的引擎字节码，因此插件用常驻子进程方式调用 3.12 解释器。解释器查找顺序（见 <code>zzz_engine_client.py</code>）：</p>
+<ol dir="auto">
+<li><code>zzz_engine\python312\python.exe</code>（随包两个运行时压缩包首次使用时解压出的运行时）</li>
+<li>当前环境的 <code>python.exe</code></li>
+<li>本机 PATH / 常见位置里的 <code>python312</code>、<code>python3.12</code>、<code>python</code></li>
+</ol>
+<p dir="auto">每个候选都会探测版本，只有 3.12 才会被选用。</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">步骤 3：启动</h3><a id="user-content-步骤-3启动" class="anchor" aria-label="Permalink: 步骤 3：启动" href="#步骤-3启动"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">进入对局后，在一条龙的「应用运行」中启动「拍卖大亨·ZZZ算法版」。</p>
+<p dir="auto">首次调用约需 0.4 秒冷启动（含首次解压运行时），之后每次约 1–2 ms。</p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">配置</h2><a id="user-content-配置" class="anchor" aria-label="Permalink: 配置" href="#配置"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">应用设置（齿轮）中新增三项：</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>设置</th>
+<th>默认</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ZZZ 算法模式</td>
+<td>开启</td>
+<td>关闭后完全回到原拍卖大亨算法</td>
+</tr>
+<tr>
+<td>ZZZ 代理人</td>
+<td>通用</td>
+<td>星见雅 / 叶瞬光 / 通用，影响线索与风险模型</td>
+</tr>
+<tr>
+<td>ZZZ 风险档位</td>
+<td>保守</td>
+<td>保守 / 平衡 / 激进，只影响出价上限</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">原有设置（自动操作、线索预算、终拍上限、预留利润、悬浮看板、自动抢拍等）保持不变。</p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">算法对接说明</h2><a id="user-content-算法对接说明" class="anchor" aria-label="Permalink: 算法对接说明" href="#算法对接说明"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">数据映射</h3><a id="user-content-数据映射" class="anchor" aria-label="Permalink: 数据映射" href="#数据映射"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">拍卖大亨的盘面与线索被转换成 ZZZ 的 <code>state</code>：</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>board.items[].rarity</code></td>
+<td>藏品品质，未知为 <code>U</code></td>
+</tr>
+<tr>
+<td><code>board.items[].feasible_shapes</code></td>
+<td>按黑格掩码重建的虚线候选形状</td>
+</tr>
+<tr>
+<td><code>spent</code></td>
+<td>本局线索投入（不含入场费）</td>
+</tr>
+<tr>
+<td><code>round_num</code></td>
+<td>当前回合</td>
+</tr>
+<tr>
+<td><code>est_low</code> / <code>est_high</code></td>
+<td>局内「参考估值」区间</td>
+</tr>
+<tr>
+<td><code>text_clues</code></td>
+<td>已读线索转成的 ZZZ 句式</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">线索句做了两处归一化：小写品质字母（<code>z级</code> → <code>Z级</code>）、半角问号（<code>?</code> → <code>？</code>），因为 ZZZ 的解析器只认大写与全角写法。</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">语义对齐</h3><a id="user-content-语义对齐" class="anchor" aria-label="Permalink: 语义对齐" href="#语义对齐"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>ZZZ 的 <code>max_bid</code> 已扣除入场费、本局投入与风险余量，因此插件<strong>不再</strong>二次扣减 <code>ENTRY_FEE</code>、花费或预留利润。</li>
+<li>超价、领先、抢拍费等状态按 ZZZ 读取的字段名传入，不做额外换算。</li>
+<li>ZZZ 返回失败时回退原算法，并记录一次告警；失败后 5 秒内不重试。</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">已知限制</h2><a id="user-content-已知限制" class="anchor" aria-label="Permalink: 已知限制" href="#已知限制"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>线索购买偶发「未读回结果」</strong>：已观察到一次（第 2 回合），点击已发出但购买未成交，超时后本局该卡不再重试。原因尚在排查。日志关键字：<code>本轮线索购买未读回结果</code>。</li>
+<li><strong>抢拍前置条件</strong>仍使用原插件的「私有线索优势」与第 2/3 回合限制，之后才询问 ZZZ；ZZZ 自身的「保守估值优势需覆盖抢拍费」「角色-回合配对」两项检查未接入。</li>
+<li><strong>场次切换瞬间</strong>会清空按旧阶梯算出的挂起决策（拟价调整、已预扣出价），已提交的出价不受影响。</li>
+<li>目前仅在离线环境用历史对局验证过与引擎直算的一致性；新贵场的实机点击路径尚未验证。</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">与上游的差异</h2><a id="user-content-与上游的差异" class="anchor" aria-label="Permalink: 与上游的差异" href="#与上游的差异"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">只改了算法决策层。以下模块与原插件 <code>auction_tycoon</code> 逐字相同：</p>
+<p dir="auto"><code>board.py</code> <code>screen.py</code> <code>session.py</code> <code>recorder.py</code> <code>settlement.py</code> <code>valuation.py</code> <code>simulator.py</code> <code>voi.py</code> <code>clue_policy.py</code> <code>clue_decision.py</code> <code>facts.py</code> <code>local_ai.py</code> 等。</p>
+<p dir="auto">被修改的：</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>文件</th>
+<th>改动</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>app.py</code></td>
+<td>接入 ZZZ 引擎调用、场次识别、悬浮窗建议刷新</td>
+</tr>
+<tr>
+<td><code>strategy.py</code></td>
+<td>出价参数按场次切换（<code>TierRules</code>）；<code>Evidence</code> 增加 ZZZ 字段</td>
+</tr>
+<tr>
+<td><code>screen.py</code></td>
+<td>加价按钮按屏幕实际数值识别，兼容两种场次</td>
+</tr>
+<tr>
+<td><code>hud.py</code></td>
+<td>悬浮窗增加建议、场次、线索行；失败原因写入日志</td>
+</tr>
+<tr>
+<td><code>config.py</code> / <code>auction_app_setting.py</code></td>
+<td>新增三项设置</td>
+</tr>
+<tr>
+<td><code>const.py</code> / <code>plugin.json</code></td>
+<td>独立插件 ID 与名称</td>
+</tr>
+<tr>
+<td><code>zzz_algorithm.py</code></td>
+<td><strong>新增</strong>，拍卖大亨数据模型 ↔ ZZZ 引擎的桥接</td>
+</tr>
+<tr>
+<td><code>zzz_engine_client.py</code></td>
+<td><strong>新增</strong>，3.11 侧的常驻 worker 客户端，负责解压并查找 Python 3.12</td>
+</tr>
+<tr>
+<td><code>zzz_worker.py</code></td>
+<td><strong>新增</strong>，3.12 侧的 JSON-lines worker</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">实现说明（供审核参考）</h2><a id="user-content-实现说明供审核参考" class="anchor" aria-label="Permalink: 实现说明（供审核参考）" href="#实现说明供审核参考"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><strong>子进程</strong>：<code>zzz_engine_client.py</code> 用 <code>subprocess</code> 启动 <code>zzz_engine/python312/python.exe</code>（或本机 Python 3.12）运行 <code>zzz_worker.py</code>。一条龙自身是 Python 3.11，而引擎是 3.12 字节码，无法在主进程内加载。子进程只通过 stdin/stdout 收发 JSON 行，不读写其他文件，不联网。</li>
+<li><strong>引擎加载</strong>：随包引擎文件是上游 ZZZAuctionAdvisor 1.4.2 的编译产物（上游未公开源码），带标准 <code>.pyc</code> 头，由 <code>importlib.machinery.SourcelessFileLoader</code> 导入——这正是 <code>import</code> 加载已编译模块时使用的机制。插件源码里没有 <code>marshal</code>、<code>exec</code>、<code>eval</code>。</li>
+<li><strong>运行时</strong>：<code>python312_part1.zip</code> / <code>python312_part2.zip</code> 是官方 Python 3.12.14 运行时（不含任何第三方包），各自小于 8 MB，首次使用时解压到插件自己的 <code>zzz_engine/python312/</code> 目录。</li>
+<li><strong>网络</strong>：插件不发起任何网络请求，<code>risk</code> 未申报 <code>network</code>。</li>
+<li><strong>内嵌数据</strong>：<code>board.py</code> 里六段 base64+zlib 字符串是六种品类图标的 50×50 掩码模板（取自游戏图鉴），导入时解压成布尔掩码供模板匹配，是纯数据，不包含也不参与任何代码执行。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">风险标签与实际行为</h3><a id="user-content-风险标签与实际行为" class="anchor" aria-label="Permalink: 风险标签与实际行为" href="#风险标签与实际行为"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>标签</th>
+<th>插件里对应的行为</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>automation</code></td>
+<td>自动点击加价、抢拍、购买线索等模拟操作</td>
+</tr>
+<tr>
+<td><code>ocr</code></td>
+<td>用一条龙自带的 OCR 读取盘面与线索文字</td>
+</tr>
+<tr>
+<td><code>filesystem</code></td>
+<td>读写插件数据目录（对局记录、结算样本、裁图）与插件自身目录（首次解压运行时）</td>
+</tr>
+<tr>
+<td><code>process</code></td>
+<td>启动随包 Python 3.12（或本机 3.12）子进程运行 <code>zzz_worker.py</code>；悬浮窗用 Win32 接口读取游戏窗口位置并置顶自己的面板</td>
+</tr>
+<tr>
+<td><code>yolo</code></td>
+<td><code>local_ai.py</code> 用 onnxruntime 加载随包 ONNX 模型，做已揭示藏品的视觉识别与估值校准</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">未申报 <code>network</code>、<code>account</code>、<code>clipboard</code>：插件不发起网络请求，不涉及账号凭据，不读写系统剪贴板。</p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">仓库结构</h2><a id="user-content-仓库结构" class="anchor" aria-label="Permalink: 仓库结构" href="#仓库结构"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="auction-tycoon-zzz/
+├── .github/workflows/        # validate.yml（每次推送校验）、release.yml（推 v* tag 发版）
+├── LICENSE
+├── README.md
+└── auction_tycoon_zzz/       # 插件包目录（= APP_ID = plugin.json.id）
+    ├── __init__.py
+    ├── plugin.json
+    ├── const.py / factory.py
+    ├── app.py 等插件源码与资源
+    ├── ml/                   # 本地小 AI 模型
+    └── zzz_engine/           # 引擎 .dat 文件与 python312_part1/2.zip"><pre class="notranslate"><code>auction-tycoon-zzz/
+├── .github/workflows/        # validate.yml（每次推送校验）、release.yml（推 v* tag 发版）
+├── LICENSE
+├── README.md
+└── auction_tycoon_zzz/       # 插件包目录（= APP_ID = plugin.json.id）
+    ├── __init__.py
+    ├── plugin.json
+    ├── const.py / factory.py
+    ├── app.py 等插件源码与资源
+    ├── ml/                   # 本地小 AI 模型
+    └── zzz_engine/           # 引擎 .dat 文件与 python312_part1/2.zip
+</code></pre></div>
+<p dir="auto">发版：推送 <code>v&lt;version&gt;</code> tag（例如 <code>v1.2.59</code>），GitHub Actions 会运行官方校验与打包脚本，生成 <code>auction_tycoon_zzz.zip</code> 并创建 Release 附件。<code>versionCode</code> 每次发版必须递增。</p>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">许可</h2><a id="user-content-许可" class="anchor" aria-label="Permalink: 许可" href="#许可"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>本项目代码：GPL-3.0-only（继承 auction-tycoon）</li>
+<li>ZZZAuctionAdvisor 引擎：版权归其作者，按其分发条款使用</li>
+<li>游戏图鉴与相关素材：权利归原权利人</li>
+</ul>
+<p dir="auto">详见 <a href="LICENSE">LICENSE</a> 与 <a href="auction_tycoon_zzz/ASSETS.md">auction_tycoon_zzz/ASSETS.md</a>。</p>
+</article></div>

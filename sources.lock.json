@@ -10056,5 +10056,187 @@
       }
     },
     "readmeCommit": "612e4e274f5a3633a2554a9858f3b03e187056e7"
+  },
+  "auction_tycoon_zzz": {
+    "repoId": 1503189144,
+    "repo": "sr420r/auction-tycoon-zzz",
+    "maxVersionCode": 69,
+    "releases": {
+      "v1.2.57": {
+        "version": "1.2.57",
+        "versionCode": 67,
+        "commit": "25b72a3fec9aaefec6d87df91f9cf886fd0a2f64",
+        "assetId": "RA_kwDOWZjYmM42Bd2Y",
+        "assetName": "auction_tycoon_zzz.zip",
+        "size": 17237603,
+        "sha256": "6006789a3e83d1bfa7c9f475fca5300b09e204fe2b11fe545d4c66f617098bb0",
+        "verifiedAt": "2026-12-21T17:38:52.852Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "auction_tycoon_zzz",
+          "name": "拍卖大亨·ZZZ算法版",
+          "version": "1.2.57",
+          "versionCode": 67,
+          "summary": "拍卖大亨插件衍生版：沿用原盘面/OCR/自动化流程，估值与限价改用 ZZZAuctionAdvisor 1.4.2 引擎，随包附带引擎与 Python 3.12 运行时。",
+          "author": {
+            "name": "sr420r",
+            "url": "https://github.com/sr420r"
+          },
+          "homepage": "https://github.com/sr420r/auction-tycoon-zzz",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      },
+      "v1.2.58": {
+        "version": "1.2.58",
+        "versionCode": 68,
+        "commit": "417cd8f75967039c436f7948306e2eb913a903f4",
+        "assetId": "RA_kwDOWZjYmM42QPj4",
+        "assetName": "auction_tycoon_zzz.zip",
+        "size": 17169088,
+        "sha256": "cd3b6b822f76684057e1e267c6b87c0462bacb2d6749511d5a951a8e349020f8",
+        "verifiedAt": "2026-12-21T17:38:52.852Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "auction_tycoon_zzz",
+          "name": "拍卖大亨·ZZZ算法版",
+          "version": "1.2.58",
+          "versionCode": 68,
+          "summary": "拍卖大亨插件衍生版：沿用原盘面/OCR/自动化流程，估值与限价改用 ZZZAuctionAdvisor 1.4.2 引擎，随包附带引擎与 Python 3.12 运行时。",
+          "author": {
+            "name": "sr420r",
+            "url": "https://github.com/sr420r"
+          },
+          "homepage": "https://github.com/sr420r/auction-tycoon-zzz",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      },
+      "v1.2.59": {
+        "version": "1.2.59",
+        "versionCode": 69,
+        "commit": "09585f7983b8a09387b4ed871e01602f8aa291ea",
+        "assetId": "RA_kwDOWZjYmM42QXqC",
+        "assetName": "auction_tycoon_zzz.zip",
+        "size": 17169561,
+        "sha256": "fa01e1351d3797a88c598f5703aba28b8472c5847110594af0c1ba8cd52a4c5c",
+        "verifiedAt": "2026-12-21T17:38:52.852Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "auction_tycoon_zzz",
+          "name": "拍卖大亨·ZZZ算法版",
+          "version": "1.2.59",
+          "versionCode": 69,
+          "summary": "拍卖大亨插件衍生版：沿用原盘面/OCR/自动化流程，估值与限价改用 ZZZAuctionAdvisor 1.4.2 引擎，随包附带引擎与 Python 3.12 运行时。",
+          "author": {
+            "name": "sr420r",
+            "url": "https://github.com/sr420r"
+          },
+          "homepage": "https://github.com/sr420r/auction-tycoon-zzz",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem",
+            "process",
+            "yolo"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      }
+    },
+    "rejected": {
+      "v1.2.56-zzz": {
+        "assetId": "RA_kwDOWZjYmM41_lUx",
+        "code": "invalid_package",
+        "message": "INVALID_FIELD author.url",
+        "sha256": "434d628320c44b278ed6ae42552b5d8abd8209a1ecaa6cb4445354cf92fdee9e"
+      }
+    },
+    "observed": {
+      "repo": {
+        "fullName": "sr420r/auction-tycoon-zzz",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.2.59": {
+          "releaseId": 489940179,
+          "name": "v1.2.59",
+          "bodyHash": "e54823b07b8ed1b3e6ac5e90640f854a2cdb3e0627efb8cf2bbb868acf0574e1",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-20T11:03:54Z",
+          "updatedAt": "2026-12-20T11:03:54Z",
+          "tagCommit": "09585f7983b8a09387b4ed871e01602f8aa291ea",
+          "zipHash": "c7e58dd100348b148820a019f154ab031a47604679b706ab917c900adb9f0edf",
+          "zipDigest": "sha256:fa01e1351d3797a88c598f5703aba28b8472c5847110594af0c1ba8cd52a4c5c"
+        },
+        "v1.2.58": {
+          "releaseId": 489933329,
+          "name": "v1.2.58",
+          "bodyHash": "c53ef6c02fe88853e8d9177e7df5838b30707c39de6b2b8a14738b112284f7f8",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-20T10:54:12Z",
+          "updatedAt": "2026-12-20T10:54:12Z",
+          "tagCommit": "417cd8f75967039c436f7948306e2eb913a903f4",
+          "zipHash": "9382a0c8f9aa37252e5fd0506a90df72cb12574784132da35584f364543f516c",
+          "zipDigest": "sha256:cd3b6b822f76684057e1e267c6b87c0462bacb2d6749511d5a951a8e349020f8"
+        },
+        "v1.2.57": {
+          "releaseId": 489165111,
+          "name": "v1.2.57",
+          "bodyHash": "f7ca4af2d7d924784d2b269e712c5ba5caac22eff07f1b7085a7d8e9fff9f451",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-19T14:42:16Z",
+          "updatedAt": "2026-12-19T14:42:16Z",
+          "tagCommit": "25b72a3fec9aaefec6d87df91f9cf886fd0a2f64",
+          "zipHash": "b421b62cf20e87a8a47551cb37cf5e3b8b19c0e8defa16f94059074fb94bba6a",
+          "zipDigest": "sha256:6006789a3e83d1bfa7c9f475fca5300b09e204fe2b11fe545d4c66f617098bb0"
+        },
+        "v1.2.56-zzz": {
+          "releaseId": 489062646,
+          "name": "v1.2.56-zzz",
+          "bodyHash": "489dd718fba47797e18c52ea3b0801226b6db746223b60610ed3661344d2a9b0",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-19T12:19:24Z",
+          "updatedAt": "2026-12-19T12:19:32Z",
+          "tagCommit": "4deca5fff7684117981570e37faeda04dee303fd",
+          "zipHash": "7dc661bdebc06bb3ca366a845d74c164cb5c88ceba1f38f6a3060d86a8f1269c",
+          "zipDigest": "sha256:434d628320c44b278ed6ae42552b5d8abd8209a1ecaa6cb4445354cf92fdee9e"
+        }
+      }
+    },
+    "readmeCommit": "09585f7983b8a09387b4ed871e01602f8aa291ea"
   }
 }
