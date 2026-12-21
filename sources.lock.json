@@ -121,7 +121,7 @@
   "music_game_26": {
     "repoId": 1244891200,
     "repo": "A-nony-mous/rhythm_game_v2.6_zzzod_plugin",
-    "maxVersionCode": 2,
+    "maxVersionCode": 3,
     "releases": {
       "v1.1.0": {
         "version": "1.1.0",
@@ -159,11 +159,44 @@
           "apps": []
         },
         "mirrorUrl": "https://pypi.cnb.cool/OneDragon-Anyone/plugin-mirror-release/-/packages/packages/90/f3/6d469200157c6e1ff1972cd305f9c5c93cd81f0f0e92c5601a95ad2bddc3/music_game_26-1.1.0.zip"
+      },
+      "v1.2.0": {
+        "version": "1.2.0",
+        "versionCode": 3,
+        "commit": "5aa2f25a13c38f427d3f7aa8030c89a6bc05b4c3",
+        "assetId": "RA_kwDOSjOIQM42pJCG",
+        "assetName": "music_game_26.zip",
+        "size": 13715,
+        "sha256": "0f4fa08cc7668373de468b1da3f36d3f850b49957f958405349a9e835946b8f8",
+        "verifiedAt": "2026-12-21T16:24:58.392Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "music_game_26",
+          "name": "音游（2.6）",
+          "summary": "识别 2.6 音游按键轨道并自动按下 F/J。",
+          "version": "1.2.0",
+          "versionCode": 3,
+          "author": {
+            "name": "A-nony-mous",
+            "url": "https://github.com/A-nony-mous"
+          },
+          "homepage": "https://github.com/A-nony-mous/rhythm_game_v2.6_zzzod_plugin",
+          "risk": [
+            "automation",
+            "process"
+          ],
+          "compatibility": {
+            "minAppVersion": "0.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
     "cnbDownloads": 81,
-    "readmeCommit": "4e0bcdce9d3d5c31b6a1798fb9702920da6bbae0",
+    "readmeCommit": "5aa2f25a13c38f427d3f7aa8030c89a6bc05b4c3",
     "observed": {
       "repo": {
         "fullName": "A-nony-mous/rhythm_game_v2.6_zzzod_plugin",
@@ -172,6 +205,19 @@
         "private": false
       },
       "releases": {
+        "v1.2.0": {
+          "releaseId": 491498888,
+          "name": "v1.2.0",
+          "bodyHash": "02e59bc6314fa777eb8ec95183362a6fdef39e5fb3fc079d2cd14e7c5ff0ec54",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-21T16:22:55Z",
+          "updatedAt": "2026-12-21T16:22:55Z",
+          "tagCommit": "5aa2f25a13c38f427d3f7aa8030c89a6bc05b4c3",
+          "zipHash": "b2d1db45c4fcb78b267a9044463ab676841835eb4521d0566a5e5c80c44973fc",
+          "zipDigest": "sha256:0f4fa08cc7668373de468b1da3f36d3f850b49957f958405349a9e835946b8f8"
+        },
         "v1.1.0": {
           "releaseId": 422104943,
           "name": "v1.1.0",
