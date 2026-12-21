@@ -30,7 +30,7 @@
 
 ### 插件收录与更新流程
 
-<span style="color: yellow;">插件新贡献者请先[加入开发群](https://one-dragon.com/dev/zh/contribution.html#%E8%B4%A1%E7%8C%AE%E7%A4%BE%E7%BE%A4)，便于后续沟通联系，否则收录申请可能会被持续挂起。</span>
+插件新贡献者请先[加入开发群](https://one-dragon.com/dev/zh/contribution.html#%E8%B4%A1%E7%8C%AE%E7%A4%BE%E7%BE%A4)，便于后续沟通联系，否则收录申请可能会被持续挂起。
 
 1. **作者提交**：插件开发者按模板仓说明发布带 `<id>.zip` 的 Release，推荐走[提交插件页](https://zzz-plugin-data.onedragon-anyone.top/submission/)发起 `[submission]` Issue 申请收录，页面会在提交前预检仓库并帮忙填好 Issue 内容。
 2. **自动校验**：网页预检只是提交前的自检，用来提前发现问题，结果不会写进 Issue。真正的校验由审核机器人在 Issue 提交后执行，检查插件包规范，通过后自动创建收录 PR；不合规会在 Issue 里写明原因。
