@@ -9878,5 +9878,71 @@
       }
     },
     "readmeCommit": "e4af93a5af3882eb58eb9a3040e863f62d2ee09a"
+  },
+  "arcade_ace": {
+    "repoId": 1501734586,
+    "repo": "libingyou527-sketch/arcade_ace",
+    "maxVersionCode": 30,
+    "releases": {
+      "v0.3.9": {
+        "version": "0.3.9",
+        "versionCode": 30,
+        "commit": "63d7a9f0ac36a836f15fb57f1eb9c5e63288c1a4",
+        "assetId": "RA_kwDOWYKmus42m7AR",
+        "assetName": "arcade_ace.zip",
+        "size": 212433,
+        "sha256": "e24ddc65c9d6f047a1746f1bf82596d59a86adb9c964393976a3b986af11cc94",
+        "verifiedAt": "2026-12-21T15:45:36.676Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "arcade_ace",
+          "name": "电玩店街机大师",
+          "summary": "自动游玩六分街金手指电玩店的四款小游戏（蛇对蛇、噬魂犬3、25马赫、怪奇旅伴）：实时视觉识别 + 自动走位/规划，围绕高分与成就提供多套策略方案与商店/选人自动化。",
+          "version": "0.3.9",
+          "versionCode": 30,
+          "author": {
+            "name": "libingyou527-sketch",
+            "url": "https://github.com/libingyou527-sketch/arcade_ace"
+          },
+          "homepage": "https://github.com/libingyou527-sketch/arcade_ace",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      }
+    },
+    "rejected": {},
+    "observed": {
+      "repo": {
+        "fullName": "libingyou527-sketch/arcade_ace",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.3.9": {
+          "releaseId": 491315314,
+          "name": "v0.3.9",
+          "bodyHash": "8edc767088b11f81117c580097bd4336e8ae43629d8789f2a2da870cb2031320",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-21T14:10:33Z",
+          "updatedAt": "2026-12-21T14:10:33Z",
+          "tagCommit": "63d7a9f0ac36a836f15fb57f1eb9c5e63288c1a4",
+          "zipHash": "53f73260d843b0c982287c37ab6a6b50bbfa615384a951b5b27dbf4e04cb6644",
+          "zipDigest": "sha256:e24ddc65c9d6f047a1746f1bf82596d59a86adb9c964393976a3b986af11cc94"
+        }
+      }
+    },
+    "readmeCommit": "63d7a9f0ac36a836f15fb57f1eb9c5e63288c1a4"
   }
 }
