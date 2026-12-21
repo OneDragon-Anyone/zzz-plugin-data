@@ -9764,5 +9764,72 @@
       }
     },
     "readmeCommit": "6795479cad43d8a6a0fdb83f39780fd4011dde97"
+  },
+  "smart_team_builder": {
+    "repoId": 1503914992,
+    "repo": "wr516516/zzzod-plugin-smart-team-builder",
+    "maxVersionCode": 12,
+    "releases": {
+      "v1.4.0-beta.1": {
+        "version": "1.4.0-beta.1",
+        "versionCode": 12,
+        "commit": "e4af93a5af3882eb58eb9a3040e863f62d2ee09a",
+        "assetId": "RA_kwDOWaPr8M42PPH6",
+        "assetName": "smart_team_builder.zip",
+        "size": 57163,
+        "sha256": "dc39abd0e27d152c6e829f2dacfd2145381d7ea10b7213434135e784b9b20c42",
+        "verifiedAt": "2026-12-21T04:09:11.675Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "smart_team_builder",
+          "name": "自动配队",
+          "version": "1.4.0-beta.1",
+          "versionCode": 12,
+          "author": {
+            "name": "wr516516",
+            "url": "https://github.com/wr516516"
+          },
+          "summary": "根据养成快照离线配队。支持当前装备与培养价值两种模式、多人预选、排除角色、攻略对照和多队分配。可选追加到游戏空位并同步一条龙，游戏编辑为实验功能，尚未完成实机联测。",
+          "risk": [
+            "filesystem",
+            "clipboard",
+            "automation",
+            "ocr"
+          ],
+          "homepage": "https://github.com/wr516516/zzzod-plugin-smart-team-builder",
+          "compatibility": {
+            "minAppVersion": "2.6.2",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      }
+    },
+    "rejected": {},
+    "observed": {
+      "repo": {
+        "fullName": "wr516516/zzzod-plugin-smart-team-builder",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.4.0-beta.1": {
+          "releaseId": 489881919,
+          "name": "v1.4.0-beta.1",
+          "bodyHash": "3071f62cf3abd3d2fb51491027c9cce564bb8fd035223cc44657e281bfb83c9f",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": true,
+          "immutable": false,
+          "publishedAt": "2026-12-20T09:39:26Z",
+          "updatedAt": "2026-12-20T09:39:26Z",
+          "tagCommit": "e4af93a5af3882eb58eb9a3040e863f62d2ee09a",
+          "zipHash": "3db5fa873694147d7c69f1a9f1e9f86217705b0f8920aaa24e0e0effce7a6c43",
+          "zipDigest": "sha256:dc39abd0e27d152c6e829f2dacfd2145381d7ea10b7213434135e784b9b20c42"
+        }
+      }
+    },
+    "readmeCommit": "e4af93a5af3882eb58eb9a3040e863f62d2ee09a"
   }
 }
