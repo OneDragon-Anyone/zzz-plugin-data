@@ -1,0 +1,14 @@
+{
+  "id": "hdd_runner",
+  "repo": "FuckerLinda/zzzod-plugin-hdd-runner",
+  "repoId": 1508512828,
+  "tags": [],
+  "extraRisk": [],
+  "status": "listed",
+  "pinned": false,
+  "review": {
+    "issue": 159,
+    "pr": 160,
+    "submittedBy": "FuckerLinda"
+  }
+}
