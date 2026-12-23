@@ -10238,5 +10238,74 @@
       }
     },
     "readmeCommit": "09585f7983b8a09387b4ed871e01602f8aa291ea"
+  },
+  "hdd_runner": {
+    "repoId": 1508512828,
+    "repo": "FuckerLinda/zzzod-plugin-hdd-runner",
+    "maxVersionCode": 23,
+    "releases": {
+      "v0.5.0-beta.1": {
+        "version": "0.5.0-beta.1",
+        "versionCode": 23,
+        "commit": "3bf302e292b26f7136d321cb39ec7ca57e4d909e",
+        "assetId": "RA_kwDOWeoUPM43SBoQ",
+        "assetName": "hdd_runner.zip",
+        "size": 692507,
+        "sha256": "391aa0262bcd6237e4aad19be3c46aef7708278248dccc60d41e24626365efd5",
+        "verifiedAt": "2026-12-23T11:02:39.250Z",
+        "hasAppSetting": true,
+        "cover": "hdd_runner-23.webp",
+        "manifest": {
+          "id": "hdd_runner",
+          "name": "HDD 战斗委托助手",
+          "version": "0.5.0-beta.1",
+          "versionCode": 23,
+          "author": {
+            "name": "FuckerLinda",
+            "url": "https://github.com/FuckerLinda"
+          },
+          "summary": "自动选择战斗委托或接管副本。从脚边识别连通地面，区分斜纹标线与障碍，支持实时通行图和同帧诊断截图。",
+          "homepage": "https://github.com/FuckerLinda/zzzod-plugin-hdd-runner",
+          "risk": [
+            "filesystem",
+            "automation",
+            "ocr",
+            "yolo",
+            "process"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          },
+          "cover": "cover.webp"
+        }
+      }
+    },
+    "rejected": {},
+    "observed": {
+      "repo": {
+        "fullName": "FuckerLinda/zzzod-plugin-hdd-runner",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.5.0-beta.1": {
+          "releaseId": 494435302,
+          "name": "",
+          "bodyHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": true,
+          "immutable": false,
+          "publishedAt": "2026-12-23T10:57:05Z",
+          "updatedAt": "2026-12-23T10:57:05Z",
+          "tagCommit": "3bf302e292b26f7136d321cb39ec7ca57e4d909e",
+          "zipHash": "b9761c5c40ac9c30975c649ada1a250310ff27df29112f902cb0524ea0f44a42",
+          "zipDigest": "sha256:391aa0262bcd6237e4aad19be3c46aef7708278248dccc60d41e24626365efd5"
+        }
+      }
+    },
+    "readmeCommit": "3bf302e292b26f7136d321cb39ec7ca57e4d909e"
   }
 }
