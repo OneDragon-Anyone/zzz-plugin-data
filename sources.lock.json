@@ -9975,7 +9975,7 @@
   "arcade_ace": {
     "repoId": 1501734586,
     "repo": "libingyou527-sketch/arcade_ace",
-    "maxVersionCode": 30,
+    "maxVersionCode": 53,
     "releases": {
       "v0.3.9": {
         "version": "0.3.9",
@@ -10010,6 +10010,40 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v0.4.0": {
+        "version": "0.4.0",
+        "versionCode": 53,
+        "commit": "1714246d5269f4be7ba4f0010c268c25133a2942",
+        "assetId": "RA_kwDOWYKmus43k0Ro",
+        "assetName": "arcade_ace.zip",
+        "size": 326726,
+        "sha256": "278c2acc35abb94f819669f57685b605e05ef888d8c5d8d1f4347c31aeb4622a",
+        "verifiedAt": "2026-12-24T04:51:18.733Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "arcade_ace",
+          "name": "电玩店街机大师",
+          "summary": "自动游玩六分街金手指电玩店的四款小游戏（蛇对蛇、噬魂犬3、25马赫、怪奇旅伴）：实时视觉识别 + 自动走位/规划，围绕高分与成就提供多套策略方案与商店/选人自动化。",
+          "version": "0.4.0",
+          "versionCode": 53,
+          "author": {
+            "name": "libingyou527-sketch",
+            "url": "https://github.com/libingyou527-sketch/arcade_ace"
+          },
+          "homepage": "https://github.com/libingyou527-sketch/arcade_ace",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
@@ -10021,6 +10055,19 @@
         "private": false
       },
       "releases": {
+        "v0.4.0": {
+          "releaseId": 495635151,
+          "name": "v0.4.0",
+          "bodyHash": "9c69ec331d0db033051a7a664d630f77004ae8129d3a266bec61820d8c16ccf1",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-24T04:48:35Z",
+          "updatedAt": "2026-12-24T04:48:35Z",
+          "tagCommit": "1714246d5269f4be7ba4f0010c268c25133a2942",
+          "zipHash": "6ba60ff5fe37cc215d9cc4267679cba814d33243475d54ed95edaf287a606083",
+          "zipDigest": "sha256:278c2acc35abb94f819669f57685b605e05ef888d8c5d8d1f4347c31aeb4622a"
+        },
         "v0.3.9": {
           "releaseId": 491315314,
           "name": "v0.3.9",
@@ -10036,7 +10083,7 @@
         }
       }
     },
-    "readmeCommit": "63d7a9f0ac36a836f15fb57f1eb9c5e63288c1a4"
+    "readmeCommit": "1714246d5269f4be7ba4f0010c268c25133a2942"
   },
   "desktop_session": {
     "repoId": 1501786885,
