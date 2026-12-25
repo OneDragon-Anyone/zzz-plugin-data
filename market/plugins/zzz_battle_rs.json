@@ -1,0 +1,17 @@
+{
+  "id": "zzz_battle_rs",
+  "repo": "lingll1/zzz_battle_rs",
+  "repoId": 1511645032,
+  "tags": [
+    "战斗",
+    "加速"
+  ],
+  "extraRisk": [],
+  "status": "listed",
+  "pinned": false,
+  "review": {
+    "issue": 167,
+    "pr": 168,
+    "submittedBy": "lingll1"
+  }
+}
