@@ -9306,7 +9306,7 @@
   "shiyu_plan": {
     "repoId": 1492705207,
     "repo": "kinggod899/zzzod-plugin-shiyu-plan",
-    "maxVersionCode": 6,
+    "maxVersionCode": 7,
     "releases": {
       "v0.1.0": {
         "version": "0.1.0",
@@ -9517,10 +9517,45 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v0.1.6": {
+        "version": "0.1.6",
+        "versionCode": 7,
+        "commit": "51f1fa904d5f6ec280b52f42a546c46d32f46ef7",
+        "assetId": "RA_kwDOWPjft844Eevm",
+        "assetName": "shiyu_plan.zip",
+        "size": 82745,
+        "sha256": "9f5944ccbde05627ced48a7a3c07e144fb91f1d1536ca99aa8d1c28fe9672029",
+        "verifiedAt": "2026-12-25T13:14:01.455Z",
+        "hasAppSetting": true,
+        "cover": "shiyu_plan-7.webp",
+        "manifest": {
+          "id": "shiyu_plan",
+          "name": "人工智能防卫战配队",
+          "summary": "接管防卫战第五间智能配队，内置碳基模型实现精准匹配，匹配失败回落原版配队，并支持第五间未打满s重新挑战。作者游戏理解有限，内置编辑器，推荐访问https://zzz.nanoka.cc/shiyu ，查阅未来信息自行修改配置，更个性化的配队。因插件特性，请及时更新。作者已测试过多个账号，欢迎反馈。",
+          "version": "0.1.6",
+          "versionCode": 7,
+          "author": {
+            "name": "kinggod899",
+            "url": "https://github.com/kinggod899"
+          },
+          "homepage": "https://github.com/kinggod899/zzzod-plugin-shiyu-plan",
+          "cover": "assets/cover.webp",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
-    "readmeCommit": "881209dff227ddbdefce4913571633b65baa7870",
+    "readmeCommit": "51f1fa904d5f6ec280b52f42a546c46d32f46ef7",
     "observed": {
       "repo": {
         "fullName": "kinggod899/zzzod-plugin-shiyu-plan",
@@ -9529,6 +9564,19 @@
         "private": false
       },
       "releases": {
+        "v0.1.6": {
+          "releaseId": 497338113,
+          "name": "v0.1.6",
+          "bodyHash": "9f9c6ad494590f223e180f5c4a4bed8dacd51b230b2eb697fa6131bcddcd89e9",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-25T13:11:37Z",
+          "updatedAt": "2026-12-25T13:13:45Z",
+          "tagCommit": "51f1fa904d5f6ec280b52f42a546c46d32f46ef7",
+          "zipHash": "6f76265c18cb919dbc27b6bea9528071c989e6a8341f05d51be467fe22adc286",
+          "zipDigest": "sha256:9f5944ccbde05627ced48a7a3c07e144fb91f1d1536ca99aa8d1c28fe9672029"
+        },
         "v0.1.5": {
           "releaseId": 480063333,
           "name": "v0.1.5",
