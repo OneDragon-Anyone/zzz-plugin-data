@@ -10453,7 +10453,7 @@
   "rhythm_battle": {
     "repoId": 1509381992,
     "repo": "kawayiYokami/rhythm_battle",
-    "maxVersionCode": 7,
+    "maxVersionCode": 10,
     "releases": {
       "v0.1.0": {
         "version": "0.1.0",
@@ -10689,6 +10689,40 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v0.1.9": {
+        "version": "0.1.9",
+        "versionCode": 10,
+        "commit": "1f9c532a74fbbb8188b72ae6445e2202e527cb81",
+        "assetId": "RA_kwDOWfdXaM436Zam",
+        "assetName": "rhythm_battle.zip",
+        "size": 63322,
+        "sha256": "901f548017be89e98f09a586ab519bbbcceaca5f8e226d6f6d6eb808fde909ed",
+        "verifiedAt": "2026-12-25T02:33:13.529Z",
+        "hasAppSetting": false,
+        "cover": "rhythm_battle-10.webp",
+        "manifest": {
+          "id": "rhythm_battle",
+          "name": "满格音浪大作战",
+          "summary": "满格音浪大作战音游自动打谱。请在应用运行里添加，然后运行。需要手动选择关卡。",
+          "version": "0.1.9",
+          "versionCode": 10,
+          "author": {
+            "name": "kawayiYokami",
+            "url": "https://github.com/kawayiYokami"
+          },
+          "homepage": "https://github.com/kawayiYokami/rhythm_battle",
+          "cover": "assets/cover.webp",
+          "risk": [
+            "automation",
+            "process"
+          ],
+          "compatibility": {
+            "minAppVersion": "0.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
@@ -10700,6 +10734,19 @@
         "private": false
       },
       "releases": {
+        "v0.1.9": {
+          "releaseId": 496846975,
+          "name": "v0.1.9",
+          "bodyHash": "331d56c09344254dab452161e5b0f06a29a0239f25ab057a142c3e37a3e15bd2",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-25T02:32:12Z",
+          "updatedAt": "2026-12-25T02:32:12Z",
+          "tagCommit": "1f9c532a74fbbb8188b72ae6445e2202e527cb81",
+          "zipHash": "53300f126db2df7cb0c1093d4f5eb1f0cd9f4e1a917d51e78f348682b58064fb",
+          "zipDigest": "sha256:901f548017be89e98f09a586ab519bbbcceaca5f8e226d6f6d6eb808fde909ed"
+        },
         "v0.1.6": {
           "releaseId": 496639447,
           "name": "v0.1.6",
@@ -10793,6 +10840,6 @@
         }
       }
     },
-    "readmeCommit": "555ba103f6fbd043b23bb92a39e024e896a80b7a"
+    "readmeCommit": "1f9c532a74fbbb8188b72ae6445e2202e527cb81"
   }
 }

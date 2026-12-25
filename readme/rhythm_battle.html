@@ -1,6 +1,6 @@
 <div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">满格音浪大作战</h1><a id="user-content-满格音浪大作战" class="anchor" aria-label="Permalink: 满格音浪大作战" href="#满格音浪大作战"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <p dir="auto">《绝区零》一条龙（ZenlessZoneZero-OneDragon）第三方插件：自动打「满格音浪大作战」音游。</p>
-<p dir="auto">插件不看声音，只看画面：每轮光柱从左到右依次扫过唱片，识别出节奏后，在最后一张 Rhythm 盘按下空格。</p>
+<p dir="auto">插件不看声音，只看画面：每轮光柱从左到右依次扫过唱片，识别出节奏后在 Rhythm 盘按下空格；长按队列同样在 Rhythm 盘那一拍按下，按住期间读 Rhythm 盘外圈顺时针填充的青色进度弧，弧走满一圈再松开。</p>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">用法</h2><a id="user-content-用法" class="anchor" aria-label="Permalink: 用法" href="#用法"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ol dir="auto">
 <li>手动进入游戏内「满格音浪大作战」，停在唱片那一屏（需要手动选择关卡）。</li>
@@ -26,12 +26,17 @@
 <tr>
 <td><code>press_hold_ms</code></td>
 <td><code>50</code></td>
-<td>按下保持时间（毫秒）</td>
+<td>短按按下保持时间（毫秒）</td>
 </tr>
 <tr>
-<td><code>long_press_ms</code></td>
-<td><code>500</code></td>
-<td>长按队列（盘外带蓝环）的按住时间（毫秒）</td>
+<td><code>ring_full_ratio</code></td>
+<td><code>0.9</code></td>
+<td>长按进度弧（青色弧，从 12 点顺时针填充，1.0 = 整圈）填到多少就松开</td>
+</tr>
+<tr>
+<td><code>long_press_max_ms</code></td>
+<td><code>1200</code></td>
+<td>长按安全上限（毫秒）：进度弧一直读不出来也到点强制松开</td>
 </tr>
 <tr>
 <td><code>frame_interval_sec</code></td>
@@ -45,14 +50,17 @@
 </tr>
 </tbody>
 </table></markdown-accessiblity-table>
+<blockquote>
+<p dir="auto"><code>long_press_ms</code>、<code>ring_full_threshold</code>、<code>ring_full_rise</code> 已废弃。</p>
+</blockquote>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">原理</h2><a id="user-content-原理" class="anchor" aria-label="Permalink: 原理" href="#原理"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ol dir="auto">
 <li>截图缩成 480×270 灰度，取盘上方条带的列亮度，减掉 EMA 背景，只留新亮的竖光柱。</li>
 <li>最亮连续段的质心映射到最近的盘心（只认盘 1–6）。</li>
 <li>盘面亮度读出本轮亮起的盘（X 格整格跳过，不参与计算）。每轮是一条轴：落到第一张亮盘就开一条新轴，之后落到哪张就记到最近还在等它的那条轴上（上一轮没走完、下一轮第一张已经亮，也能各自算）。</li>
-<li>一条轴收满 3 个点后，用首尾两点算每格时长并外推第 7 下：<code>t1 + (7 − 第一张的盘号) × 步长</code>；每来一个点重算一次。</li>
-<li>光柱落到盘上时看盘外圈有没有蓝色环：这一队出现过蓝环就是长按队列，第 7 下按住 <code>long_press_ms</code> 再松开，否则照 <code>press_hold_ms</code> 点一下。</li>
-<li>定时线程到点按键。</li>
+<li>一条轴收满 3 个点后，用首尾两点算每格时长并外推第 7 下（Rhythm 盘到达时刻）：<code>t1 + (7 − 第一张的盘号) × 步长</code>；每来一个点重算一次。短按和长按都按这个时刻按下。</li>
+<li>长按识别：长按队列的每张亮盘外圈有蓝色充电环（落盘瞬间或停留期间会采样到蓝环）。采样到蓝环就把该轮标为长按队列，落点预测里带 <code>hold</code> 标记；按压时刻与短按完全一致。</li>
+<li>定时线程到点按键：短按照 <code>press_hold_ms</code> 点一下；长按按下不松，之后每帧读 7 号 Rhythm 盘外圈的青色进度弧：拍点先来一下白亮闪光（不算进度），闪光退去后出现一条细青弧，从 12 点顺时针匀速填充；读到弧覆盖整圈的 <code>ring_full_ratio</code>（默认 0.9）即松开。弧出现后又消失（≥0.12 s）按「弧走完」处理；拍点后 0.35 s 仍完全没看到弧也松开；超过 <code>long_press_max_ms</code> 强制松开兜底。</li>
 </ol>
 <p dir="auto">盘心和光柱带的位置在 <code>rhythm_battle/screen_info/rhythm_battle.yml</code>，不改代码就能重新标定（按 1920×1080）。</p>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">风险</h2><a id="user-content-风险" class="anchor" aria-label="Permalink: 风险" href="#风险"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
