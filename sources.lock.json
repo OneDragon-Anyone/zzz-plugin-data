@@ -10184,7 +10184,7 @@
   "desktop_session": {
     "repoId": 1501786885,
     "repo": "Ming070707/zzzod-plugin-desktop-session",
-    "maxVersionCode": 1,
+    "maxVersionCode": 3,
     "releases": {
       "v0.1.0": {
         "version": "0.1.0",
@@ -10219,6 +10219,40 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v0.1.2": {
+        "version": "0.1.2",
+        "versionCode": 3,
+        "commit": "0cb70609c8de354d2fd30d68f6683fb316168002",
+        "assetId": "RA_kwDOWYNzBc44E8mS",
+        "assetName": "desktop_session.zip",
+        "size": 26645,
+        "sha256": "8016deb868235a2905b1f4b4a6c379ec3c8e4c6ce596bda90aa0cef9dec1a83f",
+        "verifiedAt": "2026-12-25T13:42:23.437Z",
+        "hasAppSetting": false,
+        "cover": "",
+        "manifest": {
+          "id": "desktop_session",
+          "name": "桌面分身",
+          "summary": "在主界面侧栏启动本机 Windows 子会话，登录后自动打开一条龙。精简桌面可减少重复自启动，切换窗口或最小化时自动静音，返回分身恢复声音。需要管理员权限及支持子会话的 Windows。",
+          "version": "0.1.2",
+          "versionCode": 3,
+          "author": {
+            "name": "Ming070707",
+            "url": "https://github.com/Ming070707"
+          },
+          "homepage": "https://github.com/Ming070707/zzzod-plugin-desktop-session",
+          "risk": [
+            "process",
+            "filesystem",
+            "network"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
@@ -10230,6 +10264,19 @@
         "private": false
       },
       "releases": {
+        "v0.1.2": {
+          "releaseId": 497362116,
+          "name": "v0.1.2",
+          "bodyHash": "d94e0a17e6a0487d7824b06100e605f6746bb12bb0f9db9ca6f3f7c35cfe4df3",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-25T13:39:46Z",
+          "updatedAt": "2026-12-25T13:39:46Z",
+          "tagCommit": "0cb70609c8de354d2fd30d68f6683fb316168002",
+          "zipHash": "8b3959290a828d52b63afcb1f93c1a0d14fd0ee50638e5f9c95fbe9cec2ab836",
+          "zipDigest": "sha256:8016deb868235a2905b1f4b4a6c379ec3c8e4c6ce596bda90aa0cef9dec1a83f"
+        },
         "v0.1.0": {
           "releaseId": 487631430,
           "name": "v0.1.0",
@@ -10245,7 +10292,7 @@
         }
       }
     },
-    "readmeCommit": "612e4e274f5a3633a2554a9858f3b03e187056e7"
+    "readmeCommit": "0cb70609c8de354d2fd30d68f6683fb316168002"
   },
   "auction_tycoon_zzz": {
     "repoId": 1503189144,

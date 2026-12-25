@@ -11,8 +11,28 @@
 <li>点击分身右上角的最小化按钮或 <strong>后台运行</strong>。双击系统托盘里的分身图标，或再次点主界面的 <strong>桌面分身</strong>，即可显示分身。</li>
 <li>结束任务并保存工作后点 <strong>关闭分身</strong>。确认后会注销本次子会话，里面的所有程序都会结束。</li>
 </ol>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">精简桌面（v0.1.2）</h2><a id="user-content-精简桌面v012" class="anchor" aria-label="Permalink: 精简桌面（v0.1.2）" href="#精简桌面v012"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">连接弹窗默认勾选 <strong>精简桌面</strong>。插件使用 <a href="https://learn.microsoft.com/windows/win32/termserv/imstscsecuredsettings-startprogram" rel="nofollow">RDP 的 StartProgram 属性</a>，只向这次连接请求用精简桌面代替 Explorer。精简桌面提供「返回一条龙」和「返回游戏」，不含开始菜单或任务栏，不执行常规桌面的 Run 项和启动文件夹。分身外层的启动、最小化、还原和关闭按钮照常可用。</p>
+<ul dir="auto">
+<li>如果系统忽略请求，插件会通过本次分身内的临时任务启动普通权限的 <code>--workspace</code>。它检查远程会话、控制台编号、任务栏与桌面所属进程、系统路径和进程年龄，仅向新分身中刚启动的 Explorer 发送正常退出请求。该消息依赖 Windows 版本，失败时保留普通桌面，不强制终止进程。取消勾选后不发送请求。</li>
+<li>登录后看分身标题。显示「精简桌面」表示插件已检测到自己的桌面进程，未检测到常规 Explorer 桌面。显示「系统未采用精简桌面」表示服务器使用了普通桌面，此时 Google 云盘等程序仍可能再次自启动。</li>
+<li>使用相同的 Windows 账户。插件不会修改主桌面的自启动项、Winlogon 设置、计划任务触发器或 Google 云盘配置，也不会关闭主桌面应用。由服务、登录计划任务等独立机制启动的软件仍可能运行。</li>
+<li>Windows 版本和策略可能限制初始程序。若无法进入分身或需要普通桌面，保存工作并关闭分身，重新连接时取消勾选即可。模式只在新连接生效。</li>
+<li>从旧版升级后，结束旧分身并重启主桌面的一条龙以重新加载插件。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">后台自动静音与前台游戏声音（v0.1.2）</h2><a id="user-content-后台自动静音与前台游戏声音v012" class="anchor" aria-label="Permalink: 后台自动静音与前台游戏声音（v0.1.2）" href="#后台自动静音与前台游戏声音v012"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">切到其他窗口、最小化或点 <strong>后台运行</strong> 时，插件通过 Windows Core Audio 静音分身窗口所在进程的独立播放会话。切回分身前台后，恢复本次由插件静音的会话。原先静音的会话仍会保持静音。插件不改系统总音量、其他程序音量和游戏设置。</p>
+<p dir="auto">静音期间保留原音频会话引用，还原时读回静音标志。如果旧实例消失，会在同一分身进程和相同逻辑会话上重试恢复，跳过已知原本静音的流。播放设备切换或分身新建音频流时，自动静音可能延迟约一秒。共享音频会话会跳过，以免影响其他程序。直接在主桌面启动的游戏不会被静音。</p>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">后台运行原理与边界</h2><a id="user-content-后台运行原理与边界" class="anchor" aria-label="Permalink: 后台运行原理与边界" href="#后台运行原理与边界"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <p dir="auto">部分电脑在原生最小化 RDP 窗口时仍能截图，但游戏会失去输入焦点。插件拦截分身窗口的最小化命令，将保持原尺寸的窗口移出所有显示器的可见区域。分身分辨率固定为 1920 × 1080，缩小外层窗口不改变游戏坐标。</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">远程音频无输出时</h3><a id="user-content-远程音频无输出时" class="anchor" aria-label="Permalink: 远程音频无输出时" href="#远程音频无输出时"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">本机连接请求 <a href="https://learn.microsoft.com/windows/win32/termserv/imsrdpclientadvancedsettings7-audioqualitymode" rel="nofollow">PCM 远程音频</a>。分身前台运行游戏时，若远程音频连续空闲或没有音频会话，插件会尝试使用 Windows 的<a href="https://learn.microsoft.com/en-us/samples/microsoft/windows-classic-samples/applicationloopbackaudio-sample/" rel="nofollow">进程音频回环</a>播放分身内的《绝区零》声音。此功能依赖支持进程回环的 Windows 版本。它不能修复游戏本身静音或物理设备静音。</p>
+<ul dir="auto">
+<li>主窗口启动同目录的 <code>--listen</code> 辅助进程，它只在本机主桌面工作。需要备用声音时，由临时计划任务在指定分身启动 <code>--game-sound</code>。两端只通过本机随机命名管道传输 PCM，限制当前用户并检查对端程序路径和会话。</li>
+<li>音频来源仅限分身中 <code>ZenlessZoneZero.exe</code> 及其子进程的播放输出。无需麦克风，不读取主桌面音频内容，不保存音频文件，也不上传音频。</li>
+<li>切出、移到屏幕外或最小化后，备用播放停止并清空缓冲。返回前台自动重新检查，首次启动可能需要几秒。远程会话已有活跃播放或读到用户静音、降低音量时，备用路径不接管。备用播放在 Windows 混音器中可能有独立条目。</li>
+<li>精简桌面只减少普通桌面的自启动。已在登录早期运行、由服务或计划任务触发的程序仍可能出现。</li>
+</ul>
 <p dir="auto">后台模式仍会消耗 CPU、显卡和内存。不要单独最小化分身内的游戏。系统强制最小化、锁屏、休眠、切换 Windows 用户、显卡重置或断开会话仍可能导致操作中断。若操作停滞，请先还原分身查看游戏和登录状态。</p>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">权限与数据</h2><a id="user-content-权限与数据" class="anchor" aria-label="Permalink: 权限与数据" href="#权限与数据"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
@@ -22,6 +42,30 @@
 <li>插件不修改主程序代码。侧栏入口依赖当前 Qt 窗口接口，未来主程序调整接口后可能需要适配。若未出现按钮，请检查插件管理页的加载结果并重启主程序。</li>
 <li>卸载前先关闭分身，在插件管理页卸载并重启。需要清理缓存时，退出程序后删除 <code>plugin_data/desktop_session/</code>。不会自动关闭系统子会话功能，以免干扰其他使用它的程序。</li>
 </ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">子进程与审核说明</h2><a id="user-content-子进程与审核说明" class="anchor" aria-label="Permalink: 子进程与审核说明" href="#子进程与审核说明"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">插件使用两处 Python 子进程调用。两处都使用参数列表，未启用 shell。它们不会下载或执行远程代码。</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>入口</th>
+<th>本机程序</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="desktop_session/host.py">host.py</a> 的 <code>build_host</code></td>
+<td><code>%SystemRoot%\Microsoft.NET\Framework64\v4.0.30319\csc.exe</code></td>
+<td>首次使用或源码变化后，把包内的 <code>Session.cs</code>、<code>Dashboard.cs</code>、<code>Audio.cs</code>、<code>Workspace.cs</code> 和 <code>GameRelay.cs</code> 编译到插件数据目录。缺少编译器时在界面报错。</td>
+</tr>
+<tr>
+<td><a href="desktop_session/gui.py">gui.py</a> 的 <code>_open</code></td>
+<td><code>plugin_data\desktop_session\DesktopSession-&lt;源码摘要&gt;.exe</code></td>
+<td>由用户点击启动或显示分身。正在运行时只向已有窗口发送显示请求。</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><a href="desktop_session/native/Session.cs">Session.cs</a> 包含辅助程序入口。普通权限启动时会通过 Windows 的 <code>runas</code> 请求提升权限。连接成功后，临时计划任务在本次子会话内调用同一个辅助程序的 <code>--inside</code> 入口。它核对会话后，用一条龙目录下的 <code>.venv\Scripts\python.exe -m zzz_od.gui.app</code> 打开当前安装的界面。若现有子会话由其他程序创建，插件会拒绝接管。</p>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">开发与发布</h2><a id="user-content-开发与发布" class="anchor" aria-label="Permalink: 开发与发布" href="#开发与发布"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <p dir="auto">按 <a href="https://github.com/OneDragon-Anyone/plugin-template">官方插件模板</a> 组织。开发时将仓库克隆至一条龙的 <code>plugins/.dev/</code> 下。包目录为 <code>desktop_session/</code>。运行测试需要 Windows 及一条龙的 Python 环境，示例见 <a href="tests/README.md">测试说明</a>。</p>
 <p dir="auto">推送版本标签前更新 <code>plugin.json</code> 中的 <code>version</code> 和 <code>versionCode</code>。GitHub Actions 使用官方工作流校验并发布 ZIP。</p>
