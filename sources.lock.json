@@ -10984,5 +10984,164 @@
       }
     },
     "readmeCommit": "1f9c532a74fbbb8188b72ae6445e2202e527cb81"
+  },
+  "simulated_deadly_trial": {
+    "repoId": 1509800345,
+    "repo": "baijinjin520/zzz-simulated-deadly-trial",
+    "maxVersionCode": 5,
+    "releases": {
+      "v0.1.2": {
+        "version": "0.1.2",
+        "versionCode": 3,
+        "commit": "1f437d5656d731a5f45319615b942448b06f56be",
+        "assetId": "RA_kwDOWf25mc43nx7R",
+        "assetName": "simulated_deadly_trial.zip",
+        "size": 18270,
+        "sha256": "53a70e2624d9ed7bbef1553476ba80caeae79f4bc1090daa249a52dd8bea6ec2",
+        "verifiedAt": "2026-12-27T12:39:07.754Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "simulated_deadly_trial",
+          "name": "拟真鏖战试炼",
+          "summary": "从快捷手册进入拟真鏖战试炼或鏖战试炼：狂澜，按右下角开始或继续挑战，使用一条龙自动战斗并在结算后进入下一层。",
+          "version": "0.1.2",
+          "versionCode": 3,
+          "author": {
+            "name": "baijinjin520",
+            "url": "https://github.com/baijinjin520"
+          },
+          "homepage": "https://github.com/baijinjin520/zzz-simulated-deadly-trial",
+          "risk": [
+            "automation",
+            "ocr"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      },
+      "v0.1.3": {
+        "version": "0.1.3",
+        "versionCode": 4,
+        "commit": "319a7d786b803c976f0f54845e7a9d268c73b301",
+        "assetId": "RA_kwDOWf25mc43oBHV",
+        "assetName": "simulated_deadly_trial.zip",
+        "size": 819644,
+        "sha256": "389733dbb881bd5ed6402cad255048066e25944ed483437e01e20cefb9c9230b",
+        "verifiedAt": "2026-12-27T12:39:07.754Z",
+        "hasAppSetting": true,
+        "cover": "simulated_deadly_trial-4.webp",
+        "manifest": {
+          "id": "simulated_deadly_trial",
+          "name": "拟真鏖战试炼",
+          "summary": "从快捷手册进入拟真鏖战试炼或鏖战试炼：狂澜，按右下角开始或继续挑战，使用一条龙自动战斗并在结算后进入下一层。",
+          "version": "0.1.3",
+          "versionCode": 4,
+          "author": {
+            "name": "baijinjin520",
+            "url": "https://github.com/baijinjin520"
+          },
+          "homepage": "https://github.com/baijinjin520/zzz-simulated-deadly-trial",
+          "cover": "assets/cover.webp",
+          "risk": [
+            "automation",
+            "ocr"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      },
+      "v0.1.4": {
+        "version": "0.1.4",
+        "versionCode": 5,
+        "commit": "0b096557703a89f8a9d89e688fa65b795ba7cfc9",
+        "assetId": "RA_kwDOWf25mc43pHT4",
+        "assetName": "simulated_deadly_trial.zip",
+        "size": 819568,
+        "sha256": "ea606773f99f0685ea2c5867462cbf79a52ec66f0fb3355993d12ee0abb2f34a",
+        "verifiedAt": "2026-12-27T12:39:07.754Z",
+        "hasAppSetting": true,
+        "cover": "simulated_deadly_trial-5.webp",
+        "manifest": {
+          "id": "simulated_deadly_trial",
+          "name": "拟真鏖战试炼",
+          "summary": "从快捷手册进入拟真鏖战试炼或鏖战试炼：狂澜，按右下角开始或继续挑战，使用一条龙自动战斗并在结算后进入下一层。",
+          "version": "0.1.4",
+          "versionCode": 5,
+          "author": {
+            "name": "baijinjin520",
+            "url": "https://github.com/baijinjin520"
+          },
+          "homepage": "https://github.com/baijinjin520/zzz-simulated-deadly-trial",
+          "cover": "assets/cover.webp",
+          "risk": [
+            "automation",
+            "ocr"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      }
+    },
+    "rejected": {},
+    "observed": {
+      "repo": {
+        "fullName": "baijinjin520/zzz-simulated-deadly-trial",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.1.4": {
+          "releaseId": 495881669,
+          "name": "v0.1.4",
+          "bodyHash": "e638a34edbec453736f9b1c22dc00e5df47674d7c5d87cc1ad7d4657ad334c19",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-24T09:19:55Z",
+          "updatedAt": "2026-12-24T09:19:55Z",
+          "tagCommit": "0b096557703a89f8a9d89e688fa65b795ba7cfc9",
+          "zipHash": "ff2c050baada8b544bb682c7a71f1254a41d8d260c0071d489dd115abc047c22",
+          "zipDigest": "sha256:ea606773f99f0685ea2c5867462cbf79a52ec66f0fb3355993d12ee0abb2f34a"
+        },
+        "v0.1.3": {
+          "releaseId": 495815201,
+          "name": "v0.1.3",
+          "bodyHash": "4b4d13a1c52f5ba712c2a996c24f9e40ca71d194198681d2d13dea52ba1f142c",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-24T08:16:12Z",
+          "updatedAt": "2026-12-24T08:16:12Z",
+          "tagCommit": "319a7d786b803c976f0f54845e7a9d268c73b301",
+          "zipHash": "f548d580d0fcadcba53eed03aaa66a1808d0adee1f657a2f2a7830448cab9508",
+          "zipDigest": "sha256:389733dbb881bd5ed6402cad255048066e25944ed483437e01e20cefb9c9230b"
+        },
+        "v0.1.2": {
+          "releaseId": 495801378,
+          "name": "v0.1.2",
+          "bodyHash": "010a1f118529fbf39521c9e8bacefc6e53d1cb176859ed2058b88ecd8a2b5493",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-24T08:02:30Z",
+          "updatedAt": "2026-12-24T08:02:30Z",
+          "tagCommit": "1f437d5656d731a5f45319615b942448b06f56be",
+          "zipHash": "d18fc9bf18196096d44f214389a057e366ccfa57bb6813c8fb38786eba2d6c4a",
+          "zipDigest": "sha256:53a70e2624d9ed7bbef1553476ba80caeae79f4bc1090daa249a52dd8bea6ec2"
+        }
+      }
+    },
+    "readmeCommit": "0b096557703a89f8a9d89e688fa65b795ba7cfc9"
   }
 }
