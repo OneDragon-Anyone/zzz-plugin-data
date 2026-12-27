@@ -10627,10 +10627,10 @@
           "name": "",
           "bodyHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-          "prerelease": true,
+          "prerelease": false,
           "immutable": false,
           "publishedAt": "2026-12-23T10:57:05Z",
-          "updatedAt": "2026-12-23T10:57:05Z",
+          "updatedAt": "2026-12-27T15:11:31Z",
           "tagCommit": "3bf302e292b26f7136d321cb39ec7ca57e4d909e",
           "zipHash": "b9761c5c40ac9c30975c649ada1a250310ff27df29112f902cb0524ea0f44a42",
           "zipDigest": "sha256:391aa0262bcd6237e4aad19be3c46aef7708278248dccc60d41e24626365efd5"
