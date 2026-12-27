@@ -66,6 +66,8 @@
 </ul>
 </li>
 <li><strong>「刷本计划」</strong> 在合并模式下按副本关卡聚合展示拆卡排期与绿/蓝/紫/高维/周本彩色品阶缺口徽章；在顺位模式下按阶段分组展示本段电量、累计毕业天数与丁尼沉底状态，写入时与预览 1:1 一致完整输出全部拆卡条目；全面适配浅色与深色双主题。</li>
+<li><strong>执行进度追踪</strong>：「刷本计划」页顶部新增紧凑执行进度总览条（进度条、百分比、已执行场次、完成项数、剩余电量与预计天数及刷新图标按钮），写入计划后自动展开表格 <strong>「执行进度」</strong> 列展示行内场次与进度条（未写入或方案变更时隐藏该列以保持界面简洁），顺位模式分组头同步展示本段执行进度；在打开/切回「刷本计划」页、写入计划后及点击刷新按钮时读取一次 OneDragon 实时 <code>run_times</code>（不做定时轮询），按写入时的 <code>plan_id</code> 精确匹配托管条目（注：若 OneDragon 计划开启「循环」，整轮全部完成后下一轮执行时宿主会自动清零 <code>run_times</code>）；修改方案但尚未重新写入时提示先写入，避免旧计划进度误对应新方案。</li>
+<li><strong>官方养成页与采集脚本配置引导</strong>：头部信息条右侧提供「养成页与脚本」下拉按钮（国服米游社 / 国际服 HoYoLAB 直达，以及三步式「安装 / 配置采集脚本」引导弹窗，支持浏览器打开 ScriptCat/Tampermonkey、jsDelivr 主链/GitHub Raw 备用链直装或复制安装链接），导入快照弹窗内亦提供快捷入口。</li>
 </ul>
 </li>
 <li><strong>多代理人联合核算、通用资源沉底与安全无损写入</strong>
@@ -86,10 +88,10 @@
 <li>在浏览器安装 <strong><a href="https://docs.scriptcat.org/" rel="nofollow">ScriptCat（脚本猫）</a></strong> 或 <strong>Tampermonkey</strong> 扩展。</li>
 <li>打开以下链接安装脚本（脚本已内置 <code>@updateURL</code> 与 <code>@downloadURL</code>，后续版本更新时脚本管理器会自动检测）：
 <ul dir="auto">
-<li><strong>GitHub Raw 直链（推荐）</strong>：<br>
-<a href="https://raw.githubusercontent.com/lonelyman0108/zzzod-plugin-cultivate-planner/main/userscript/zzz-onedragon-cultivate-exporter.user.js" rel="nofollow">安装 zzz-onedragon-cultivate-exporter.user.js</a></li>
-<li><strong>jsDelivr CDN 备用链</strong>：<br>
-<a href="https://cdn.jsdelivr.net/gh/lonelyman0108/zzzod-plugin-cultivate-planner@main/userscript/zzz-onedragon-cultivate-exporter.user.js" rel="nofollow">备用安装链接（jsDelivr）</a></li>
+<li><strong>jsDelivr CDN 镜像（国内推荐）</strong>：<br>
+<a href="https://cdn.jsdelivr.net/gh/lonelyman0108/zzzod-plugin-cultivate-planner@main/userscript/zzz-onedragon-cultivate-exporter.user.js" rel="nofollow">安装 zzz-onedragon-cultivate-exporter.user.js（jsDelivr）</a></li>
+<li><strong>GitHub Raw 直链（备用）</strong>：<br>
+<a href="https://raw.githubusercontent.com/lonelyman0108/zzzod-plugin-cultivate-planner/main/userscript/zzz-onedragon-cultivate-exporter.user.js" rel="nofollow">备用安装链接（GitHub Raw）</a></li>
 </ul>
 </li>
 </ol>
@@ -148,7 +150,7 @@ git clone https:<span class="pl-k">//</span><span class="pl-c1">github.com</span
 <ul dir="auto">
 <li>打开 OneDragon → <strong>「应用运行 → 添加「养成材料规划」→ 点击齿轮」</strong>（或「插件管理 → 养成材料规划 → 设置」）；</li>
 <li>点击右上角 <strong>「从剪贴板导入」</strong>（或 <strong>「导入文件 / 粘贴」</strong>），插件自动全量同步全部代理人；</li>
-<li>在 <strong>「培养目标」</strong> 分页中，使用快捷勾选（<code>只选 S 级</code> / <code>只选 A 级</code> / <code>仅选未满级</code> / <code>全选</code> / <code>取消全选</code>）、视图筛选胶囊、行内复选框与 <strong>「配置目标」</strong> 弹窗调整计划，在 <strong>「刷本计划」</strong> 与 <strong>「材料缺口」</strong> 分页核对关卡缺口与电量预估。</li>
+<li>在 <strong>「培养目标」</strong> 分页中，使用快捷勾选（<code>只选 S 级</code> / <code>只选 A 级</code> / <code>仅选未满级</code> / <code>全选</code> / <code>取消全选</code>）、视图筛选胶囊、行内复选框与 <strong>「配置目标」</strong> 弹窗调整计划，在 <strong>「刷本计划」</strong> 与 <strong>「材料缺口」</strong> 分页核对关卡缺口与电量预估；写入后打开或切回 <strong>「刷本计划」</strong> 页（或点击总览条右侧刷新按钮）即可读取一条龙最新执行进度。</li>
 </ul>
 </li>
 <li><strong>写入一条龙计划</strong>

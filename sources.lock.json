@@ -6772,7 +6772,7 @@
   "cultivate_planner": {
     "repoId": 1480824734,
     "repo": "lonelyman0108/zzzod-plugin-cultivate-planner",
-    "maxVersionCode": 5,
+    "maxVersionCode": 6,
     "releases": {
       "v0.1.0": {
         "version": "0.1.0",
@@ -6935,10 +6935,43 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v0.5.0": {
+        "version": "0.5.0",
+        "versionCode": 6,
+        "commit": "08f6947ff75c2229180f63cfee3a0389c124885b",
+        "assetId": "RA_kwDOWEOXns44xXDq",
+        "assetName": "cultivate_planner.zip",
+        "size": 115801,
+        "sha256": "14c4d132e76ae83bcd41b5ecbde92044c9df288b3674a83a5c601bd2c9d6cb0f",
+        "verifiedAt": "2026-12-27T13:45:57.948Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "cultivate_planner",
+          "name": "养成材料规划",
+          "summary": "配合浏览器脚本猫从绝区零官方养成指南页采集当前代理人练度、专属音擎与真实背包库存 JSON，导入插件后离线调整多代理人目标等级、技能、核心技与音擎，自动核算净缺口与副本刷取次数并无损写入一条龙「体力计划」与「恶名狩猎」（纯离线，无端口监听、不保存任何账号 Cookie）。",
+          "version": "0.5.0",
+          "versionCode": 6,
+          "author": {
+            "name": "lonelyman0108",
+            "url": "https://github.com/lonelyman0108"
+          },
+          "homepage": "https://github.com/lonelyman0108/zzzod-plugin-cultivate-planner",
+          "risk": [
+            "clipboard",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "0.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
-    "readmeCommit": "4344fe9aca9f8f9582b8e9ddfe225f81d5faf1df",
+    "readmeCommit": "08f6947ff75c2229180f63cfee3a0389c124885b",
     "observed": {
       "repo": {
         "fullName": "lonelyman0108/zzzod-plugin-cultivate-planner",
@@ -6947,6 +6980,19 @@
         "private": false
       },
       "releases": {
+        "v0.5.0": {
+          "releaseId": 499596592,
+          "name": "v0.5.0",
+          "bodyHash": "c281b811511651dcb640b0e856422c80236a92396fbaae3ae6c43aa94fe380cf",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": true,
+          "publishedAt": "2026-12-27T13:43:34Z",
+          "updatedAt": "2026-12-27T13:43:34Z",
+          "tagCommit": "08f6947ff75c2229180f63cfee3a0389c124885b",
+          "zipHash": "282be581dda6fd37e7388c7a2d7326fbf7c99deb5e57d7015dce178978176464",
+          "zipDigest": "sha256:14c4d132e76ae83bcd41b5ecbde92044c9df288b3674a83a5c601bd2c9d6cb0f"
+        },
         "v0.4.0": {
           "releaseId": 476007776,
           "name": "v0.4.0",
