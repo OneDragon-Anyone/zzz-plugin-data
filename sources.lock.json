@@ -2585,12 +2585,12 @@
         "v1.2.2": {
           "releaseId": 500612456,
           "name": "v1.2.2",
-          "bodyHash": "1e5e0d963f453862271cd30aee7edd5eddd87f25842b0d54fa2319560631fdcb",
+          "bodyHash": "d8f73d80af3c8e05de5b3ab0f5ed0ae38dd0c88542149ac492d69dbee7411001",
           "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "prerelease": false,
           "immutable": false,
           "publishedAt": "2026-12-28T09:17:33Z",
-          "updatedAt": "2026-12-28T09:17:33Z",
+          "updatedAt": "2026-12-28T09:21:32Z",
           "tagCommit": "72fb5ca9b3a7d5f739ac12ada56ee0dd8c5b9775",
           "zipHash": "1a11e1baf350dd20dbd86e2b48155ca0f53bf34fb7438e2a846e5cb432f7dad9",
           "zipDigest": "sha256:b0bf1911f84445d0b12d1f5b244dc7070d91c3f37dbc4ed3eaface283c3d9d44"
