@@ -1610,7 +1610,7 @@
   "bagel": {
     "repoId": 1440859224,
     "repo": "Cora093/zzz-bagel-plugin",
-    "maxVersionCode": 25,
+    "maxVersionCode": 26,
     "releases": {
       "v0.1.0": {
         "version": "0.1.0",
@@ -2523,6 +2523,41 @@
           },
           "cover": "assets/cover.webp"
         }
+      },
+      "v1.2.2": {
+        "version": "1.2.2",
+        "versionCode": 26,
+        "commit": "72fb5ca9b3a7d5f739ac12ada56ee0dd8c5b9775",
+        "assetId": "RA_kwDOVeHEWM45EQ9A",
+        "assetName": "bagel.zip",
+        "size": 987291,
+        "sha256": "b0bf1911f84445d0b12d1f5b244dc7070d91c3f37dbc4ed3eaface283c3d9d44",
+        "verifiedAt": "2026-12-28T09:19:59.401Z",
+        "hasAppSetting": true,
+        "cover": "bagel-26.webp",
+        "manifest": {
+          "id": "bagel",
+          "name": "贝果计划",
+          "summary": "自动进入贝果计划，按路线开箱，把安全箱里的物品带回仓库，再按设置出售。",
+          "version": "1.2.2",
+          "versionCode": 26,
+          "author": {
+            "name": "Cora093、kawayiYokami、PoorKid1112、ShadowLemoon、zephyr-bell、kinggod899、RRRR623、wusaqi、Ada、soupedog、A-nony-mous",
+            "url": "https://github.com/Cora093"
+          },
+          "homepage": "https://github.com/Cora093/zzz-bagel-plugin",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "0.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          },
+          "cover": "assets/cover.webp"
+        }
       }
     },
     "rejected": {},
@@ -2538,7 +2573,7 @@
       "1:20827b979b38d41de94d9c27fe42ea5e7d08ddb69f4bcc44af5ccd555a756758",
       "1:8ef11a40b85192753d297e21acfd1000d32354754ae2b6f1042a9ddb6b5e20de"
     ],
-    "readmeCommit": "1975f74b69629c98514ef036fb3aa7f05f0c7d7d",
+    "readmeCommit": "72fb5ca9b3a7d5f739ac12ada56ee0dd8c5b9775",
     "observed": {
       "repo": {
         "fullName": "Cora093/zzz-bagel-plugin",
@@ -2547,6 +2582,19 @@
         "private": false
       },
       "releases": {
+        "v1.2.2": {
+          "releaseId": 500612456,
+          "name": "v1.2.2",
+          "bodyHash": "1e5e0d963f453862271cd30aee7edd5eddd87f25842b0d54fa2319560631fdcb",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-28T09:17:33Z",
+          "updatedAt": "2026-12-28T09:17:33Z",
+          "tagCommit": "72fb5ca9b3a7d5f739ac12ada56ee0dd8c5b9775",
+          "zipHash": "1a11e1baf350dd20dbd86e2b48155ca0f53bf34fb7438e2a846e5cb432f7dad9",
+          "zipDigest": "sha256:b0bf1911f84445d0b12d1f5b244dc7070d91c3f37dbc4ed3eaface283c3d9d44"
+        },
         "v1.2.1": {
           "releaseId": 490168169,
           "name": "v1.2.1",
