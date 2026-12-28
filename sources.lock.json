@@ -8958,7 +8958,7 @@
   "auction_afk": {
     "repoId": 1490221848,
     "repo": "LS-plan/zzz-auction-afk",
-    "maxVersionCode": 19,
+    "maxVersionCode": 20,
     "releases": {
       "v1.0.5": {
         "version": "1.0.5",
@@ -9131,10 +9131,45 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v1.1.3": {
+        "version": "1.1.3",
+        "versionCode": 20,
+        "commit": "c323e985a09a4371b511e57e306c6b09d8f0afd8",
+        "assetId": "RA_kwDOWNL7GM44_Ksw",
+        "assetName": "auction_afk.zip",
+        "size": 226338,
+        "sha256": "0f9d43754e6763a96afba646972f23203c88ffbb151d0cd458aab96511b718a6",
+        "verifiedAt": "2026-12-28T04:03:01.836Z",
+        "hasAppSetting": true,
+        "cover": "auction_afk-20.webp",
+        "manifest": {
+          "id": "auction_afk",
+          "name": "千王之王",
+          "cover": "cover.webp",
+          "summary": "千王之王（原拍卖大亨挂机助手），绝区零拍卖大亨全自动游玩与挂机插件（v1.1.3）：支持预测器救援等待门控与失败关闭停手防误拍，统一品牌为「千王之王」，修复桥接席位规范化与异常状态码识别，持续完善执行安全收口与房间异常自动恢复。",
+          "version": "1.1.3",
+          "versionCode": 20,
+          "author": {
+            "name": "LS-plan",
+            "url": "https://github.com/LS-plan"
+          },
+          "homepage": "https://github.com/LS-plan/zzz-auction-afk",
+          "risk": [
+            "automation",
+            "ocr",
+            "network"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.1",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
-    "readmeCommit": "4c54ddbae6748213b36e6e70ed1a63e221179eb4",
+    "readmeCommit": "c323e985a09a4371b511e57e306c6b09d8f0afd8",
     "observed": {
       "repo": {
         "fullName": "LS-plan/zzz-auction-afk",
@@ -9143,6 +9178,19 @@
         "private": false
       },
       "releases": {
+        "v1.1.3": {
+          "releaseId": 500329676,
+          "name": "v1.1.3",
+          "bodyHash": "7489c73a7fd5d762efecb61f9c7f2e121ef1b640ea506aeb013460f5cac8e2b7",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": true,
+          "publishedAt": "2026-12-28T04:00:48Z",
+          "updatedAt": "2026-12-28T04:00:48Z",
+          "tagCommit": "c323e985a09a4371b511e57e306c6b09d8f0afd8",
+          "zipHash": "5d3bb4c36aa3012d5db541c93cf03b86313d1e3ed8874d14084f99f6c430b2d0",
+          "zipDigest": "sha256:0f9d43754e6763a96afba646972f23203c88ffbb151d0cd458aab96511b718a6"
+        },
         "v1.1.2": {
           "releaseId": 498884489,
           "name": "千王之王 v1.1.2",
