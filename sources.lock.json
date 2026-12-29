@@ -11339,7 +11339,7 @@
   "rhythm_34": {
     "repoId": 1516393995,
     "repo": "yakushi918/zzz-rhythm-34",
-    "maxVersionCode": 19,
+    "maxVersionCode": 20,
     "releases": {
       "v1.0.0": {
         "version": "1.0.0",
@@ -11373,6 +11373,40 @@
           },
           "homepage": "https://github.com/yakushi918/zzz-rhythm-34"
         }
+      },
+      "v1.0.1": {
+        "version": "1.0.1",
+        "versionCode": 20,
+        "commit": "5019c0ed17f647c4868628d8d268ff0cffcd8a05",
+        "assetId": "RA_kwDOWmJWC845ibT_",
+        "assetName": "rhythm_34.zip",
+        "size": 542032,
+        "sha256": "3c2b6ccca348c22c4694a68d58405d66007d63c59ab4de8a8d136716de95e8c4",
+        "verifiedAt": "2026-12-29T13:42:16.738Z",
+        "hasAppSetting": true,
+        "cover": "rhythm_34-20.jpg",
+        "manifest": {
+          "id": "rhythm_34",
+          "name": "3.4版本满格音浪力求S+！",
+          "version": "1.0.1",
+          "versionCode": 20,
+          "cover": "cover.jpg",
+          "summary": "从活动选曲页启动。A 模式挑战未获 S+ 的关卡，B 模式任选一首歌和难度演奏一局。支持点按、长按和灰锁提示。",
+          "author": {
+            "name": "yakushi918",
+            "url": "https://github.com/yakushi918"
+          },
+          "risk": [
+            "automation",
+            "ocr"
+          ],
+          "compatibility": {
+            "minCoreApiVersion": 1,
+            "python": ">=3.11",
+            "minAppVersion": "0.0.0"
+          },
+          "homepage": "https://github.com/yakushi918/zzz-rhythm-34"
+        }
       }
     },
     "rejected": {},
@@ -11384,6 +11418,19 @@
         "private": false
       },
       "releases": {
+        "v1.0.1": {
+          "releaseId": 502445789,
+          "name": "3.4版本满格音浪力求S+！ v1.0.1",
+          "bodyHash": "25f358f0e8cca23fe8caa4620853bcb036dceac449a0184c9cf58ab792c53de0",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-29T13:40:29Z",
+          "updatedAt": "2026-12-29T13:40:44Z",
+          "tagCommit": "5019c0ed17f647c4868628d8d268ff0cffcd8a05",
+          "zipHash": "f02722d5a2cd62cf50192915e657a29128037cf18f42710332205cf804d3ee43",
+          "zipDigest": "sha256:3c2b6ccca348c22c4694a68d58405d66007d63c59ab4de8a8d136716de95e8c4"
+        },
         "v1.0.0": {
           "releaseId": 502188903,
           "name": "满格音浪大作战（3.4）v1.0.0",
@@ -11399,6 +11446,6 @@
         }
       }
     },
-    "readmeCommit": "63b024d2cb354a6c1d76ce4a3429f88ac0ad63e1"
+    "readmeCommit": "5019c0ed17f647c4868628d8d268ff0cffcd8a05"
   }
 }
