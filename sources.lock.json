@@ -10256,7 +10256,8 @@
         }
       }
     },
-    "readmeCommit": "e4af93a5af3882eb58eb9a3040e863f62d2ee09a"
+    "readmeCommit": "e4af93a5af3882eb58eb9a3040e863f62d2ee09a",
+    "prereleaseIssue": 175
   },
   "arcade_ace": {
     "repoId": 1501734586,
