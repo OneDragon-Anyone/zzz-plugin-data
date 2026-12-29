@@ -10194,7 +10194,7 @@
   "smart_team_builder": {
     "repoId": 1503914992,
     "repo": "wr516516/zzzod-plugin-smart-team-builder",
-    "maxVersionCode": 12,
+    "maxVersionCode": 13,
     "releases": {
       "v1.4.0-beta.1": {
         "version": "1.4.0-beta.1",
@@ -10230,6 +10230,41 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v1.4.0": {
+        "version": "1.4.0",
+        "versionCode": 13,
+        "commit": "fe90c0fb717273aa4349c3e35754b357123db8e0",
+        "assetId": "RA_kwDOWaPr8M45hQcM",
+        "assetName": "smart_team_builder.zip",
+        "size": 57158,
+        "sha256": "f86c3f5af6d7f06566287fc5f79c495d90a63783377289958e5b9a993b7a1970",
+        "verifiedAt": "2026-12-29T12:40:22.865Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "smart_team_builder",
+          "name": "自动配队",
+          "version": "1.4.0",
+          "versionCode": 13,
+          "author": {
+            "name": "wr516516",
+            "url": "https://github.com/wr516516"
+          },
+          "summary": "根据养成快照离线配队。支持当前装备与培养价值两种模式、多人预选、排除角色、攻略对照和多队分配。可选追加到游戏空位并同步一条龙，游戏编辑为实验功能，尚未完成实机联测。",
+          "risk": [
+            "filesystem",
+            "clipboard",
+            "automation",
+            "ocr"
+          ],
+          "homepage": "https://github.com/wr516516/zzzod-plugin-smart-team-builder",
+          "compatibility": {
+            "minAppVersion": "2.6.2",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
@@ -10241,6 +10276,19 @@
         "private": false
       },
       "releases": {
+        "v1.4.0": {
+          "releaseId": 502367850,
+          "name": "v1.4.0",
+          "bodyHash": "cd8b31f3f04796bf0b2d23dc37041d2a204b90fc59163cde1741caef5266ea02",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-29T12:37:37Z",
+          "updatedAt": "2026-12-29T12:37:37Z",
+          "tagCommit": "fe90c0fb717273aa4349c3e35754b357123db8e0",
+          "zipHash": "704283e034e6467042f486e645a75ddde42eb5684b7dc2bc55ba44537c0c9a29",
+          "zipDigest": "sha256:f86c3f5af6d7f06566287fc5f79c495d90a63783377289958e5b9a993b7a1970"
+        },
         "v1.4.0-beta.1": {
           "releaseId": 489881919,
           "name": "v1.4.0-beta.1",
@@ -10256,8 +10304,9 @@
         }
       }
     },
-    "readmeCommit": "e4af93a5af3882eb58eb9a3040e863f62d2ee09a",
-    "prereleaseIssue": 175
+    "readmeCommit": "fe90c0fb717273aa4349c3e35754b357123db8e0",
+    "prereleaseIssue": 175,
+    "prereleaseResolved": true
   },
   "arcade_ace": {
     "repoId": 1501734586,
