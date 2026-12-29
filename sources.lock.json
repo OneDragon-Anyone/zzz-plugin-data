@@ -11335,5 +11335,70 @@
       }
     },
     "readmeCommit": "0b096557703a89f8a9d89e688fa65b795ba7cfc9"
+  },
+  "rhythm_34": {
+    "repoId": 1516393995,
+    "repo": "yakushi918/zzz-rhythm-34",
+    "maxVersionCode": 19,
+    "releases": {
+      "v1.0.0": {
+        "version": "1.0.0",
+        "versionCode": 19,
+        "commit": "63b024d2cb354a6c1d76ce4a3429f88ac0ad63e1",
+        "assetId": "RA_kwDOWmJWC845edQF",
+        "assetName": "rhythm_34.zip",
+        "size": 44894,
+        "sha256": "80307dda7edbe9a4e60d4b836ace35c7643f1d9be2fe9856639db75c5c1bc9e2",
+        "verifiedAt": "2026-12-29T13:09:28.316Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "rhythm_34",
+          "name": "满格音浪大作战（3.4）",
+          "version": "1.0.0",
+          "versionCode": 19,
+          "summary": "从活动选曲页启动。A 模式挑战未获 S+ 的关卡，B 模式任选一首歌和难度演奏一局。支持点按、长按和灰锁提示。",
+          "author": {
+            "name": "yakushi918",
+            "url": "https://github.com/yakushi918"
+          },
+          "risk": [
+            "automation",
+            "ocr"
+          ],
+          "compatibility": {
+            "minCoreApiVersion": 1,
+            "python": ">=3.11",
+            "minAppVersion": "0.0.0"
+          },
+          "homepage": "https://github.com/yakushi918/zzz-rhythm-34"
+        }
+      }
+    },
+    "rejected": {},
+    "observed": {
+      "repo": {
+        "fullName": "yakushi918/zzz-rhythm-34",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.0.0": {
+          "releaseId": 502188903,
+          "name": "满格音浪大作战（3.4）v1.0.0",
+          "bodyHash": "6efd1989c2bf21b17ba31169fe6336b04ba8f564b7157e8aaf6776583387b38c",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-29T10:03:51Z",
+          "updatedAt": "2026-12-29T10:04:08Z",
+          "tagCommit": "63b024d2cb354a6c1d76ce4a3429f88ac0ad63e1",
+          "zipHash": "e22775b9f5bbfedeafdabf51d9d1d6491d28f1af8ccc60aa2ece3a21a379169f",
+          "zipDigest": "sha256:80307dda7edbe9a4e60d4b836ace35c7643f1d9be2fe9856639db75c5c1bc9e2"
+        }
+      }
+    },
+    "readmeCommit": "63b024d2cb354a6c1d76ce4a3429f88ac0ad63e1"
   }
 }
