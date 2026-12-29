@@ -1,0 +1,17 @@
+{
+  "id": "bangshou_training",
+  "repo": "wr516516/zzzod-plugin-bangshou-training",
+  "repoId": 1516795204,
+  "tags": [
+    "日常",
+    "工具"
+  ],
+  "extraRisk": [],
+  "status": "listed",
+  "pinned": false,
+  "review": {
+    "issue": 176,
+    "pr": 177,
+    "submittedBy": "wr516516"
+  }
+}
