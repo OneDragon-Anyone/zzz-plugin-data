@@ -1,0 +1,39 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">zzzod-plugin-bangshou-training</h1><a id="user-content-zzzod-plugin-bangshou-training" class="anchor" aria-label="Permalink: zzzod-plugin-bangshou-training" href="#zzzod-plugin-bangshou-training"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">绝区零一条龙插件：自动领取「集训收益」+ 高压测试「每日速通」。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">功能</h2><a id="user-content-功能" class="anchor" aria-label="Permalink: 功能" href="#功能"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>从大世界打开「快捷手册 → 目标」，检查「集训效率」卡片是否显示「集训收益已满」。</li>
+<li>收益已满：点卡片底部「前往」，进入「邦手」等级页，点「领取收益」，点奖励弹窗底部「确认」（无 ESC 返回，只能点确认），再回到目标页。</li>
+<li>收益未满：默认跳过（配置项 <code>claim_only_when_full</code>，默认 <code>true</code>），避免把没攒满的收益提前领走。</li>
+<li>高压测试：目标页右卡显示「今日未速通」或「今日已速通 0/1」时，点卡片「前往」，进入高压测试页后 OCR 定位并点击「每日速通」，点弹窗「确认」，完成后返回大世界；已速通（1/1）则跳过。可用 <code>auto_high_pressure_rush</code> 关闭。</li>
+<li>默认加入一条龙每日任务（<code>DEFAULT_GROUP = True</code>），按游戏日记录完成状态；每天只需执行一次。</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">目录</h2><a id="user-content-目录" class="anchor" aria-label="Permalink: 目录" href="#目录"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="bangshou_training/
+├── plugin.json
+├── const.py                  # APP_ID / APP_NAME / DEFAULT_GROUP / NEED_NOTIFY
+├── config.py                 # 配置：claim_only_when_full / auto_high_pressure_rush
+├── factory.py                # 插件工厂
+├── app.py                    # 流程节点
+├── screen.py                 # 1920x1080 坐标/关键词/等待时间标定值
+└── screen_info/
+    └── bangshou_training_level.yml   # 插件自带画面「邦手等级」"><pre class="notranslate"><code>bangshou_training/
+├── plugin.json
+├── const.py                  # APP_ID / APP_NAME / DEFAULT_GROUP / NEED_NOTIFY
+├── config.py                 # 配置：claim_only_when_full / auto_high_pressure_rush
+├── factory.py                # 插件工厂
+├── app.py                    # 流程节点
+├── screen.py                 # 1920x1080 坐标/关键词/等待时间标定值
+└── screen_info/
+    └── bangshou_training_level.yml   # 插件自带画面「邦手等级」
+</code></pre></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">本地开发版安装</h2><a id="user-content-本地开发版安装" class="anchor" aria-label="Permalink: 本地开发版安装" href="#本地开发版安装"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">复制 <code>bangshou_training/</code> 到一条龙运行目录的 <code>plugins/.dev/bangshou_training/</code>，刷新应用列表即可加载（开发版插件目录名必须等于 <code>APP_ID</code>）。</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">风险声明</h2><a id="user-content-风险声明" class="anchor" aria-label="Permalink: 风险声明" href="#风险声明"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>automation：模拟鼠标点击游戏界面</li>
+<li>ocr：本地 OCR 识别界面文字</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">开发与调试</h2><a id="user-content-开发与调试" class="anchor" aria-label="Permalink: 开发与调试" href="#开发与调试"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">见 <a href="docs/DEV_GUIDE.md">docs/DEV_GUIDE.md</a>，调试脚本 <code>scripts/zzzdev.py</code>（后端截图 / OCR / 触发运行，无需手动截图）。</p>
+</article></div>

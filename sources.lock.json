@@ -11447,5 +11447,117 @@
       }
     },
     "readmeCommit": "5019c0ed17f647c4868628d8d268ff0cffcd8a05"
+  },
+  "bangshou_training": {
+    "repoId": 1516795204,
+    "repo": "wr516516/zzzod-plugin-bangshou-training",
+    "maxVersionCode": 11,
+    "releases": {
+      "v0.2.8": {
+        "version": "0.2.8",
+        "versionCode": 10,
+        "commit": "268ff987c7b221ca6c4646a393ed08adacc889b2",
+        "assetId": "RA_kwDOWmh1RM45kj0D",
+        "assetName": "bangshou_training.zip",
+        "size": 12299,
+        "sha256": "c5238122a217a82a0633cee8e5d1eee43a693a88861741423451ef67d8a56419",
+        "verifiedAt": "2026-12-29T16:35:15.459Z",
+        "hasAppSetting": false,
+        "cover": "",
+        "manifest": {
+          "id": "bangshou_training",
+          "name": "集训收益领取",
+          "version": "0.2.8",
+          "versionCode": 10,
+          "author": {
+            "name": "wr516516",
+            "url": "https://github.com/wr516516"
+          },
+          "summary": "自动打开快捷手册-目标，检查「集训效率」卡片；集训收益已满时进入「邦手」等级页点「领取收益」并点弹窗「确认」，随后检查「高压测试」卡片：今日未速通时进入高压测试页点「每日速通」并关闭获得弹窗，最后返回大世界。",
+          "risk": [
+            "automation",
+            "ocr"
+          ],
+          "homepage": "https://github.com/wr516516/zzzod-plugin-bangshou-training",
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      },
+      "v0.2.9": {
+        "version": "0.2.9",
+        "versionCode": 11,
+        "commit": "21d8c29d9072b9c952a939253a1ef3129cc1d906",
+        "assetId": "RA_kwDOWmh1RM45k2Lr",
+        "assetName": "bangshou_training.zip",
+        "size": 75335,
+        "sha256": "f8b5921b3ea80416d7443614acf9084c17c607ea0edce7229ac998fcb74ae68d",
+        "verifiedAt": "2026-12-29T16:35:15.459Z",
+        "hasAppSetting": false,
+        "cover": "bangshou_training-11.webp",
+        "manifest": {
+          "id": "bangshou_training",
+          "name": "集训收益领取",
+          "version": "0.2.9",
+          "versionCode": 11,
+          "author": {
+            "name": "wr516516",
+            "url": "https://github.com/wr516516"
+          },
+          "summary": "自动打开快捷手册-目标，检查「集训效率」卡片；集训收益已满时进入「邦手」等级页点「领取收益」并点弹窗「确认」，随后检查「高压测试」卡片：今日未速通时进入高压测试页点「每日速通」并关闭获得弹窗，最后返回大世界。",
+          "cover": "assets/cover.webp",
+          "risk": [
+            "automation",
+            "ocr"
+          ],
+          "homepage": "https://github.com/wr516516/zzzod-plugin-bangshou-training",
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      }
+    },
+    "rejected": {},
+    "observed": {
+      "repo": {
+        "fullName": "wr516516/zzzod-plugin-bangshou-training",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.2.9": {
+          "releaseId": 502619821,
+          "name": "v0.2.9",
+          "bodyHash": "5d8814f8df53b3f6444eebd0cecfaf970d1af685f555fe19b05b58988513696f",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-29T15:45:01Z",
+          "updatedAt": "2026-12-29T15:45:01Z",
+          "tagCommit": "21d8c29d9072b9c952a939253a1ef3129cc1d906",
+          "zipHash": "85ebb1d76d89ee26e165f4a025d2776e3b5d3ed78212a4c4d5a6bfe13a305597",
+          "zipDigest": "sha256:f8b5921b3ea80416d7443614acf9084c17c607ea0edce7229ac998fcb74ae68d"
+        },
+        "v0.2.8": {
+          "releaseId": 502578275,
+          "name": "v0.2.8",
+          "bodyHash": "764c30b795eee8af697c778a25e18fb35f7c6043cb17fce696c0ed790b57ea6b",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-29T15:15:03Z",
+          "updatedAt": "2026-12-29T15:30:57Z",
+          "tagCommit": "268ff987c7b221ca6c4646a393ed08adacc889b2",
+          "zipHash": "36ff9441992b8fcfc0abbe5a8c34ed44ec4108c4a1e3b1f8ae9567f22c9b2c23",
+          "zipDigest": "sha256:c5238122a217a82a0633cee8e5d1eee43a693a88861741423451ef67d8a56419"
+        }
+      }
+    },
+    "readmeCommit": "21d8c29d9072b9c952a939253a1ef3129cc1d906"
   }
 }
