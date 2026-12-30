@@ -11338,7 +11338,7 @@
   },
   "rhythm_34": {
     "repoId": 1516393995,
-    "repo": "yakushi918/zzz-rhythm-34",
+    "repo": "YakushiShigure/zzz-rhythm-34",
     "maxVersionCode": 20,
     "releases": {
       "v1.0.0": {
@@ -11412,7 +11412,7 @@
     "rejected": {},
     "observed": {
       "repo": {
-        "fullName": "yakushi918/zzz-rhythm-34",
+        "fullName": "YakushiShigure/zzz-rhythm-34",
         "archived": false,
         "fork": false,
         "private": false
