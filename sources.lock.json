@@ -6705,7 +6705,7 @@
   "account_record": {
     "repoId": 1481016654,
     "repo": "kinggod899/zzz-account-record",
-    "maxVersionCode": 2,
+    "maxVersionCode": 3,
     "releases": {
       "v0.1.0": {
         "version": "0.1.0",
@@ -6776,10 +6776,45 @@
           },
           "cover": "assets/cover.webp"
         }
+      },
+      "v1.0.0": {
+        "version": "1.0.0",
+        "versionCode": 3,
+        "commit": "059e63af1bd4e9ab2394f48c51f5fb94859a4f07",
+        "assetId": "RA_kwDOWEaFTs46G1lX",
+        "assetName": "account_record.zip",
+        "size": 108842,
+        "sha256": "cf04481b263aac5de9a05b59946bf19f83446bb69891111e5c8c0ec7e8a1477d",
+        "verifiedAt": "2026-12-31T00:10:01.986Z",
+        "hasAppSetting": true,
+        "cover": "account_record-3.webp",
+        "manifest": {
+          "id": "account_record",
+          "name": "账号资产记录",
+          "summary": "每天记录绝区零的丁尼、菲林、母带与可抽次数，把菲林折算成抽数后推送通知；可选记录月卡剩余天数，低于设定天数时额外警告并在桌面留下提醒窗口。",
+          "version": "1.0.0",
+          "versionCode": 3,
+          "author": {
+            "name": "kinggod899",
+            "url": "https://github.com/kinggod899"
+          },
+          "homepage": "https://github.com/kinggod899/zzz-account-record",
+          "risk": [
+            "automation",
+            "ocr",
+            "process"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          },
+          "cover": "assets/cover.webp"
+        }
       }
     },
     "rejected": {},
-    "readmeCommit": "5894958c4463ad3186e137cd90d16a5b47860033",
+    "readmeCommit": "059e63af1bd4e9ab2394f48c51f5fb94859a4f07",
     "observed": {
       "repo": {
         "fullName": "kinggod899/zzz-account-record",
@@ -6788,6 +6823,19 @@
         "private": false
       },
       "releases": {
+        "v1.0.0": {
+          "releaseId": 504687334,
+          "name": "v1.0.0",
+          "bodyHash": "c37de4293b1bef299b9fbb34b0be2a21ad7993a9704fcac223883d8b659fcec9",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-31T00:07:33Z",
+          "updatedAt": "2026-12-31T00:08:09Z",
+          "tagCommit": "059e63af1bd4e9ab2394f48c51f5fb94859a4f07",
+          "zipHash": "b59f6adae22128fd4a0dc5f74f3a00e5922869a6c941b6bacbf054cdd9c4951f",
+          "zipDigest": "sha256:cf04481b263aac5de9a05b59946bf19f83446bb69891111e5c8c0ec7e8a1477d"
+        },
         "v0.1.1": {
           "releaseId": 467175588,
           "name": "v0.1.1",
