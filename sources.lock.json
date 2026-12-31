@@ -6826,12 +6826,12 @@
         "v1.0.0": {
           "releaseId": 504687334,
           "name": "v1.0.0",
-          "bodyHash": "c37de4293b1bef299b9fbb34b0be2a21ad7993a9704fcac223883d8b659fcec9",
+          "bodyHash": "e5d5fbea3aee767a42412e8c5cdee4a0abf7639345f98bdedcda483ed02dc113",
           "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "prerelease": false,
           "immutable": false,
           "publishedAt": "2026-12-31T00:07:33Z",
-          "updatedAt": "2026-12-31T00:08:09Z",
+          "updatedAt": "2026-12-31T00:11:03Z",
           "tagCommit": "059e63af1bd4e9ab2394f48c51f5fb94859a4f07",
           "zipHash": "b59f6adae22128fd4a0dc5f74f3a00e5922869a6c941b6bacbf054cdd9c4951f",
           "zipDigest": "sha256:cf04481b263aac5de9a05b59946bf19f83446bb69891111e5c8c0ec7e8a1477d"
