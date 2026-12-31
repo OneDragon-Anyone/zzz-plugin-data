@@ -1,0 +1,16 @@
+{
+  "id": "same_element_achievement",
+  "repo": "HarryOneTwoThree/same_element_achievement",
+  "repoId": 1513411369,
+  "tags": [
+    "工具"
+  ],
+  "extraRisk": [],
+  "status": "listed",
+  "pinned": false,
+  "review": {
+    "issue": 169,
+    "pr": 170,
+    "submittedBy": "HarryOneTwoThree"
+  }
+}
