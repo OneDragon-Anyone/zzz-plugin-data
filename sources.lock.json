@@ -11655,5 +11655,74 @@
       }
     },
     "readmeCommit": "21d8c29d9072b9c952a939253a1ef3129cc1d906"
+  },
+  "disc_optimizer": {
+    "repoId": 1513783091,
+    "repo": "liuli-zzzz/zzzod-plugin-disc-optimizer",
+    "maxVersionCode": 1,
+    "releases": {
+      "v0.10.3-beta.1": {
+        "version": "0.10.3-beta.1",
+        "versionCode": 1,
+        "commit": "dea067e9144f29c7f5c6970906cf7f5936150244",
+        "assetId": "RA_kwDOWjp_M844xD6a",
+        "assetName": "disc_optimizer.zip",
+        "size": 41662927,
+        "sha256": "1c2f8bae5f13bfff68d74358126bd47f0fbc03a9af4a586f7df237ef87df2dce",
+        "verifiedAt": "2026-12-31T03:00:23.362Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "disc_optimizer",
+          "name": "驱动盘优化器",
+          "version": "0.10.3-beta.1",
+          "author": {
+            "name": "liuli-zzzz",
+            "url": "https://github.com/liuli-zzzz"
+          },
+          "summary": "从现有仓库选出六张驱动盘，对照当前穿戴，给出换盘和强化顺序。内置代理人影画、音擎和驱动盘扫描，默认关闭。点 ▶ 打开，顶部「扫描」按需启用，F10 停止。支持手动导入与本地备份。",
+          "versionCode": 1,
+          "homepage": "https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem",
+            "network",
+            "process"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.2",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      }
+    },
+    "rejected": {},
+    "observed": {
+      "repo": {
+        "fullName": "liuli-zzzz/zzzod-plugin-disc-optimizer",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v0.10.3-beta.1": {
+          "releaseId": 499579479,
+          "name": "驱动盘优化器 0.10.3 Beta 1",
+          "bodyHash": "f769dd8a10ec73cad9ee6df197a73ffc16b4b94e79a04335a9337c3937b84243",
+          "assetsHash": "2b0b799e357ef0ee46ce2a24e312f52c1d60fcbfe0f7f7c37903444905cf86a8",
+          "prerelease": true,
+          "immutable": false,
+          "publishedAt": "2026-12-27T13:25:25Z",
+          "updatedAt": "2026-12-27T13:36:25Z",
+          "tagCommit": "dea067e9144f29c7f5c6970906cf7f5936150244",
+          "zipHash": "8d455dc229ee49fdd6cd95244e90d770bdff8cc3d1c42156f457a13b43682977",
+          "zipDigest": "sha256:1c2f8bae5f13bfff68d74358126bd47f0fbc03a9af4a586f7df237ef87df2dce"
+        }
+      }
+    },
+    "prereleaseIssue": 178,
+    "readmeCommit": "dea067e9144f29c7f5c6970906cf7f5936150244"
   }
 }
