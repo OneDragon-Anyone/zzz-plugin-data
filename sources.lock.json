@@ -11659,7 +11659,7 @@
   "disc_optimizer": {
     "repoId": 1513783091,
     "repo": "liuli-zzzz/zzzod-plugin-disc-optimizer",
-    "maxVersionCode": 1,
+    "maxVersionCode": 2,
     "releases": {
       "v0.10.3-beta.1": {
         "version": "0.10.3-beta.1",
@@ -11696,6 +11696,42 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v0.11.1": {
+        "version": "0.11.1",
+        "versionCode": 2,
+        "commit": "25da3f0bac421581addfb234adad664977abdeb7",
+        "assetId": "RA_kwDOWjp_M846MV3M",
+        "assetName": "disc_optimizer.zip",
+        "size": 41691988,
+        "sha256": "410da3d6d105efe38f08f85e38e027a0a72b4a459b43811ed44ca68fdfa77b51",
+        "verifiedAt": "2026-12-31T06:11:03.043Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "disc_optimizer",
+          "name": "驱动盘优化器",
+          "version": "0.11.1",
+          "author": {
+            "name": "liuli-zzzz",
+            "url": "https://github.com/liuli-zzzz"
+          },
+          "summary": "根据现有仓库推荐配装和强化顺序。点 ▶ 打开，支持导入与备份。顶部「扫描」按需识别驱动盘、音擎和代理人影画。在「驱动盘」复核锁定与弃置。游戏内标记需校准和单独确认，仍在试用，只改标记，不拆解。按 F10 停止。",
+          "versionCode": 2,
+          "homepage": "https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem",
+            "network",
+            "process"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.2",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
@@ -11707,6 +11743,19 @@
         "private": false
       },
       "releases": {
+        "v0.11.1": {
+          "releaseId": 504982265,
+          "name": "驱动盘优化器 0.11.1 · 锁定与弃置",
+          "bodyHash": "df3c6f51e5d649fbc1ab171500a24252f44c7fd010106fad10749be08ca10b4d",
+          "assetsHash": "de2cee822c2a653d23882619dfa3d790e9d441c412acebbd0446f88a02c591f0",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-31T06:08:07Z",
+          "updatedAt": "2026-12-31T06:09:21Z",
+          "tagCommit": "25da3f0bac421581addfb234adad664977abdeb7",
+          "zipHash": "8140aab343ce4de7e03a2daf82576a8e3265a80bb75c91cf3de700ae43a9046c",
+          "zipDigest": "sha256:410da3d6d105efe38f08f85e38e027a0a72b4a459b43811ed44ca68fdfa77b51"
+        },
         "v0.10.3-beta.1": {
           "releaseId": 499579479,
           "name": "驱动盘优化器 0.10.3 Beta 1",
@@ -11723,7 +11772,8 @@
       }
     },
     "prereleaseIssue": 178,
-    "readmeCommit": "dea067e9144f29c7f5c6970906cf7f5936150244"
+    "readmeCommit": "25da3f0bac421581addfb234adad664977abdeb7",
+    "prereleaseResolved": true
   },
   "same_element_achievement": {
     "repoId": 1513411369,
