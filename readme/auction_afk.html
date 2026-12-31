@@ -6,10 +6,10 @@
 <p dir="auto">本插件采用<strong>帧差门控 → 分区感知 → 策略指令生成 → 冷却防抖执行</strong>流水线架构，兼顾低 CPU 占用、防误触保护与稳健套利；搭配本地预测器 <code>zzz-auction-predictor</code> 可实现全自动线索购买、线索抢拍与终局博弈闭环。</p>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">支持模式</h2><a id="user-content-支持模式" class="anchor" aria-label="Permalink: 支持模式" href="#支持模式"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ol dir="auto">
-<li><strong>预测器智能联动（推荐，需另行安装并激活 <code>zzz-auction-predictor</code>）</strong>
+<li><strong>预测器智能联动（推荐，需另行安装 <code>zzz-auction-predictor</code>）</strong>
 <ul dir="auto">
 <li>由本机运行的预测器（<code>http://127.0.0.1:8765</code>）负责估值、买线索、抢拍与终局出价授权（v1.1.0 单一执行契约：<code>action</code> / <code>target_bid</code> / <code>walk_away_bid</code>），插件严格执行授权、复核草稿金额并在当前价变动时自动重查预测器，绝不自行追高。</li>
-<li>插件仅访问本机 <code>127.0.0.1</code>，不连接外部服务器。预测器在线但尚未激活时，插件会明确提示「预测器尚未激活」并停止运行，不会悄悄降级继续出价。</li>
+<li>插件仅访问本机 <code>127.0.0.1</code>，不连接外部服务器。预测器在线但尚未就绪/未激活时，插件会明确提示「预测器尚未激活」并停止运行，不会悄悄降级继续出价。</li>
 </ul>
 </li>
 <li><strong>大众场跟拍收手（基础阈值可配，默认 20 万）</strong>
@@ -39,9 +39,10 @@
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">预测器下载、激活与联动指南</h2><a id="user-content-预测器下载激活与联动指南" class="anchor" aria-label="Permalink: 预测器下载、激活与联动指南" href="#预测器下载激活与联动指南"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <p dir="auto">如使用「预测器智能联动」模式，请先完成以下 4 步：</p>
 <ol dir="auto">
-<li><strong>下载安装预测器</strong>：前往预测器 GitHub Releases 下载最新版本安装包或便携包：
+<li><strong>下载安装预测器</strong>：前往官方公开发行仓库下载最新版本安装包或便携包（无需预测器也可直接使用上方第 2–5 种内置模式）：
 <ul dir="auto">
-<li><a href="https://github.com/zzz-auction/zzz-auction-predictor/releases">zzz-auction-predictor Releases</a></li>
+<li><a href="https://github.com/LS-plan/zzz-auction-predictor-releases/releases">千王之王公开发行仓库 Releases</a></li>
+<li>一条龙本体下载与安装教程：<a href="https://b23.tv/KJJPWew" rel="nofollow">B 站视频教程（BV1HEk4zPEgb）</a></li>
 </ul>
 </li>
 <li><strong>配置游戏窗口（关键）</strong>：
@@ -49,10 +50,10 @@
 <li>将《绝区零》设置为简体中文 <strong><code>1920×1080</code> 窗口化</strong>（支持放后台运行，但请保持游戏窗口<strong>不要最小化</strong>）。</li>
 </ul>
 </li>
-<li><strong>启动并完成激活</strong>：
+<li><strong>启动预测器</strong>：
 <ul dir="auto">
 <li>启动 <code>zzz-auction-predictor</code>（建议按提示授予管理员权限以启用无自污染窗口捕获），确认本地服务运行在 <code>http://127.0.0.1:8765</code>。</li>
-<li>首次使用时请按预测器界面提示，将界面上的<strong>消息码</strong>发给开发者换取签名码完成激活。</li>
+<li>公测版直接启动即可使用；已有封测授权的老用户可在预测器界面输入原签名码，保留永久不限时及专属「封测典藏」炫彩标识。</li>
 </ul>
 </li>
 <li><strong>选择风险档位（稳健 / 均衡 / 积极）</strong>：
