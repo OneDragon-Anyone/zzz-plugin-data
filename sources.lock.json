@@ -11728,7 +11728,7 @@
   "same_element_achievement": {
     "repoId": 1513411369,
     "repo": "HarryOneTwoThree/same_element_achievement",
-    "maxVersionCode": 2,
+    "maxVersionCode": 3,
     "releases": {
       "v1.0.0": {
         "version": "1.0.0",
@@ -11798,6 +11798,41 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v1.1.1": {
+        "version": "1.1.1",
+        "versionCode": 3,
+        "commit": "20c8f5ac2fb96cde027b97d084f9eceb125f09cd",
+        "assetId": "RA_kwDOWjTTKc46MNi6",
+        "assetName": "same_element_achievement.zip",
+        "size": 357194,
+        "sha256": "84d665288723b43f8445c5be4a1a59c2c24772d704da9bb6d157cbe41829792a",
+        "verifiedAt": "2026-12-31T06:02:06.547Z",
+        "hasAppSetting": true,
+        "cover": "same_element_achievement-3.webp",
+        "manifest": {
+          "id": "same_element_achievement",
+          "name": "同属性战斗隐藏成就",
+          "summary": "重复刷取同属性三人战斗隐藏成就（每项 30 次）：物理/以太用“真·拿命验收”（内置起手键位 + 画面识别走位），电/火/冰用“深度「叛变」”困难模式（工具自带自动战斗 AI）；结算出现“完成”时本地计次，达标后返回大世界。",
+          "version": "1.1.1",
+          "versionCode": 3,
+          "author": {
+            "name": "HarryOneTwoThree",
+            "url": "https://github.com/HarryOneTwoThree"
+          },
+          "homepage": "https://github.com/HarryOneTwoThree/same_element_achievement",
+          "cover": "assets/cover.webp",
+          "risk": [
+            "automation",
+            "ocr",
+            "clipboard"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
@@ -11809,6 +11844,19 @@
         "private": false
       },
       "releases": {
+        "v1.1.1": {
+          "releaseId": 504975943,
+          "name": "v1.1.1",
+          "bodyHash": "8082a2039be2c272d3b095881237894bda1be733e6bb64ee273101098b9efb34",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-31T06:00:05Z",
+          "updatedAt": "2026-12-31T06:00:05Z",
+          "tagCommit": "20c8f5ac2fb96cde027b97d084f9eceb125f09cd",
+          "zipHash": "45cfefaa77f4ac6a2933a241bedfa943c2e383f4b209889941a43728ee9b774b",
+          "zipDigest": "sha256:84d665288723b43f8445c5be4a1a59c2c24772d704da9bb6d157cbe41829792a"
+        },
         "v1.1.0": {
           "releaseId": 503673214,
           "name": "v1.1.0",
@@ -11837,6 +11885,6 @@
         }
       }
     },
-    "readmeCommit": "2590154f1704b875c3aa35dc990173bc0a22077b"
+    "readmeCommit": "20c8f5ac2fb96cde027b97d084f9eceb125f09cd"
   }
 }
