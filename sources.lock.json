@@ -11724,5 +11724,119 @@
     },
     "prereleaseIssue": 178,
     "readmeCommit": "dea067e9144f29c7f5c6970906cf7f5936150244"
+  },
+  "same_element_achievement": {
+    "repoId": 1513411369,
+    "repo": "HarryOneTwoThree/same_element_achievement",
+    "maxVersionCode": 2,
+    "releases": {
+      "v1.0.0": {
+        "version": "1.0.0",
+        "versionCode": 1,
+        "commit": "a063ccea329b5a09835d2541bfac38262eabb723",
+        "assetId": "RA_kwDOWjTTKc44qxnI",
+        "assetName": "same_element_achievement.zip",
+        "size": 269801,
+        "sha256": "fa46a678a89fdba5b09d960c52ac41031b3bcd1937665efab9072c6801817db6",
+        "verifiedAt": "2026-12-31T03:01:57.452Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "same_element_achievement",
+          "name": "同属性战斗隐藏成就",
+          "summary": "重复刷取同属性三人战斗隐藏成就（每项 30 次）：物理/以太用“真·拿命验收”（内置起手键位 + 画面识别走位），电/火/冰用“深度「叛变」”困难模式（工具自带自动战斗 AI）；结算出现“完成”时本地计次，达标后返回大世界。",
+          "version": "1.0.0",
+          "versionCode": 1,
+          "author": {
+            "name": "HarryOneTwoThree",
+            "url": "https://github.com/HarryOneTwoThree"
+          },
+          "homepage": "https://github.com/HarryOneTwoThree/same_element_achievement",
+          "risk": [
+            "automation",
+            "ocr",
+            "clipboard"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      },
+      "v1.1.0": {
+        "version": "1.1.0",
+        "versionCode": 2,
+        "commit": "2590154f1704b875c3aa35dc990173bc0a22077b",
+        "assetId": "RA_kwDOWjTTKc452kAP",
+        "assetName": "same_element_achievement.zip",
+        "size": 285256,
+        "sha256": "09a8d230151a73d9e4a99157bdaca705532666a26397bd1e6b136775f18b2a3c",
+        "verifiedAt": "2026-12-31T03:01:57.452Z",
+        "hasAppSetting": true,
+        "cover": "same_element_achievement-2.webp",
+        "manifest": {
+          "id": "same_element_achievement",
+          "name": "同属性战斗隐藏成就",
+          "summary": "重复刷取同属性三人战斗隐藏成就（每项 30 次）：物理/以太用“真·拿命验收”（内置起手键位 + 画面识别走位），电/火/冰用“深度「叛变」”困难模式（工具自带自动战斗 AI）；结算出现“完成”时本地计次，达标后返回大世界。",
+          "version": "1.1.0",
+          "versionCode": 2,
+          "author": {
+            "name": "HarryOneTwoThree",
+            "url": "https://github.com/HarryOneTwoThree"
+          },
+          "homepage": "https://github.com/HarryOneTwoThree/same_element_achievement",
+          "cover": "assets/cover.webp",
+          "risk": [
+            "automation",
+            "ocr",
+            "clipboard"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.6.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
+      }
+    },
+    "rejected": {},
+    "observed": {
+      "repo": {
+        "fullName": "HarryOneTwoThree/same_element_achievement",
+        "archived": false,
+        "fork": false,
+        "private": false
+      },
+      "releases": {
+        "v1.1.0": {
+          "releaseId": 503673214,
+          "name": "v1.1.0",
+          "bodyHash": "3482c63028a6f495e5795d69db98b378dcb8e9a39c2de74d7f97b256a599420f",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-30T09:06:48Z",
+          "updatedAt": "2026-12-30T09:06:48Z",
+          "tagCommit": "2590154f1704b875c3aa35dc990173bc0a22077b",
+          "zipHash": "f36662e95ae962970f0953560e9a1114c5fe238b8cdffb2e7d8afd8405f7379c",
+          "zipDigest": "sha256:09a8d230151a73d9e4a99157bdaca705532666a26397bd1e6b136775f18b2a3c"
+        },
+        "v1.0.0": {
+          "releaseId": 499253188,
+          "name": "v1.0.0",
+          "bodyHash": "ad0d62d84ef889c3784188e56d8793ca08b4be46d727d4a36e8b5d34e95145ce",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2026-12-27T06:33:11Z",
+          "updatedAt": "2026-12-27T06:33:11Z",
+          "tagCommit": "a063ccea329b5a09835d2541bfac38262eabb723",
+          "zipHash": "dc7152864655878e8ece199d4337df82045cdb2e79b3f8e9682e0a497d7081b7",
+          "zipDigest": "sha256:fa46a678a89fdba5b09d960c52ac41031b3bcd1937665efab9072c6801817db6"
+        }
+      }
+    },
+    "readmeCommit": "2590154f1704b875c3aa35dc990173bc0a22077b"
   }
 }
