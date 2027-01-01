@@ -5990,7 +5990,7 @@
   "deadly_assault": {
     "repoId": 1464362860,
     "repo": "PoorKid1112/zzz-deadly-assault",
-    "maxVersionCode": 6,
+    "maxVersionCode": 7,
     "releases": {
       "v1.0.0": {
         "version": "1.0.0",
@@ -6199,10 +6199,45 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v1.3.0": {
+        "version": "1.3.0",
+        "versionCode": 7,
+        "commit": "3b17b77ceada992395dd04b08260ac9eec6d042c",
+        "assetId": "RA_kwDOV0hnbM46iliv",
+        "assetName": "deadly_assault.zip",
+        "size": 80427,
+        "sha256": "2c7797ae1c97db9e37d2188e7cda8cf77c013ac9f31f15a7bc090de9d98142f1",
+        "verifiedAt": "2027-01-01T06:06:11.965Z",
+        "hasAppSetting": true,
+        "cover": "deadly_assault-7.webp",
+        "manifest": {
+          "id": "deadly_assault",
+          "name": "危局强袭战",
+          "summary": "自动进入危局强袭战（试炼模式），检测到「全部应用」自动跳过生成等待，挑战三首领并领奖；支持双周交替周期判断与分天运行模式。",
+          "version": "1.3.0",
+          "versionCode": 7,
+          "author": {
+            "name": "PoorKid1112、ShadowLemoon、ChenLliujie",
+            "url": "https://github.com/PoorKid1112"
+          },
+          "homepage": "https://github.com/PoorKid1112/zzz-deadly-assault",
+          "cover": "assets/cover.webp",
+          "risk": [
+            "automation",
+            "ocr",
+            "filesystem"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
-    "readmeCommit": "2314fb3feef955303600171b49cb7723c2057e8f",
+    "readmeCommit": "3b17b77ceada992395dd04b08260ac9eec6d042c",
     "observed": {
       "repo": {
         "fullName": "PoorKid1112/zzz-deadly-assault",
@@ -6211,6 +6246,19 @@
         "private": false
       },
       "releases": {
+        "v1.3.0": {
+          "releaseId": 506180346,
+          "name": "v1.3.0",
+          "bodyHash": "557a05dd7e053299b1d9f4135d2aefaf88bfe374c4f75a0b09245bd9a5c6c311",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2027-01-01T06:03:51Z",
+          "updatedAt": "2027-01-01T06:04:23Z",
+          "tagCommit": "3b17b77ceada992395dd04b08260ac9eec6d042c",
+          "zipHash": "1fd39c9c39f280444ebbbbb918fad6993a1f2626a53ce8c47077260383d7a1a2",
+          "zipDigest": "sha256:2c7797ae1c97db9e37d2188e7cda8cf77c013ac9f31f15a7bc090de9d98142f1"
+        },
         "v1.2.2": {
           "releaseId": 463614339,
           "name": "v1.2.2",
