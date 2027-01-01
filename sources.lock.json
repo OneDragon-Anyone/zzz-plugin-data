@@ -5471,7 +5471,7 @@
   "knock_knock": {
     "repoId": 1466147398,
     "repo": "kinggod899/knock_knock",
-    "maxVersionCode": 6,
+    "maxVersionCode": 10,
     "releases": {
       "v0.1.0": {
         "version": "0.1.0",
@@ -5676,10 +5676,44 @@
             "python": ">=3.11"
           }
         }
+      },
+      "v0.1.9": {
+        "version": "0.1.9",
+        "versionCode": 10,
+        "commit": "1e9dd1089608f2e464765a49a1026d736588db34",
+        "assetId": "RA_kwDOV2OiRs46ht-I",
+        "assetName": "knock_knock.zip",
+        "size": 36359,
+        "sha256": "a256c305a3bc73be860d5e7f4ff3b7f492f26072c351553de33319c709e7a6b8",
+        "verifiedAt": "2027-01-01T05:00:58.817Z",
+        "hasAppSetting": true,
+        "cover": "",
+        "manifest": {
+          "id": "knock_knock",
+          "name": "knock knock 邀约",
+          "summary": "自动在录像店打开 knock knock，逐个代你向代理人发送约会邀请，走完对话二选一与时段选择，每天按配置完成邀约次数；开始前先清掉昨天遗留的过期邀约。",
+          "version": "0.1.9",
+          "versionCode": 10,
+          "author": {
+            "name": "kinggod899",
+            "url": "https://github.com/kinggod899"
+          },
+          "homepage": "https://github.com/kinggod899/knock_knock",
+          "risk": [
+            "automation",
+            "ocr",
+            "process"
+          ],
+          "compatibility": {
+            "minAppVersion": "2.0.0",
+            "minCoreApiVersion": 1,
+            "python": ">=3.11"
+          }
+        }
       }
     },
     "rejected": {},
-    "readmeCommit": "979f5b22f98a6d2f074ba7eea8aded5256a65b08",
+    "readmeCommit": "1e9dd1089608f2e464765a49a1026d736588db34",
     "observed": {
       "repo": {
         "fullName": "kinggod899/knock_knock",
@@ -5688,6 +5722,19 @@
         "private": false
       },
       "releases": {
+        "v0.1.9": {
+          "releaseId": 506141944,
+          "name": "v0.1.9",
+          "bodyHash": "dce31ab5536a95b876e3bb10f51549b9d2f90c8bd1dba2413357a7250249cbf6",
+          "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "prerelease": false,
+          "immutable": false,
+          "publishedAt": "2027-01-01T04:58:05Z",
+          "updatedAt": "2027-01-01T04:58:28Z",
+          "tagCommit": "1e9dd1089608f2e464765a49a1026d736588db34",
+          "zipHash": "53fc1989252a971ec15a98146981f36ded8187f49b2bb5c2247394c7e4d69861",
+          "zipDigest": "sha256:a256c305a3bc73be860d5e7f4ff3b7f492f26072c351553de33319c709e7a6b8"
+        },
         "v0.1.5": {
           "releaseId": 457068124,
           "name": "v0.1.5",

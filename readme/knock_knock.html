@@ -32,7 +32,7 @@
 </ol>
 <p dir="auto"><strong>按流程走完就算成功</strong>：结束界面出来、该点的都点过，这次约会邀请就算发出去了。左上角「剩余邀约 N/3」不参与判定 —— 它只在联系人页读得到，读不到时会返回 -1，拿来判成功会误判。它只用于「显示已经是 0/3 就提前收工」。</p>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">设置</h2><a id="user-content-设置" class="anchor" aria-label="Permalink: 设置" href="#设置"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<p dir="auto">在一条龙的应用卡片上点齿轮，改这两项：</p>
+<p dir="auto">在一条龙的应用卡片上点齿轮，进入完整的设置页面（推入二级页），可改三项设置并管理名单：</p>
 <markdown-accessiblity-table><table>
 <thead>
 <tr>
@@ -52,8 +52,16 @@
 <td>关</td>
 <td>关着：信赖满级弹窗点「取消」换人；开着：点「确认」继续邀约（拿不到更多信赖值，但流程能走完）</td>
 </tr>
+<tr>
+<td>记住信赖已满的代理人</td>
+<td>开</td>
+<td>开着：弹过信赖弹窗的人记进名单，之后挑人直接跳过，不消耗尝试次数。开着「继续骚扰」时，仅「信赖等阶已满」仍继续邀约，「当前等阶满值（升阶）」仍会跳过</td>
+</tr>
 </tbody>
 </table></markdown-accessiblity-table>
+<p dir="auto">页面下半部分是「信赖已满代理人名单」：可以查看计数、按名字手动添加（选类型）、直接改行内名字、切换类型（<code>信赖等阶已满（永久）</code> / <code>当前等阶满值（升阶后恢复）</code>）、逐行删除，或点「清空名单」全部移出。所有修改即时写回配置。</p>
+<p dir="auto">名单存在 <code>config/&lt;实例&gt;/&lt;分组&gt;/knock_knock.yml</code> 的 <code>trust_full_agents</code> 下（<code>kind: full</code> 是信赖等阶已满，<code>kind: ascend</code> 是卡在当前等阶满值、做完升阶事件后会恢复），也可直接改 yml。</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="docs/images/setting_page.png"><img src="docs/images/setting_page.png" alt="设置页" style="max-width: 100%;"></a></p>
 <p dir="auto">配置存在 <code>config/&lt;实例&gt;/&lt;分组&gt;/knock_knock.yml</code>。</p>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">通知</h2><a id="user-content-通知" class="anchor" aria-label="Permalink: 通知" href="#通知"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <p dir="auto">跑完会推一条摘要：这次成功邀约了几次、一共尝试了几次、跳过了几个信赖已满的代理人；失败时还会带上结束原因。跟其他应用一样在「设置 → 通知」里控制，节点细节选「关闭」就不推、选「合并」就并入应用结束的那条消息。你手动点停止时不推。</p>
@@ -72,8 +80,8 @@
 │   ├── app.py           状态机，15 个节点
 │   ├── screen.py        画面坐标与颜色标定值
 │   ├── config.py        配置项
-│   ├── app_setting.py   设置入口声明
-│   └── setting_flyout.py 设置弹窗
+│   ├── app_setting.py   设置入口声明（INTERFACE：推入二级页）
+│   └── setting_interface.py 设置页面（常规设置 + 信赖名单增删改）
 └── docs/                开发文档（画面建档、交接日志）"><pre class="notranslate"><code>knock_knock/
 ├── plugin.json          插件市场用的元数据
 ├── knock_knock/         插件包，目录名 = APP_ID
@@ -82,8 +90,8 @@
 │   ├── app.py           状态机，15 个节点
 │   ├── screen.py        画面坐标与颜色标定值
 │   ├── config.py        配置项
-│   ├── app_setting.py   设置入口声明
-│   └── setting_flyout.py 设置弹窗
+│   ├── app_setting.py   设置入口声明（INTERFACE：推入二级页）
+│   └── setting_interface.py 设置页面（常规设置 + 信赖名单增删改）
 └── docs/                开发文档（画面建档、交接日志）
 </code></pre></div>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">本地校验与打包</h2><a id="user-content-本地校验与打包" class="anchor" aria-label="Permalink: 本地校验与打包" href="#本地校验与打包"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
