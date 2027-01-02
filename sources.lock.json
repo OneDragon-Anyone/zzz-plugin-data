@@ -7004,12 +7004,12 @@
         "v1.1.0": {
           "releaseId": 507507981,
           "name": "v1.1.0",
-          "bodyHash": "e56572209e2f534769d0d4c78f0657a41b5614d771caba49b7625b25792cd51c",
+          "bodyHash": "ccebfbfc2aa613e791c35009d2aaff54f73a8b886818111579a0f1ed3a19851b",
           "assetsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "prerelease": false,
           "immutable": false,
           "publishedAt": "2027-01-02T10:49:29Z",
-          "updatedAt": "2027-01-02T10:49:29Z",
+          "updatedAt": "2027-01-02T11:13:04Z",
           "tagCommit": "7529ebdcda1ce3cd6111db423731c0f975144984",
           "zipHash": "e407a5b350f03db5de816eaa9d4e32b44becabe49d84244e232804f5998bd114",
           "zipDigest": "sha256:1bc0177be41f8223c0dcae342159c64488ad5f7f52b73af1556e3bd13766c1ff"
